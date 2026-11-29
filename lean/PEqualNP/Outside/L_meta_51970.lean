@@ -6158,288 +6158,918 @@ lemma mkG {G : List (ℕ × ℕ)} {z l : ℕ} (hp : Imp z l) (hG : ∀ e ∈ G, 
 lemma mkGA {Q : List (ℕ × ℕ)} {z l : ℕ} (hp : Imp z l) (hG : ∀ e ∈ Q, HasGrade 1 e)
     (h : gradeTestDirect 1 Q (z, l) = true) : HasGrade 1 (z, l) :=
   checkedGradeDirect (t := 1) (Q := Q) (e := (z, l)) hp hG h
+def qP_15 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_15ok : ∀ e ∈ qP_15, Imp e.1 e.2 := by simp [qP_15]
+def qPG_15 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_15ok : ∀ e ∈ qPG_15, HasGrade 1 e := by simp [qPG_15]
 
 
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_15 : Imp 15 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_15 : Imp 15 5 := mkPA qP_15ok qPG_15ok (by decide +kernel)
+def qP_23 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_23 : Imp 23 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_23ok : ∀ e ∈ qP_23, Imp e.1 e.2 := by simp [qP_23]
+def qPG_23 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_27 : Imp 27 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_23ok : ∀ e ∈ qPG_23, HasGrade 1 e := by simp [qPG_23]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_29 : Imp 29 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_23 : Imp 23 5 := mkPA qP_23ok qPG_23ok (by decide +kernel)
+def qP_27 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_30 : Imp 30 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_27ok : ∀ e ∈ qP_27, Imp e.1 e.2 := by simp [qP_27]
+def qPG_27 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_39 : Imp 39 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_27ok : ∀ e ∈ qPG_27, HasGrade 1 e := by simp [qPG_27]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_43 : Imp 43 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_27 : Imp 27 5 := mkPA qP_27ok qPG_27ok (by decide +kernel)
+def qP_29 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_45 : Imp 45 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_29ok : ∀ e ∈ qP_29, Imp e.1 e.2 := by simp [qP_29]
+def qPG_29 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_46 : Imp 46 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_29ok : ∀ e ∈ qPG_29, HasGrade 1 e := by simp [qPG_29]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_51 : Imp 51 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_29 : Imp 29 5 := mkPA qP_29ok qPG_29ok (by decide +kernel)
+def qP_30 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_53 : Imp 53 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_30ok : ∀ e ∈ qP_30, Imp e.1 e.2 := by simp [qP_30]
+def qPG_30 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_54 : Imp 54 7 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_30ok : ∀ e ∈ qPG_30, HasGrade 1 e := by simp [qPG_30]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_57 : Imp 57 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_30 : Imp 30 5 := mkPA qP_30ok qPG_30ok (by decide +kernel)
+def qP_39 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_58 : Imp 58 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_39ok : ∀ e ∈ qP_39, Imp e.1 e.2 := by simp [qP_39]
+def qPG_39 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_60 : Imp 60 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_39ok : ∀ e ∈ qPG_39, HasGrade 1 e := by simp [qPG_39]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_71 : Imp 71 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_39 : Imp 39 5 := mkPA qP_39ok qPG_39ok (by decide +kernel)
+def qP_43 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_75 : Imp 75 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_43ok : ∀ e ∈ qP_43, Imp e.1 e.2 := by simp [qP_43]
+def qPG_43 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_77 : Imp 77 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_43ok : ∀ e ∈ qPG_43, HasGrade 1 e := by simp [qPG_43]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_78 : Imp 78 7 := mkP P5ok G5ok (by decide +kernel)
+lemma p_43 : Imp 43 5 := mkPA qP_43ok qPG_43ok (by decide +kernel)
+def qP_45 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_83 : Imp 83 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_45ok : ∀ e ∈ qP_45, Imp e.1 e.2 := by simp [qP_45]
+def qPG_45 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_85 : Imp 85 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_45ok : ∀ e ∈ qPG_45, HasGrade 1 e := by simp [qPG_45]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_86 : Imp 86 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_45 : Imp 45 5 := mkPA qP_45ok qPG_45ok (by decide +kernel)
+def qP_46 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_89 : Imp 89 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_46ok : ∀ e ∈ qP_46, Imp e.1 e.2 := by simp [qP_46]
+def qPG_46 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_90 : Imp 90 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_46ok : ∀ e ∈ qPG_46, HasGrade 1 e := by simp [qPG_46]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_92 : Imp 92 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_46 : Imp 46 5 := mkPA qP_46ok qPG_46ok (by decide +kernel)
+def qP_51 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_99 : Imp 99 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_51ok : ∀ e ∈ qP_51, Imp e.1 e.2 := by simp [qP_51]
+def qPG_51 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_101 : Imp 101 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_51ok : ∀ e ∈ qPG_51, HasGrade 1 e := by simp [qPG_51]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_102 : Imp 102 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_51 : Imp 51 5 := mkPA qP_51ok qPG_51ok (by decide +kernel)
+def qP_53 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_105 : Imp 105 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_53ok : ∀ e ∈ qP_53, Imp e.1 e.2 := by simp [qP_53]
+def qPG_53 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_106 : Imp 106 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_53ok : ∀ e ∈ qPG_53, HasGrade 1 e := by simp [qPG_53]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_108 : Imp 108 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_53 : Imp 53 5 := mkPA qP_53ok qPG_53ok (by decide +kernel)
+def qP_54 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_113 : Imp 113 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_54ok : ∀ e ∈ qP_54, Imp e.1 e.2 := by simp [qP_54]
+def qPG_54 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_114 : Imp 114 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_54ok : ∀ e ∈ qPG_54, HasGrade 1 e := by simp [qPG_54]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_116 : Imp 116 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_54 : Imp 54 7 := mkPA qP_54ok qPG_54ok (by decide +kernel)
+def qP_57 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_120 : Imp 120 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_57ok : ∀ e ∈ qP_57, Imp e.1 e.2 := by simp [qP_57]
+def qPG_57 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_135 : Imp 135 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_57ok : ∀ e ∈ qPG_57, HasGrade 1 e := by simp [qPG_57]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_139 : Imp 139 4 := mkP P5ok G5ok (by decide +kernel)
+lemma p_57 : Imp 57 5 := mkPA qP_57ok qPG_57ok (by decide +kernel)
+def qP_58 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_141 : Imp 141 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_58ok : ∀ e ∈ qP_58, Imp e.1 e.2 := by simp [qP_58]
+def qPG_58 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_142 : Imp 142 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_58ok : ∀ e ∈ qPG_58, HasGrade 1 e := by simp [qPG_58]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_147 : Imp 147 4 := mkP P5ok G5ok (by decide +kernel)
+lemma p_58 : Imp 58 5 := mkPA qP_58ok qPG_58ok (by decide +kernel)
+def qP_60 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_149 : Imp 149 2 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_60ok : ∀ e ∈ qP_60, Imp e.1 e.2 := by simp [qP_60]
+def qPG_60 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_150 : Imp 150 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_60ok : ∀ e ∈ qPG_60, HasGrade 1 e := by simp [qPG_60]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_153 : Imp 153 4 := mkP P5ok G5ok (by decide +kernel)
+lemma p_60 : Imp 60 5 := mkPA qP_60ok qPG_60ok (by decide +kernel)
+def qP_71 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_154 : Imp 154 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_71ok : ∀ e ∈ qP_71, Imp e.1 e.2 := by simp [qP_71]
+def qPG_71 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_156 : Imp 156 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_71ok : ∀ e ∈ qPG_71, HasGrade 1 e := by simp [qPG_71]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_163 : Imp 163 2 := mkP P5ok G5ok (by decide +kernel)
+lemma p_71 : Imp 71 5 := mkPA qP_71ok qPG_71ok (by decide +kernel)
+def qP_75 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_165 : Imp 165 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_75ok : ∀ e ∈ qP_75, Imp e.1 e.2 := by simp [qP_75]
+def qPG_75 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_166 : Imp 166 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_75ok : ∀ e ∈ qPG_75, HasGrade 1 e := by simp [qPG_75]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_169 : Imp 169 4 := mkP P5ok G5ok (by decide +kernel)
+lemma p_75 : Imp 75 5 := mkPA qP_75ok qPG_75ok (by decide +kernel)
+def qP_77 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_170 : Imp 170 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_77ok : ∀ e ∈ qP_77, Imp e.1 e.2 := by simp [qP_77]
+def qPG_77 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_172 : Imp 172 3 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_77ok : ∀ e ∈ qPG_77, HasGrade 1 e := by simp [qPG_77]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_177 : Imp 177 3 := mkP P5ok G5ok (by decide +kernel)
+lemma p_77 : Imp 77 5 := mkPA qP_77ok qPG_77ok (by decide +kernel)
+def qP_78 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_178 : Imp 178 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_78ok : ∀ e ∈ qP_78, Imp e.1 e.2 := by simp [qP_78]
+def qPG_78 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_180 : Imp 180 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_78ok : ∀ e ∈ qPG_78, HasGrade 1 e := by simp [qPG_78]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_184 : Imp 184 3 := mkP P5ok G5ok (by decide +kernel)
+lemma p_78 : Imp 78 7 := mkPA qP_78ok qPG_78ok (by decide +kernel)
+def qP_83 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_195 : Imp 195 2 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_83ok : ∀ e ∈ qP_83, Imp e.1 e.2 := by simp [qP_83]
+def qPG_83 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_197 : Imp 197 2 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_83ok : ∀ e ∈ qPG_83, HasGrade 1 e := by simp [qPG_83]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_198 : Imp 198 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_83 : Imp 83 5 := mkPA qP_83ok qPG_83ok (by decide +kernel)
+def qP_85 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_201 : Imp 201 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_85ok : ∀ e ∈ qP_85, Imp e.1 e.2 := by simp [qP_85]
+def qPG_85 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_202 : Imp 202 5 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_85ok : ∀ e ∈ qPG_85, HasGrade 1 e := by simp [qPG_85]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_204 : Imp 204 5 := mkP P5ok G5ok (by decide +kernel)
+lemma p_85 : Imp 85 3 := mkPA qP_85ok qPG_85ok (by decide +kernel)
+def qP_86 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_209 : Imp 209 1 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_86ok : ∀ e ∈ qP_86, Imp e.1 e.2 := by simp [qP_86]
+def qPG_86 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_210 : Imp 210 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_86ok : ∀ e ∈ qPG_86, HasGrade 1 e := by simp [qPG_86]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_212 : Imp 212 2 := mkP P5ok G5ok (by decide +kernel)
+lemma p_86 : Imp 86 5 := mkPA qP_86ok qPG_86ok (by decide +kernel)
+def qP_89 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_216 : Imp 216 2 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_89ok : ∀ e ∈ qP_89, Imp e.1 e.2 := by simp [qP_89]
+def qPG_89 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_225 : Imp 225 1 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_89ok : ∀ e ∈ qPG_89, HasGrade 1 e := by simp [qPG_89]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_226 : Imp 226 2 := mkP P5ok G5ok (by decide +kernel)
+lemma p_89 : Imp 89 5 := mkPA qP_89ok qPG_89ok (by decide +kernel)
+def qP_90 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_228 : Imp 228 4 := mkP P5ok G5ok (by decide +kernel)
+lemma qP_90ok : ∀ e ∈ qP_90, Imp e.1 e.2 := by simp [qP_90]
+def qPG_90 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_232 : Imp 232 2 := mkP P5ok G5ok (by decide +kernel)
+lemma qPG_90ok : ∀ e ∈ qPG_90, HasGrade 1 e := by simp [qPG_90]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_240 : Imp 240 1 := mkP P5ok G5ok (by decide +kernel)
+lemma p_90 : Imp 90 5 := mkPA qP_90ok qPG_90ok (by decide +kernel)
+def qP_92 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_15 : HasGrade 1 (15,5) := mkG p_15 G5ok (by decide +kernel)
+lemma qP_92ok : ∀ e ∈ qP_92, Imp e.1 e.2 := by simp [qP_92]
+def qPG_92 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_23 : HasGrade 1 (23,5) := mkG p_23 G5ok (by decide +kernel)
+lemma qPG_92ok : ∀ e ∈ qPG_92, HasGrade 1 e := by simp [qPG_92]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_27 : HasGrade 1 (27,5) := mkG p_27 G5ok (by decide +kernel)
+lemma p_92 : Imp 92 5 := mkPA qP_92ok qPG_92ok (by decide +kernel)
+def qP_99 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_29 : HasGrade 1 (29,5) := mkG p_29 G5ok (by decide +kernel)
+lemma qP_99ok : ∀ e ∈ qP_99, Imp e.1 e.2 := by simp [qP_99]
+def qPG_99 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_30 : HasGrade 1 (30,5) := mkG p_30 G5ok (by decide +kernel)
+lemma qPG_99ok : ∀ e ∈ qPG_99, HasGrade 1 e := by simp [qPG_99]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_39 : HasGrade 1 (39,5) := mkG p_39 G5ok (by decide +kernel)
+lemma p_99 : Imp 99 3 := mkPA qP_99ok qPG_99ok (by decide +kernel)
+def qP_101 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_43 : HasGrade 1 (43,5) := mkG p_43 G5ok (by decide +kernel)
+lemma qP_101ok : ∀ e ∈ qP_101, Imp e.1 e.2 := by simp [qP_101]
+def qPG_101 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_45 : HasGrade 1 (45,5) := mkG p_45 G5ok (by decide +kernel)
+lemma qPG_101ok : ∀ e ∈ qPG_101, HasGrade 1 e := by simp [qPG_101]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_46 : HasGrade 1 (46,5) := mkG p_46 G5ok (by decide +kernel)
+lemma p_101 : Imp 101 5 := mkPA qP_101ok qPG_101ok (by decide +kernel)
+def qP_102 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_51 : HasGrade 1 (51,5) := mkG p_51 G5ok (by decide +kernel)
+lemma qP_102ok : ∀ e ∈ qP_102, Imp e.1 e.2 := by simp [qP_102]
+def qPG_102 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_53 : HasGrade 1 (53,5) := mkG p_53 G5ok (by decide +kernel)
+lemma qPG_102ok : ∀ e ∈ qPG_102, HasGrade 1 e := by simp [qPG_102]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_54 : HasGrade 1 (54,7) := mkG p_54 G5ok (by decide +kernel)
+lemma p_102 : Imp 102 5 := mkPA qP_102ok qPG_102ok (by decide +kernel)
+def qP_105 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_57 : HasGrade 1 (57,5) := mkG p_57 G5ok (by decide +kernel)
+lemma qP_105ok : ∀ e ∈ qP_105, Imp e.1 e.2 := by simp [qP_105]
+def qPG_105 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_58 : HasGrade 1 (58,5) := mkG p_58 G5ok (by decide +kernel)
+lemma qPG_105ok : ∀ e ∈ qPG_105, HasGrade 1 e := by simp [qPG_105]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_60 : HasGrade 1 (60,5) := mkG p_60 G5ok (by decide +kernel)
+lemma p_105 : Imp 105 5 := mkPA qP_105ok qPG_105ok (by decide +kernel)
+def qP_106 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_71 : HasGrade 1 (71,5) := mkG p_71 G5ok (by decide +kernel)
+lemma qP_106ok : ∀ e ∈ qP_106, Imp e.1 e.2 := by simp [qP_106]
+def qPG_106 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_75 : HasGrade 1 (75,5) := mkG p_75 G5ok (by decide +kernel)
+lemma qPG_106ok : ∀ e ∈ qPG_106, HasGrade 1 e := by simp [qPG_106]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_77 : HasGrade 1 (77,5) := mkG p_77 G5ok (by decide +kernel)
+lemma p_106 : Imp 106 5 := mkPA qP_106ok qPG_106ok (by decide +kernel)
+def qP_108 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_78 : HasGrade 1 (78,7) := mkG p_78 G5ok (by decide +kernel)
+lemma qP_108ok : ∀ e ∈ qP_108, Imp e.1 e.2 := by simp [qP_108]
+def qPG_108 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_83 : HasGrade 1 (83,5) := mkG p_83 G5ok (by decide +kernel)
+lemma qPG_108ok : ∀ e ∈ qPG_108, HasGrade 1 e := by simp [qPG_108]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_85 : HasGrade 1 (85,3) := mkG p_85 G5ok (by decide +kernel)
+lemma p_108 : Imp 108 5 := mkPA qP_108ok qPG_108ok (by decide +kernel)
+def qP_113 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_86 : HasGrade 1 (86,5) := mkG p_86 G5ok (by decide +kernel)
+lemma qP_113ok : ∀ e ∈ qP_113, Imp e.1 e.2 := by simp [qP_113]
+def qPG_113 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_89 : HasGrade 1 (89,5) := mkG p_89 G5ok (by decide +kernel)
+lemma qPG_113ok : ∀ e ∈ qPG_113, HasGrade 1 e := by simp [qPG_113]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_90 : HasGrade 1 (90,5) := mkG p_90 G5ok (by decide +kernel)
+lemma p_113 : Imp 113 3 := mkPA qP_113ok qPG_113ok (by decide +kernel)
+def qP_114 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_92 : HasGrade 1 (92,5) := mkG p_92 G5ok (by decide +kernel)
+lemma qP_114ok : ∀ e ∈ qP_114, Imp e.1 e.2 := by simp [qP_114]
+def qPG_114 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_99 : HasGrade 1 (99,3) := mkG p_99 G5ok (by decide +kernel)
+lemma qPG_114ok : ∀ e ∈ qPG_114, HasGrade 1 e := by simp [qPG_114]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_101 : HasGrade 1 (101,5) := mkG p_101 G5ok (by decide +kernel)
+lemma p_114 : Imp 114 5 := mkPA qP_114ok qPG_114ok (by decide +kernel)
+def qP_116 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_102 : HasGrade 1 (102,5) := mkG p_102 G5ok (by decide +kernel)
+lemma qP_116ok : ∀ e ∈ qP_116, Imp e.1 e.2 := by simp [qP_116]
+def qPG_116 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_105 : HasGrade 1 (105,5) := mkG p_105 G5ok (by decide +kernel)
+lemma qPG_116ok : ∀ e ∈ qPG_116, HasGrade 1 e := by simp [qPG_116]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_106 : HasGrade 1 (106,5) := mkG p_106 G5ok (by decide +kernel)
+lemma p_116 : Imp 116 5 := mkPA qP_116ok qPG_116ok (by decide +kernel)
+def qP_120 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_108 : HasGrade 1 (108,5) := mkG p_108 G5ok (by decide +kernel)
+lemma qP_120ok : ∀ e ∈ qP_120, Imp e.1 e.2 := by simp [qP_120]
+def qPG_120 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_113 : HasGrade 1 (113,3) := mkG p_113 G5ok (by decide +kernel)
+lemma qPG_120ok : ∀ e ∈ qPG_120, HasGrade 1 e := by simp [qPG_120]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_114 : HasGrade 1 (114,5) := mkG p_114 G5ok (by decide +kernel)
+lemma p_120 : Imp 120 3 := mkPA qP_120ok qPG_120ok (by decide +kernel)
+def qP_135 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_116 : HasGrade 1 (116,5) := mkG p_116 G5ok (by decide +kernel)
+lemma qP_135ok : ∀ e ∈ qP_135, Imp e.1 e.2 := by simp [qP_135]
+def qPG_135 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_120 : HasGrade 1 (120,3) := mkG p_120 G5ok (by decide +kernel)
+lemma qPG_135ok : ∀ e ∈ qPG_135, HasGrade 1 e := by simp [qPG_135]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_135 : HasGrade 1 (135,3) := mkG p_135 G5ok (by decide +kernel)
+lemma p_135 : Imp 135 3 := mkPA qP_135ok qPG_135ok (by decide +kernel)
+def qP_139 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_139 : HasGrade 1 (139,4) := mkG p_139 G5ok (by decide +kernel)
+lemma qP_139ok : ∀ e ∈ qP_139, Imp e.1 e.2 := by simp [qP_139]
+def qPG_139 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_141 : HasGrade 1 (141,4) := mkG p_141 G5ok (by decide +kernel)
+lemma qPG_139ok : ∀ e ∈ qPG_139, HasGrade 1 e := by simp [qPG_139]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_142 : HasGrade 1 (142,5) := mkG p_142 G5ok (by decide +kernel)
+lemma p_139 : Imp 139 4 := mkPA qP_139ok qPG_139ok (by decide +kernel)
+def qP_141 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_147 : HasGrade 1 (147,4) := mkG p_147 G5ok (by decide +kernel)
+lemma qP_141ok : ∀ e ∈ qP_141, Imp e.1 e.2 := by simp [qP_141]
+def qPG_141 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_149 : HasGrade 1 (149,2) := mkG p_149 G5ok (by decide +kernel)
+lemma qPG_141ok : ∀ e ∈ qPG_141, HasGrade 1 e := by simp [qPG_141]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_150 : HasGrade 1 (150,5) := mkG p_150 G5ok (by decide +kernel)
+lemma p_141 : Imp 141 4 := mkPA qP_141ok qPG_141ok (by decide +kernel)
+def qP_142 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_153 : HasGrade 1 (153,4) := mkG p_153 G5ok (by decide +kernel)
+lemma qP_142ok : ∀ e ∈ qP_142, Imp e.1 e.2 := by simp [qP_142]
+def qPG_142 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_154 : HasGrade 1 (154,3) := mkG p_154 G5ok (by decide +kernel)
+lemma qPG_142ok : ∀ e ∈ qPG_142, HasGrade 1 e := by simp [qPG_142]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_156 : HasGrade 1 (156,4) := mkG p_156 G5ok (by decide +kernel)
+lemma p_142 : Imp 142 5 := mkPA qP_142ok qPG_142ok (by decide +kernel)
+def qP_147 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_163 : HasGrade 1 (163,2) := mkG p_163 G5ok (by decide +kernel)
+lemma qP_147ok : ∀ e ∈ qP_147, Imp e.1 e.2 := by simp [qP_147]
+def qPG_147 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_165 : HasGrade 1 (165,4) := mkG p_165 G5ok (by decide +kernel)
+lemma qPG_147ok : ∀ e ∈ qPG_147, HasGrade 1 e := by simp [qPG_147]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_166 : HasGrade 1 (166,5) := mkG p_166 G5ok (by decide +kernel)
+lemma p_147 : Imp 147 4 := mkPA qP_147ok qPG_147ok (by decide +kernel)
+def qP_149 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_169 : HasGrade 1 (169,4) := mkG p_169 G5ok (by decide +kernel)
+lemma qP_149ok : ∀ e ∈ qP_149, Imp e.1 e.2 := by simp [qP_149]
+def qPG_149 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_170 : HasGrade 1 (170,4) := mkG p_170 G5ok (by decide +kernel)
+lemma qPG_149ok : ∀ e ∈ qPG_149, HasGrade 1 e := by simp [qPG_149]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_172 : HasGrade 1 (172,3) := mkG p_172 G5ok (by decide +kernel)
+lemma p_149 : Imp 149 2 := mkPA qP_149ok qPG_149ok (by decide +kernel)
+def qP_150 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_177 : HasGrade 1 (177,3) := mkG p_177 G5ok (by decide +kernel)
+lemma qP_150ok : ∀ e ∈ qP_150, Imp e.1 e.2 := by simp [qP_150]
+def qPG_150 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_178 : HasGrade 1 (178,5) := mkG p_178 G5ok (by decide +kernel)
+lemma qPG_150ok : ∀ e ∈ qPG_150, HasGrade 1 e := by simp [qPG_150]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_180 : HasGrade 1 (180,5) := mkG p_180 G5ok (by decide +kernel)
+lemma p_150 : Imp 150 5 := mkPA qP_150ok qPG_150ok (by decide +kernel)
+def qP_153 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_184 : HasGrade 1 (184,3) := mkG p_184 G5ok (by decide +kernel)
+lemma qP_153ok : ∀ e ∈ qP_153, Imp e.1 e.2 := by simp [qP_153]
+def qPG_153 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_195 : HasGrade 1 (195,2) := mkG p_195 G5ok (by decide +kernel)
+lemma qPG_153ok : ∀ e ∈ qPG_153, HasGrade 1 e := by simp [qPG_153]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_197 : HasGrade 1 (197,2) := mkG p_197 G5ok (by decide +kernel)
+lemma p_153 : Imp 153 4 := mkPA qP_153ok qPG_153ok (by decide +kernel)
+def qP_154 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_198 : HasGrade 1 (198,5) := mkG p_198 G5ok (by decide +kernel)
+lemma qP_154ok : ∀ e ∈ qP_154, Imp e.1 e.2 := by simp [qP_154]
+def qPG_154 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_201 : HasGrade 1 (201,4) := mkG p_201 G5ok (by decide +kernel)
+lemma qPG_154ok : ∀ e ∈ qPG_154, HasGrade 1 e := by simp [qPG_154]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_202 : HasGrade 1 (202,5) := mkG p_202 G5ok (by decide +kernel)
+lemma p_154 : Imp 154 3 := mkPA qP_154ok qPG_154ok (by decide +kernel)
+def qP_156 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_204 : HasGrade 1 (204,5) := mkG p_204 G5ok (by decide +kernel)
+lemma qP_156ok : ∀ e ∈ qP_156, Imp e.1 e.2 := by simp [qP_156]
+def qPG_156 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_209 : HasGrade 1 (209,1) := mkG p_209 G5ok (by decide +kernel)
+lemma qPG_156ok : ∀ e ∈ qPG_156, HasGrade 1 e := by simp [qPG_156]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_210 : HasGrade 1 (210,4) := mkG p_210 G5ok (by decide +kernel)
+lemma p_156 : Imp 156 4 := mkPA qP_156ok qPG_156ok (by decide +kernel)
+def qP_163 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_212 : HasGrade 1 (212,2) := mkG p_212 G5ok (by decide +kernel)
+lemma qP_163ok : ∀ e ∈ qP_163, Imp e.1 e.2 := by simp [qP_163]
+def qPG_163 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_216 : HasGrade 1 (216,2) := mkG p_216 G5ok (by decide +kernel)
+lemma qPG_163ok : ∀ e ∈ qPG_163, HasGrade 1 e := by simp [qPG_163]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_225 : HasGrade 1 (225,1) := mkG p_225 G5ok (by decide +kernel)
+lemma p_163 : Imp 163 2 := mkPA qP_163ok qPG_163ok (by decide +kernel)
+def qP_165 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_226 : HasGrade 1 (226,2) := mkG p_226 G5ok (by decide +kernel)
+lemma qP_165ok : ∀ e ∈ qP_165, Imp e.1 e.2 := by simp [qP_165]
+def qPG_165 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_228 : HasGrade 1 (228,4) := mkG p_228 G5ok (by decide +kernel)
+lemma qPG_165ok : ∀ e ∈ qPG_165, HasGrade 1 e := by simp [qPG_165]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_232 : HasGrade 1 (232,2) := mkG p_232 G5ok (by decide +kernel)
+lemma p_165 : Imp 165 4 := mkPA qP_165ok qPG_165ok (by decide +kernel)
+def qP_166 : List (ℕ × ℕ) := []
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_240 : HasGrade 1 (240,1) := mkG p_240 G5ok (by decide +kernel)
+lemma qP_166ok : ∀ e ∈ qP_166, Imp e.1 e.2 := by simp [qP_166]
+def qPG_166 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_166ok : ∀ e ∈ qPG_166, HasGrade 1 e := by simp [qPG_166]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_166 : Imp 166 5 := mkPA qP_166ok qPG_166ok (by decide +kernel)
+def qP_169 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_169ok : ∀ e ∈ qP_169, Imp e.1 e.2 := by simp [qP_169]
+def qPG_169 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_169ok : ∀ e ∈ qPG_169, HasGrade 1 e := by simp [qPG_169]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_169 : Imp 169 4 := mkPA qP_169ok qPG_169ok (by decide +kernel)
+def qP_170 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_170ok : ∀ e ∈ qP_170, Imp e.1 e.2 := by simp [qP_170]
+def qPG_170 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_170ok : ∀ e ∈ qPG_170, HasGrade 1 e := by simp [qPG_170]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_170 : Imp 170 4 := mkPA qP_170ok qPG_170ok (by decide +kernel)
+def qP_172 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_172ok : ∀ e ∈ qP_172, Imp e.1 e.2 := by simp [qP_172]
+def qPG_172 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_172ok : ∀ e ∈ qPG_172, HasGrade 1 e := by simp [qPG_172]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_172 : Imp 172 3 := mkPA qP_172ok qPG_172ok (by decide +kernel)
+def qP_177 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_177ok : ∀ e ∈ qP_177, Imp e.1 e.2 := by simp [qP_177]
+def qPG_177 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_177ok : ∀ e ∈ qPG_177, HasGrade 1 e := by simp [qPG_177]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_177 : Imp 177 3 := mkPA qP_177ok qPG_177ok (by decide +kernel)
+def qP_178 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_178ok : ∀ e ∈ qP_178, Imp e.1 e.2 := by simp [qP_178]
+def qPG_178 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_178ok : ∀ e ∈ qPG_178, HasGrade 1 e := by simp [qPG_178]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_178 : Imp 178 5 := mkPA qP_178ok qPG_178ok (by decide +kernel)
+def qP_180 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_180ok : ∀ e ∈ qP_180, Imp e.1 e.2 := by simp [qP_180]
+def qPG_180 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_180ok : ∀ e ∈ qPG_180, HasGrade 1 e := by simp [qPG_180]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_180 : Imp 180 5 := mkPA qP_180ok qPG_180ok (by decide +kernel)
+def qP_184 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_184ok : ∀ e ∈ qP_184, Imp e.1 e.2 := by simp [qP_184]
+def qPG_184 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_184ok : ∀ e ∈ qPG_184, HasGrade 1 e := by simp [qPG_184]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_184 : Imp 184 3 := mkPA qP_184ok qPG_184ok (by decide +kernel)
+def qP_195 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_195ok : ∀ e ∈ qP_195, Imp e.1 e.2 := by simp [qP_195]
+def qPG_195 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_195ok : ∀ e ∈ qPG_195, HasGrade 1 e := by simp [qPG_195]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_195 : Imp 195 2 := mkPA qP_195ok qPG_195ok (by decide +kernel)
+def qP_197 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_197ok : ∀ e ∈ qP_197, Imp e.1 e.2 := by simp [qP_197]
+def qPG_197 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_197ok : ∀ e ∈ qPG_197, HasGrade 1 e := by simp [qPG_197]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_197 : Imp 197 2 := mkPA qP_197ok qPG_197ok (by decide +kernel)
+def qP_198 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_198ok : ∀ e ∈ qP_198, Imp e.1 e.2 := by simp [qP_198]
+def qPG_198 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_198ok : ∀ e ∈ qPG_198, HasGrade 1 e := by simp [qPG_198]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_198 : Imp 198 5 := mkPA qP_198ok qPG_198ok (by decide +kernel)
+def qP_201 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_201ok : ∀ e ∈ qP_201, Imp e.1 e.2 := by simp [qP_201]
+def qPG_201 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_201ok : ∀ e ∈ qPG_201, HasGrade 1 e := by simp [qPG_201]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_201 : Imp 201 4 := mkPA qP_201ok qPG_201ok (by decide +kernel)
+def qP_202 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_202ok : ∀ e ∈ qP_202, Imp e.1 e.2 := by simp [qP_202]
+def qPG_202 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_202ok : ∀ e ∈ qPG_202, HasGrade 1 e := by simp [qPG_202]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_202 : Imp 202 5 := mkPA qP_202ok qPG_202ok (by decide +kernel)
+def qP_204 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_204ok : ∀ e ∈ qP_204, Imp e.1 e.2 := by simp [qP_204]
+def qPG_204 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_204ok : ∀ e ∈ qPG_204, HasGrade 1 e := by simp [qPG_204]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_204 : Imp 204 5 := mkPA qP_204ok qPG_204ok (by decide +kernel)
+def qP_209 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_209ok : ∀ e ∈ qP_209, Imp e.1 e.2 := by simp [qP_209]
+def qPG_209 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_209ok : ∀ e ∈ qPG_209, HasGrade 1 e := by simp [qPG_209]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_209 : Imp 209 1 := mkPA qP_209ok qPG_209ok (by decide +kernel)
+def qP_210 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_210ok : ∀ e ∈ qP_210, Imp e.1 e.2 := by simp [qP_210]
+def qPG_210 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_210ok : ∀ e ∈ qPG_210, HasGrade 1 e := by simp [qPG_210]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_210 : Imp 210 4 := mkPA qP_210ok qPG_210ok (by decide +kernel)
+def qP_212 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_212ok : ∀ e ∈ qP_212, Imp e.1 e.2 := by simp [qP_212]
+def qPG_212 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_212ok : ∀ e ∈ qPG_212, HasGrade 1 e := by simp [qPG_212]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_212 : Imp 212 2 := mkPA qP_212ok qPG_212ok (by decide +kernel)
+def qP_216 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_216ok : ∀ e ∈ qP_216, Imp e.1 e.2 := by simp [qP_216]
+def qPG_216 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_216ok : ∀ e ∈ qPG_216, HasGrade 1 e := by simp [qPG_216]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_216 : Imp 216 2 := mkPA qP_216ok qPG_216ok (by decide +kernel)
+def qP_225 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_225ok : ∀ e ∈ qP_225, Imp e.1 e.2 := by simp [qP_225]
+def qPG_225 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_225ok : ∀ e ∈ qPG_225, HasGrade 1 e := by simp [qPG_225]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_225 : Imp 225 1 := mkPA qP_225ok qPG_225ok (by decide +kernel)
+def qP_226 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_226ok : ∀ e ∈ qP_226, Imp e.1 e.2 := by simp [qP_226]
+def qPG_226 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_226ok : ∀ e ∈ qPG_226, HasGrade 1 e := by simp [qPG_226]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_226 : Imp 226 2 := mkPA qP_226ok qPG_226ok (by decide +kernel)
+def qP_228 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_228ok : ∀ e ∈ qP_228, Imp e.1 e.2 := by simp [qP_228]
+def qPG_228 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_228ok : ∀ e ∈ qPG_228, HasGrade 1 e := by simp [qPG_228]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_228 : Imp 228 4 := mkPA qP_228ok qPG_228ok (by decide +kernel)
+def qP_232 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_232ok : ∀ e ∈ qP_232, Imp e.1 e.2 := by simp [qP_232]
+def qPG_232 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_232ok : ∀ e ∈ qPG_232, HasGrade 1 e := by simp [qPG_232]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_232 : Imp 232 2 := mkPA qP_232ok qPG_232ok (by decide +kernel)
+def qP_240 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_240ok : ∀ e ∈ qP_240, Imp e.1 e.2 := by simp [qP_240]
+def qPG_240 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_240ok : ∀ e ∈ qPG_240, HasGrade 1 e := by simp [qPG_240]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_240 : Imp 240 1 := mkPA qP_240ok qPG_240ok (by decide +kernel)
+def qG_15 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_15ok : ∀ e ∈ qG_15, HasGrade 1 e := by simp [qG_15]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_15 : HasGrade 1 (15,5) := mkGA p_15 qG_15ok (by decide +kernel)
+def qG_23 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_23ok : ∀ e ∈ qG_23, HasGrade 1 e := by simp [qG_23]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_23 : HasGrade 1 (23,5) := mkGA p_23 qG_23ok (by decide +kernel)
+def qG_27 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_27ok : ∀ e ∈ qG_27, HasGrade 1 e := by simp [qG_27]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_27 : HasGrade 1 (27,5) := mkGA p_27 qG_27ok (by decide +kernel)
+def qG_29 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_29ok : ∀ e ∈ qG_29, HasGrade 1 e := by simp [qG_29]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_29 : HasGrade 1 (29,5) := mkGA p_29 qG_29ok (by decide +kernel)
+def qG_30 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_30ok : ∀ e ∈ qG_30, HasGrade 1 e := by simp [qG_30]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_30 : HasGrade 1 (30,5) := mkGA p_30 qG_30ok (by decide +kernel)
+def qG_39 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_39ok : ∀ e ∈ qG_39, HasGrade 1 e := by simp [qG_39]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_39 : HasGrade 1 (39,5) := mkGA p_39 qG_39ok (by decide +kernel)
+def qG_43 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_43ok : ∀ e ∈ qG_43, HasGrade 1 e := by simp [qG_43]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_43 : HasGrade 1 (43,5) := mkGA p_43 qG_43ok (by decide +kernel)
+def qG_45 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_45ok : ∀ e ∈ qG_45, HasGrade 1 e := by simp [qG_45]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_45 : HasGrade 1 (45,5) := mkGA p_45 qG_45ok (by decide +kernel)
+def qG_46 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_46ok : ∀ e ∈ qG_46, HasGrade 1 e := by simp [qG_46]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_46 : HasGrade 1 (46,5) := mkGA p_46 qG_46ok (by decide +kernel)
+def qG_51 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_51ok : ∀ e ∈ qG_51, HasGrade 1 e := by simp [qG_51]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_51 : HasGrade 1 (51,5) := mkGA p_51 qG_51ok (by decide +kernel)
+def qG_53 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_53ok : ∀ e ∈ qG_53, HasGrade 1 e := by simp [qG_53]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_53 : HasGrade 1 (53,5) := mkGA p_53 qG_53ok (by decide +kernel)
+def qG_54 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_54ok : ∀ e ∈ qG_54, HasGrade 1 e := by simp [qG_54]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_54 : HasGrade 1 (54,7) := mkGA p_54 qG_54ok (by decide +kernel)
+def qG_57 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_57ok : ∀ e ∈ qG_57, HasGrade 1 e := by simp [qG_57]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_57 : HasGrade 1 (57,5) := mkGA p_57 qG_57ok (by decide +kernel)
+def qG_58 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_58ok : ∀ e ∈ qG_58, HasGrade 1 e := by simp [qG_58]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_58 : HasGrade 1 (58,5) := mkGA p_58 qG_58ok (by decide +kernel)
+def qG_60 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_60ok : ∀ e ∈ qG_60, HasGrade 1 e := by simp [qG_60]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_60 : HasGrade 1 (60,5) := mkGA p_60 qG_60ok (by decide +kernel)
+def qG_71 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_71ok : ∀ e ∈ qG_71, HasGrade 1 e := by simp [qG_71]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_71 : HasGrade 1 (71,5) := mkGA p_71 qG_71ok (by decide +kernel)
+def qG_75 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_75ok : ∀ e ∈ qG_75, HasGrade 1 e := by simp [qG_75]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_75 : HasGrade 1 (75,5) := mkGA p_75 qG_75ok (by decide +kernel)
+def qG_77 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_77ok : ∀ e ∈ qG_77, HasGrade 1 e := by simp [qG_77]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_77 : HasGrade 1 (77,5) := mkGA p_77 qG_77ok (by decide +kernel)
+def qG_78 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_78ok : ∀ e ∈ qG_78, HasGrade 1 e := by simp [qG_78]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_78 : HasGrade 1 (78,7) := mkGA p_78 qG_78ok (by decide +kernel)
+def qG_83 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_83ok : ∀ e ∈ qG_83, HasGrade 1 e := by simp [qG_83]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_83 : HasGrade 1 (83,5) := mkGA p_83 qG_83ok (by decide +kernel)
+def qG_85 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_85ok : ∀ e ∈ qG_85, HasGrade 1 e := by simp [qG_85]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_85 : HasGrade 1 (85,3) := mkGA p_85 qG_85ok (by decide +kernel)
+def qG_86 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_86ok : ∀ e ∈ qG_86, HasGrade 1 e := by simp [qG_86]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_86 : HasGrade 1 (86,5) := mkGA p_86 qG_86ok (by decide +kernel)
+def qG_89 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_89ok : ∀ e ∈ qG_89, HasGrade 1 e := by simp [qG_89]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_89 : HasGrade 1 (89,5) := mkGA p_89 qG_89ok (by decide +kernel)
+def qG_90 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_90ok : ∀ e ∈ qG_90, HasGrade 1 e := by simp [qG_90]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_90 : HasGrade 1 (90,5) := mkGA p_90 qG_90ok (by decide +kernel)
+def qG_92 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_92ok : ∀ e ∈ qG_92, HasGrade 1 e := by simp [qG_92]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_92 : HasGrade 1 (92,5) := mkGA p_92 qG_92ok (by decide +kernel)
+def qG_99 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_99ok : ∀ e ∈ qG_99, HasGrade 1 e := by simp [qG_99]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_99 : HasGrade 1 (99,3) := mkGA p_99 qG_99ok (by decide +kernel)
+def qG_101 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_101ok : ∀ e ∈ qG_101, HasGrade 1 e := by simp [qG_101]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_101 : HasGrade 1 (101,5) := mkGA p_101 qG_101ok (by decide +kernel)
+def qG_102 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_102ok : ∀ e ∈ qG_102, HasGrade 1 e := by simp [qG_102]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_102 : HasGrade 1 (102,5) := mkGA p_102 qG_102ok (by decide +kernel)
+def qG_105 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_105ok : ∀ e ∈ qG_105, HasGrade 1 e := by simp [qG_105]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_105 : HasGrade 1 (105,5) := mkGA p_105 qG_105ok (by decide +kernel)
+def qG_106 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_106ok : ∀ e ∈ qG_106, HasGrade 1 e := by simp [qG_106]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_106 : HasGrade 1 (106,5) := mkGA p_106 qG_106ok (by decide +kernel)
+def qG_108 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_108ok : ∀ e ∈ qG_108, HasGrade 1 e := by simp [qG_108]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_108 : HasGrade 1 (108,5) := mkGA p_108 qG_108ok (by decide +kernel)
+def qG_113 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_113ok : ∀ e ∈ qG_113, HasGrade 1 e := by simp [qG_113]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_113 : HasGrade 1 (113,3) := mkGA p_113 qG_113ok (by decide +kernel)
+def qG_114 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_114ok : ∀ e ∈ qG_114, HasGrade 1 e := by simp [qG_114]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_114 : HasGrade 1 (114,5) := mkGA p_114 qG_114ok (by decide +kernel)
+def qG_116 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_116ok : ∀ e ∈ qG_116, HasGrade 1 e := by simp [qG_116]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_116 : HasGrade 1 (116,5) := mkGA p_116 qG_116ok (by decide +kernel)
+def qG_120 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_120ok : ∀ e ∈ qG_120, HasGrade 1 e := by simp [qG_120]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_120 : HasGrade 1 (120,3) := mkGA p_120 qG_120ok (by decide +kernel)
+def qG_135 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_135ok : ∀ e ∈ qG_135, HasGrade 1 e := by simp [qG_135]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_135 : HasGrade 1 (135,3) := mkGA p_135 qG_135ok (by decide +kernel)
+def qG_139 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_139ok : ∀ e ∈ qG_139, HasGrade 1 e := by simp [qG_139]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_139 : HasGrade 1 (139,4) := mkGA p_139 qG_139ok (by decide +kernel)
+def qG_141 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_141ok : ∀ e ∈ qG_141, HasGrade 1 e := by simp [qG_141]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_141 : HasGrade 1 (141,4) := mkGA p_141 qG_141ok (by decide +kernel)
+def qG_142 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_142ok : ∀ e ∈ qG_142, HasGrade 1 e := by simp [qG_142]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_142 : HasGrade 1 (142,5) := mkGA p_142 qG_142ok (by decide +kernel)
+def qG_147 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_147ok : ∀ e ∈ qG_147, HasGrade 1 e := by simp [qG_147]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_147 : HasGrade 1 (147,4) := mkGA p_147 qG_147ok (by decide +kernel)
+def qG_149 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_149ok : ∀ e ∈ qG_149, HasGrade 1 e := by simp [qG_149]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_149 : HasGrade 1 (149,2) := mkGA p_149 qG_149ok (by decide +kernel)
+def qG_150 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_150ok : ∀ e ∈ qG_150, HasGrade 1 e := by simp [qG_150]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_150 : HasGrade 1 (150,5) := mkGA p_150 qG_150ok (by decide +kernel)
+def qG_153 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_153ok : ∀ e ∈ qG_153, HasGrade 1 e := by simp [qG_153]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_153 : HasGrade 1 (153,4) := mkGA p_153 qG_153ok (by decide +kernel)
+def qG_154 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_154ok : ∀ e ∈ qG_154, HasGrade 1 e := by simp [qG_154]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_154 : HasGrade 1 (154,3) := mkGA p_154 qG_154ok (by decide +kernel)
+def qG_156 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_156ok : ∀ e ∈ qG_156, HasGrade 1 e := by simp [qG_156]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_156 : HasGrade 1 (156,4) := mkGA p_156 qG_156ok (by decide +kernel)
+def qG_163 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_163ok : ∀ e ∈ qG_163, HasGrade 1 e := by simp [qG_163]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_163 : HasGrade 1 (163,2) := mkGA p_163 qG_163ok (by decide +kernel)
+def qG_165 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_165ok : ∀ e ∈ qG_165, HasGrade 1 e := by simp [qG_165]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_165 : HasGrade 1 (165,4) := mkGA p_165 qG_165ok (by decide +kernel)
+def qG_166 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_166ok : ∀ e ∈ qG_166, HasGrade 1 e := by simp [qG_166]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_166 : HasGrade 1 (166,5) := mkGA p_166 qG_166ok (by decide +kernel)
+def qG_169 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_169ok : ∀ e ∈ qG_169, HasGrade 1 e := by simp [qG_169]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_169 : HasGrade 1 (169,4) := mkGA p_169 qG_169ok (by decide +kernel)
+def qG_170 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_170ok : ∀ e ∈ qG_170, HasGrade 1 e := by simp [qG_170]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_170 : HasGrade 1 (170,4) := mkGA p_170 qG_170ok (by decide +kernel)
+def qG_172 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_172ok : ∀ e ∈ qG_172, HasGrade 1 e := by simp [qG_172]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_172 : HasGrade 1 (172,3) := mkGA p_172 qG_172ok (by decide +kernel)
+def qG_177 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_177ok : ∀ e ∈ qG_177, HasGrade 1 e := by simp [qG_177]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_177 : HasGrade 1 (177,3) := mkGA p_177 qG_177ok (by decide +kernel)
+def qG_178 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_178ok : ∀ e ∈ qG_178, HasGrade 1 e := by simp [qG_178]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_178 : HasGrade 1 (178,5) := mkGA p_178 qG_178ok (by decide +kernel)
+def qG_180 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_180ok : ∀ e ∈ qG_180, HasGrade 1 e := by simp [qG_180]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_180 : HasGrade 1 (180,5) := mkGA p_180 qG_180ok (by decide +kernel)
+def qG_184 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_184ok : ∀ e ∈ qG_184, HasGrade 1 e := by simp [qG_184]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_184 : HasGrade 1 (184,3) := mkGA p_184 qG_184ok (by decide +kernel)
+def qG_195 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_195ok : ∀ e ∈ qG_195, HasGrade 1 e := by simp [qG_195]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_195 : HasGrade 1 (195,2) := mkGA p_195 qG_195ok (by decide +kernel)
+def qG_197 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_197ok : ∀ e ∈ qG_197, HasGrade 1 e := by simp [qG_197]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_197 : HasGrade 1 (197,2) := mkGA p_197 qG_197ok (by decide +kernel)
+def qG_198 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_198ok : ∀ e ∈ qG_198, HasGrade 1 e := by simp [qG_198]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_198 : HasGrade 1 (198,5) := mkGA p_198 qG_198ok (by decide +kernel)
+def qG_201 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_201ok : ∀ e ∈ qG_201, HasGrade 1 e := by simp [qG_201]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_201 : HasGrade 1 (201,4) := mkGA p_201 qG_201ok (by decide +kernel)
+def qG_202 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_202ok : ∀ e ∈ qG_202, HasGrade 1 e := by simp [qG_202]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_202 : HasGrade 1 (202,5) := mkGA p_202 qG_202ok (by decide +kernel)
+def qG_204 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_204ok : ∀ e ∈ qG_204, HasGrade 1 e := by simp [qG_204]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_204 : HasGrade 1 (204,5) := mkGA p_204 qG_204ok (by decide +kernel)
+def qG_209 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_209ok : ∀ e ∈ qG_209, HasGrade 1 e := by simp [qG_209]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_209 : HasGrade 1 (209,1) := mkGA p_209 qG_209ok (by decide +kernel)
+def qG_210 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_210ok : ∀ e ∈ qG_210, HasGrade 1 e := by simp [qG_210]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_210 : HasGrade 1 (210,4) := mkGA p_210 qG_210ok (by decide +kernel)
+def qG_212 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_212ok : ∀ e ∈ qG_212, HasGrade 1 e := by simp [qG_212]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_212 : HasGrade 1 (212,2) := mkGA p_212 qG_212ok (by decide +kernel)
+def qG_216 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_216ok : ∀ e ∈ qG_216, HasGrade 1 e := by simp [qG_216]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_216 : HasGrade 1 (216,2) := mkGA p_216 qG_216ok (by decide +kernel)
+def qG_225 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_225ok : ∀ e ∈ qG_225, HasGrade 1 e := by simp [qG_225]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_225 : HasGrade 1 (225,1) := mkGA p_225 qG_225ok (by decide +kernel)
+def qG_226 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_226ok : ∀ e ∈ qG_226, HasGrade 1 e := by simp [qG_226]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_226 : HasGrade 1 (226,2) := mkGA p_226 qG_226ok (by decide +kernel)
+def qG_228 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_228ok : ∀ e ∈ qG_228, HasGrade 1 e := by simp [qG_228]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_228 : HasGrade 1 (228,4) := mkGA p_228 qG_228ok (by decide +kernel)
+def qG_232 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_232ok : ∀ e ∈ qG_232, HasGrade 1 e := by simp [qG_232]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_232 : HasGrade 1 (232,2) := mkGA p_232 qG_232ok (by decide +kernel)
+def qG_240 : List (ℕ × ℕ) := []
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_240ok : ∀ e ∈ qG_240, HasGrade 1 e := by simp [qG_240]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_240 : HasGrade 1 (240,1) := mkGA p_240 qG_240ok (by decide +kernel)
 
 def P4 : List (ℕ × ℕ) := [(15, 5), (23, 5), (27, 5), (29, 5), (30, 5), (39, 5), (43, 5), (45, 5), (46, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (71, 5), (75, 5), (77, 5), (78, 7), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (135, 3), (139, 4), (141, 4), (142, 5), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)] ++ P5
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
@@ -6447,231 +7077,735 @@ lemma P4ok : ∀ e ∈ P4, Imp e.1 e.2 := consFloor p_15 (consFloor p_23 (consFl
 def G4 : List (ℕ × ℕ) := [(15, 5), (23, 5), (27, 5), (29, 5), (30, 5), (39, 5), (43, 5), (45, 5), (46, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (71, 5), (75, 5), (77, 5), (78, 7), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (135, 3), (139, 4), (141, 4), (142, 5), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)] ++ G5
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
 lemma G4ok : ∀ e ∈ G4, HasGrade 1 e := consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (G5ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qP_7 : List (ℕ × ℕ) := [(15, 5), (23, 5), (39, 5), (71, 5), (135, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_7ok : ∀ e ∈ qP_7, Imp e.1 e.2 := consFloor p_15 (consFloor p_23 (consFloor p_39 (consFloor p_71 (consFloor p_135 (fun e he => by simp at he)))))
+def qPG_7 : List (ℕ × ℕ) := [(15, 5), (23, 5), (39, 5), (71, 5), (135, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_7ok : ∀ e ∈ qPG_7, HasGrade 1 e := consGrade g_15 (consGrade g_23 (consGrade g_39 (consGrade g_71 (consGrade g_135 (fun e he => by simp at he)))))
 
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_7 : Imp 7 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_7 : Imp 7 8 := mkPA qP_7ok qPG_7ok (by decide +kernel)
+def qP_11 : List (ℕ × ℕ) := [(15, 5), (27, 5), (43, 5), (75, 5), (139, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_11 : Imp 11 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_11ok : ∀ e ∈ qP_11, Imp e.1 e.2 := consFloor p_15 (consFloor p_27 (consFloor p_43 (consFloor p_75 (consFloor p_139 (fun e he => by simp at he)))))
+def qPG_11 : List (ℕ × ℕ) := [(15, 5), (27, 5), (43, 5), (75, 5), (139, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_13 : Imp 13 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_11ok : ∀ e ∈ qPG_11, HasGrade 1 e := consGrade g_15 (consGrade g_27 (consGrade g_43 (consGrade g_75 (consGrade g_139 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_14 : Imp 14 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_11 : Imp 11 7 := mkPA qP_11ok qPG_11ok (by decide +kernel)
+def qP_13 : List (ℕ × ℕ) := [(15, 5), (29, 5), (45, 5), (77, 5), (141, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_19 : Imp 19 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_13ok : ∀ e ∈ qP_13, Imp e.1 e.2 := consFloor p_15 (consFloor p_29 (consFloor p_45 (consFloor p_77 (consFloor p_141 (fun e he => by simp at he)))))
+def qPG_13 : List (ℕ × ℕ) := [(15, 5), (29, 5), (45, 5), (77, 5), (141, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_21 : Imp 21 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_13ok : ∀ e ∈ qPG_13, HasGrade 1 e := consGrade g_15 (consGrade g_29 (consGrade g_45 (consGrade g_77 (consGrade g_141 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_22 : Imp 22 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_13 : Imp 13 7 := mkPA qP_13ok qPG_13ok (by decide +kernel)
+def qP_14 : List (ℕ × ℕ) := [(15, 5), (30, 5), (46, 5), (78, 7), (142, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_25 : Imp 25 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_14ok : ∀ e ∈ qP_14, Imp e.1 e.2 := consFloor p_15 (consFloor p_30 (consFloor p_46 (consFloor p_78 (consFloor p_142 (fun e he => by simp at he)))))
+def qPG_14 : List (ℕ × ℕ) := [(15, 5), (30, 5), (46, 5), (78, 7), (142, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_26 : Imp 26 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_14ok : ∀ e ∈ qPG_14, HasGrade 1 e := consGrade g_15 (consGrade g_30 (consGrade g_46 (consGrade g_78 (consGrade g_142 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_28 : Imp 28 7 := mkP P4ok G4ok (by decide +kernel)
+lemma p_14 : Imp 14 8 := mkPA qP_14ok qPG_14ok (by decide +kernel)
+def qP_19 : List (ℕ × ℕ) := [(23, 5), (27, 5), (51, 5), (83, 5), (147, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_35 : Imp 35 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_19ok : ∀ e ∈ qP_19, Imp e.1 e.2 := consFloor p_23 (consFloor p_27 (consFloor p_51 (consFloor p_83 (consFloor p_147 (fun e he => by simp at he)))))
+def qPG_19 : List (ℕ × ℕ) := [(23, 5), (27, 5), (51, 5), (83, 5), (147, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_37 : Imp 37 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_19ok : ∀ e ∈ qPG_19, HasGrade 1 e := consGrade g_23 (consGrade g_27 (consGrade g_51 (consGrade g_83 (consGrade g_147 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_38 : Imp 38 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_19 : Imp 19 7 := mkPA qP_19ok qPG_19ok (by decide +kernel)
+def qP_21 : List (ℕ × ℕ) := [(23, 5), (29, 5), (53, 5), (85, 3), (149, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_41 : Imp 41 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_21ok : ∀ e ∈ qP_21, Imp e.1 e.2 := consFloor p_23 (consFloor p_29 (consFloor p_53 (consFloor p_85 (consFloor p_149 (fun e he => by simp at he)))))
+def qPG_21 : List (ℕ × ℕ) := [(23, 5), (29, 5), (53, 5), (85, 3), (149, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_42 : Imp 42 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_21ok : ∀ e ∈ qPG_21, HasGrade 1 e := consGrade g_23 (consGrade g_29 (consGrade g_53 (consGrade g_85 (consGrade g_149 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_44 : Imp 44 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_21 : Imp 21 6 := mkPA qP_21ok qPG_21ok (by decide +kernel)
+def qP_22 : List (ℕ × ℕ) := [(23, 5), (30, 5), (54, 7), (86, 5), (150, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_49 : Imp 49 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_22ok : ∀ e ∈ qP_22, Imp e.1 e.2 := consFloor p_23 (consFloor p_30 (consFloor p_54 (consFloor p_86 (consFloor p_150 (fun e he => by simp at he)))))
+def qPG_22 : List (ℕ × ℕ) := [(23, 5), (30, 5), (54, 7), (86, 5), (150, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_50 : Imp 50 8 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_22ok : ∀ e ∈ qPG_22, HasGrade 1 e := consGrade g_23 (consGrade g_30 (consGrade g_54 (consGrade g_86 (consGrade g_150 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_52 : Imp 52 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_22 : Imp 22 8 := mkPA qP_22ok qPG_22ok (by decide +kernel)
+def qP_25 : List (ℕ × ℕ) := [(27, 5), (29, 5), (57, 5), (89, 5), (153, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_56 : Imp 56 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_25ok : ∀ e ∈ qP_25, Imp e.1 e.2 := consFloor p_27 (consFloor p_29 (consFloor p_57 (consFloor p_89 (consFloor p_153 (fun e he => by simp at he)))))
+def qPG_25 : List (ℕ × ℕ) := [(27, 5), (29, 5), (57, 5), (89, 5), (153, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_67 : Imp 67 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_25ok : ∀ e ∈ qPG_25, HasGrade 1 e := consGrade g_27 (consGrade g_29 (consGrade g_57 (consGrade g_89 (consGrade g_153 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_69 : Imp 69 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_25 : Imp 25 7 := mkPA qP_25ok qPG_25ok (by decide +kernel)
+def qP_26 : List (ℕ × ℕ) := [(27, 5), (30, 5), (58, 5), (90, 5), (154, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_70 : Imp 70 8 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_26ok : ∀ e ∈ qP_26, Imp e.1 e.2 := consFloor p_27 (consFloor p_30 (consFloor p_58 (consFloor p_90 (consFloor p_154 (fun e he => by simp at he)))))
+def qPG_26 : List (ℕ × ℕ) := [(27, 5), (30, 5), (58, 5), (90, 5), (154, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_73 : Imp 73 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_26ok : ∀ e ∈ qPG_26, HasGrade 1 e := consGrade g_27 (consGrade g_30 (consGrade g_58 (consGrade g_90 (consGrade g_154 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_74 : Imp 74 8 := mkP P4ok G4ok (by decide +kernel)
+lemma p_26 : Imp 26 6 := mkPA qP_26ok qPG_26ok (by decide +kernel)
+def qP_28 : List (ℕ × ℕ) := [(29, 5), (30, 5), (60, 5), (92, 5), (156, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_76 : Imp 76 8 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_28ok : ∀ e ∈ qP_28, Imp e.1 e.2 := consFloor p_29 (consFloor p_30 (consFloor p_60 (consFloor p_92 (consFloor p_156 (fun e he => by simp at he)))))
+def qPG_28 : List (ℕ × ℕ) := [(29, 5), (30, 5), (60, 5), (92, 5), (156, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_81 : Imp 81 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_28ok : ∀ e ∈ qPG_28, HasGrade 1 e := consGrade g_29 (consGrade g_30 (consGrade g_60 (consGrade g_92 (consGrade g_156 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_82 : Imp 82 7 := mkP P4ok G4ok (by decide +kernel)
+lemma p_28 : Imp 28 7 := mkPA qP_28ok qPG_28ok (by decide +kernel)
+def qP_35 : List (ℕ × ℕ) := [(39, 5), (43, 5), (51, 5), (99, 3), (163, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_84 : Imp 84 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_35ok : ∀ e ∈ qP_35, Imp e.1 e.2 := consFloor p_39 (consFloor p_43 (consFloor p_51 (consFloor p_99 (consFloor p_163 (fun e he => by simp at he)))))
+def qPG_35 : List (ℕ × ℕ) := [(39, 5), (43, 5), (51, 5), (99, 3), (163, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_88 : Imp 88 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_35ok : ∀ e ∈ qPG_35, HasGrade 1 e := consGrade g_39 (consGrade g_43 (consGrade g_51 (consGrade g_99 (consGrade g_163 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_97 : Imp 97 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_35 : Imp 35 6 := mkPA qP_35ok qPG_35ok (by decide +kernel)
+def qP_37 : List (ℕ × ℕ) := [(39, 5), (45, 5), (53, 5), (101, 5), (165, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_98 : Imp 98 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_37ok : ∀ e ∈ qP_37, Imp e.1 e.2 := consFloor p_39 (consFloor p_45 (consFloor p_53 (consFloor p_101 (consFloor p_165 (fun e he => by simp at he)))))
+def qPG_37 : List (ℕ × ℕ) := [(39, 5), (45, 5), (53, 5), (101, 5), (165, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_100 : Imp 100 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_37ok : ∀ e ∈ qPG_37, HasGrade 1 e := consGrade g_39 (consGrade g_45 (consGrade g_53 (consGrade g_101 (consGrade g_165 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_104 : Imp 104 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_37 : Imp 37 7 := mkPA qP_37ok qPG_37ok (by decide +kernel)
+def qP_38 : List (ℕ × ℕ) := [(39, 5), (46, 5), (54, 7), (102, 5), (166, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_112 : Imp 112 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_38ok : ∀ e ∈ qP_38, Imp e.1 e.2 := consFloor p_39 (consFloor p_46 (consFloor p_54 (consFloor p_102 (consFloor p_166 (fun e he => by simp at he)))))
+def qPG_38 : List (ℕ × ℕ) := [(39, 5), (46, 5), (54, 7), (102, 5), (166, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_131 : Imp 131 5 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_38ok : ∀ e ∈ qPG_38, HasGrade 1 e := consGrade g_39 (consGrade g_46 (consGrade g_54 (consGrade g_102 (consGrade g_166 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_133 : Imp 133 5 := mkP P4ok G4ok (by decide +kernel)
+lemma p_38 : Imp 38 8 := mkPA qP_38ok qPG_38ok (by decide +kernel)
+def qP_41 : List (ℕ × ℕ) := [(43, 5), (45, 5), (57, 5), (105, 5), (169, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_134 : Imp 134 8 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_41ok : ∀ e ∈ qP_41, Imp e.1 e.2 := consFloor p_43 (consFloor p_45 (consFloor p_57 (consFloor p_105 (consFloor p_169 (fun e he => by simp at he)))))
+def qPG_41 : List (ℕ × ℕ) := [(43, 5), (45, 5), (57, 5), (105, 5), (169, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_137 : Imp 137 7 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_41ok : ∀ e ∈ qPG_41, HasGrade 1 e := consGrade g_43 (consGrade g_45 (consGrade g_57 (consGrade g_105 (consGrade g_169 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_138 : Imp 138 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_41 : Imp 41 7 := mkPA qP_41ok qPG_41ok (by decide +kernel)
+def qP_42 : List (ℕ × ℕ) := [(43, 5), (46, 5), (58, 5), (106, 5), (170, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_140 : Imp 140 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_42ok : ∀ e ∈ qP_42, Imp e.1 e.2 := consFloor p_43 (consFloor p_46 (consFloor p_58 (consFloor p_106 (consFloor p_170 (fun e he => by simp at he)))))
+def qPG_42 : List (ℕ × ℕ) := [(43, 5), (46, 5), (58, 5), (106, 5), (170, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_145 : Imp 145 5 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_42ok : ∀ e ∈ qPG_42, HasGrade 1 e := consGrade g_43 (consGrade g_46 (consGrade g_58 (consGrade g_106 (consGrade g_170 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_146 : Imp 146 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_42 : Imp 42 7 := mkPA qP_42ok qPG_42ok (by decide +kernel)
+def qP_44 : List (ℕ × ℕ) := [(45, 5), (46, 5), (60, 5), (108, 5), (172, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_148 : Imp 148 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_44ok : ∀ e ∈ qP_44, Imp e.1 e.2 := consFloor p_45 (consFloor p_46 (consFloor p_60 (consFloor p_108 (consFloor p_172 (fun e he => by simp at he)))))
+def qPG_44 : List (ℕ × ℕ) := [(45, 5), (46, 5), (60, 5), (108, 5), (172, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_152 : Imp 152 5 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_44ok : ∀ e ∈ qPG_44, HasGrade 1 e := consGrade g_45 (consGrade g_46 (consGrade g_60 (consGrade g_108 (consGrade g_172 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_161 : Imp 161 5 := mkP P4ok G4ok (by decide +kernel)
+lemma p_44 : Imp 44 6 := mkPA qP_44ok qPG_44ok (by decide +kernel)
+def qP_49 : List (ℕ × ℕ) := [(51, 5), (53, 5), (57, 5), (113, 3), (177, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_162 : Imp 162 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_49ok : ∀ e ∈ qP_49, Imp e.1 e.2 := consFloor p_51 (consFloor p_53 (consFloor p_57 (consFloor p_113 (consFloor p_177 (fun e he => by simp at he)))))
+def qPG_49 : List (ℕ × ℕ) := [(51, 5), (53, 5), (57, 5), (113, 3), (177, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_164 : Imp 164 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_49ok : ∀ e ∈ qPG_49, HasGrade 1 e := consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_113 (consGrade g_177 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_168 : Imp 168 5 := mkP P4ok G4ok (by decide +kernel)
+lemma p_49 : Imp 49 6 := mkPA qP_49ok qPG_49ok (by decide +kernel)
+def qP_50 : List (ℕ × ℕ) := [(51, 5), (54, 7), (58, 5), (114, 5), (178, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_176 : Imp 176 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_50ok : ∀ e ∈ qP_50, Imp e.1 e.2 := consFloor p_51 (consFloor p_54 (consFloor p_58 (consFloor p_114 (consFloor p_178 (fun e he => by simp at he)))))
+def qPG_50 : List (ℕ × ℕ) := [(51, 5), (54, 7), (58, 5), (114, 5), (178, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_193 : Imp 193 4 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_50ok : ∀ e ∈ qPG_50, HasGrade 1 e := consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_114 (consGrade g_178 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_194 : Imp 194 6 := mkP P4ok G4ok (by decide +kernel)
+lemma p_50 : Imp 50 8 := mkPA qP_50ok qPG_50ok (by decide +kernel)
+def qP_52 : List (ℕ × ℕ) := [(53, 5), (54, 7), (60, 5), (116, 5), (180, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_196 : Imp 196 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_52ok : ∀ e ∈ qP_52, Imp e.1 e.2 := consFloor p_53 (consFloor p_54 (consFloor p_60 (consFloor p_116 (consFloor p_180 (fun e he => by simp at he)))))
+def qPG_52 : List (ℕ × ℕ) := [(53, 5), (54, 7), (60, 5), (116, 5), (180, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_200 : Imp 200 6 := mkP P4ok G4ok (by decide +kernel)
+lemma qPG_52ok : ∀ e ∈ qPG_52, HasGrade 1 e := consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_116 (consGrade g_180 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_208 : Imp 208 4 := mkP P4ok G4ok (by decide +kernel)
+lemma p_52 : Imp 52 8 := mkPA qP_52ok qPG_52ok (by decide +kernel)
+def qP_56 : List (ℕ × ℕ) := [(57, 5), (58, 5), (60, 5), (120, 3), (184, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_224 : Imp 224 4 := mkP P4ok G4ok (by decide +kernel)
+lemma qP_56ok : ∀ e ∈ qP_56, Imp e.1 e.2 := consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_120 (consFloor p_184 (fun e he => by simp at he)))))
+def qPG_56 : List (ℕ × ℕ) := [(57, 5), (58, 5), (60, 5), (120, 3), (184, 3)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_7 : HasGrade 1 (7,8) := mkG p_7 G4ok (by decide +kernel)
+lemma qPG_56ok : ∀ e ∈ qPG_56, HasGrade 1 e := consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_120 (consGrade g_184 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_11 : HasGrade 1 (11,7) := mkG p_11 G4ok (by decide +kernel)
+lemma p_56 : Imp 56 6 := mkPA qP_56ok qPG_56ok (by decide +kernel)
+def qP_67 : List (ℕ × ℕ) := [(71, 5), (75, 5), (83, 5), (99, 3), (195, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_13 : HasGrade 1 (13,7) := mkG p_13 G4ok (by decide +kernel)
+lemma qP_67ok : ∀ e ∈ qP_67, Imp e.1 e.2 := consFloor p_71 (consFloor p_75 (consFloor p_83 (consFloor p_99 (consFloor p_195 (fun e he => by simp at he)))))
+def qPG_67 : List (ℕ × ℕ) := [(71, 5), (75, 5), (83, 5), (99, 3), (195, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_14 : HasGrade 1 (14,8) := mkG p_14 G4ok (by decide +kernel)
+lemma qPG_67ok : ∀ e ∈ qPG_67, HasGrade 1 e := consGrade g_71 (consGrade g_75 (consGrade g_83 (consGrade g_99 (consGrade g_195 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_19 : HasGrade 1 (19,7) := mkG p_19 G4ok (by decide +kernel)
+lemma p_67 : Imp 67 6 := mkPA qP_67ok qPG_67ok (by decide +kernel)
+def qP_69 : List (ℕ × ℕ) := [(71, 5), (77, 5), (85, 3), (101, 5), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_21 : HasGrade 1 (21,6) := mkG p_21 G4ok (by decide +kernel)
+lemma qP_69ok : ∀ e ∈ qP_69, Imp e.1 e.2 := consFloor p_71 (consFloor p_77 (consFloor p_85 (consFloor p_101 (consFloor p_197 (fun e he => by simp at he)))))
+def qPG_69 : List (ℕ × ℕ) := [(71, 5), (77, 5), (85, 3), (101, 5), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_22 : HasGrade 1 (22,8) := mkG p_22 G4ok (by decide +kernel)
+lemma qPG_69ok : ∀ e ∈ qPG_69, HasGrade 1 e := consGrade g_71 (consGrade g_77 (consGrade g_85 (consGrade g_101 (consGrade g_197 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_25 : HasGrade 1 (25,7) := mkG p_25 G4ok (by decide +kernel)
+lemma p_69 : Imp 69 6 := mkPA qP_69ok qPG_69ok (by decide +kernel)
+def qP_70 : List (ℕ × ℕ) := [(71, 5), (78, 7), (86, 5), (102, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_26 : HasGrade 1 (26,6) := mkG p_26 G4ok (by decide +kernel)
+lemma qP_70ok : ∀ e ∈ qP_70, Imp e.1 e.2 := consFloor p_71 (consFloor p_78 (consFloor p_86 (consFloor p_102 (consFloor p_198 (fun e he => by simp at he)))))
+def qPG_70 : List (ℕ × ℕ) := [(71, 5), (78, 7), (86, 5), (102, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_28 : HasGrade 1 (28,7) := mkG p_28 G4ok (by decide +kernel)
+lemma qPG_70ok : ∀ e ∈ qPG_70, HasGrade 1 e := consGrade g_71 (consGrade g_78 (consGrade g_86 (consGrade g_102 (consGrade g_198 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_35 : HasGrade 1 (35,6) := mkG p_35 G4ok (by decide +kernel)
+lemma p_70 : Imp 70 8 := mkPA qP_70ok qPG_70ok (by decide +kernel)
+def qP_73 : List (ℕ × ℕ) := [(75, 5), (77, 5), (89, 5), (105, 5), (201, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_37 : HasGrade 1 (37,7) := mkG p_37 G4ok (by decide +kernel)
+lemma qP_73ok : ∀ e ∈ qP_73, Imp e.1 e.2 := consFloor p_75 (consFloor p_77 (consFloor p_89 (consFloor p_105 (consFloor p_201 (fun e he => by simp at he)))))
+def qPG_73 : List (ℕ × ℕ) := [(75, 5), (77, 5), (89, 5), (105, 5), (201, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_38 : HasGrade 1 (38,8) := mkG p_38 G4ok (by decide +kernel)
+lemma qPG_73ok : ∀ e ∈ qPG_73, HasGrade 1 e := consGrade g_75 (consGrade g_77 (consGrade g_89 (consGrade g_105 (consGrade g_201 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_41 : HasGrade 1 (41,7) := mkG p_41 G4ok (by decide +kernel)
+lemma p_73 : Imp 73 7 := mkPA qP_73ok qPG_73ok (by decide +kernel)
+def qP_74 : List (ℕ × ℕ) := [(75, 5), (78, 7), (90, 5), (106, 5), (202, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_42 : HasGrade 1 (42,7) := mkG p_42 G4ok (by decide +kernel)
+lemma qP_74ok : ∀ e ∈ qP_74, Imp e.1 e.2 := consFloor p_75 (consFloor p_78 (consFloor p_90 (consFloor p_106 (consFloor p_202 (fun e he => by simp at he)))))
+def qPG_74 : List (ℕ × ℕ) := [(75, 5), (78, 7), (90, 5), (106, 5), (202, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_44 : HasGrade 1 (44,6) := mkG p_44 G4ok (by decide +kernel)
+lemma qPG_74ok : ∀ e ∈ qPG_74, HasGrade 1 e := consGrade g_75 (consGrade g_78 (consGrade g_90 (consGrade g_106 (consGrade g_202 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_49 : HasGrade 1 (49,6) := mkG p_49 G4ok (by decide +kernel)
+lemma p_74 : Imp 74 8 := mkPA qP_74ok qPG_74ok (by decide +kernel)
+def qP_76 : List (ℕ × ℕ) := [(77, 5), (78, 7), (92, 5), (108, 5), (204, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_50 : HasGrade 1 (50,8) := mkG p_50 G4ok (by decide +kernel)
+lemma qP_76ok : ∀ e ∈ qP_76, Imp e.1 e.2 := consFloor p_77 (consFloor p_78 (consFloor p_92 (consFloor p_108 (consFloor p_204 (fun e he => by simp at he)))))
+def qPG_76 : List (ℕ × ℕ) := [(77, 5), (78, 7), (92, 5), (108, 5), (204, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_52 : HasGrade 1 (52,8) := mkG p_52 G4ok (by decide +kernel)
+lemma qPG_76ok : ∀ e ∈ qPG_76, HasGrade 1 e := consGrade g_77 (consGrade g_78 (consGrade g_92 (consGrade g_108 (consGrade g_204 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_56 : HasGrade 1 (56,6) := mkG p_56 G4ok (by decide +kernel)
+lemma p_76 : Imp 76 8 := mkPA qP_76ok qPG_76ok (by decide +kernel)
+def qP_81 : List (ℕ × ℕ) := [(83, 5), (85, 3), (89, 5), (113, 3), (209, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_67 : HasGrade 1 (67,6) := mkG p_67 G4ok (by decide +kernel)
+lemma qP_81ok : ∀ e ∈ qP_81, Imp e.1 e.2 := consFloor p_83 (consFloor p_85 (consFloor p_89 (consFloor p_113 (consFloor p_209 (fun e he => by simp at he)))))
+def qPG_81 : List (ℕ × ℕ) := [(83, 5), (85, 3), (89, 5), (113, 3), (209, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_69 : HasGrade 1 (69,6) := mkG p_69 G4ok (by decide +kernel)
+lemma qPG_81ok : ∀ e ∈ qPG_81, HasGrade 1 e := consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_113 (consGrade g_209 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_70 : HasGrade 1 (70,8) := mkG p_70 G4ok (by decide +kernel)
+lemma p_81 : Imp 81 6 := mkPA qP_81ok qPG_81ok (by decide +kernel)
+def qP_82 : List (ℕ × ℕ) := [(83, 5), (86, 5), (90, 5), (114, 5), (210, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_73 : HasGrade 1 (73,7) := mkG p_73 G4ok (by decide +kernel)
+lemma qP_82ok : ∀ e ∈ qP_82, Imp e.1 e.2 := consFloor p_83 (consFloor p_86 (consFloor p_90 (consFloor p_114 (consFloor p_210 (fun e he => by simp at he)))))
+def qPG_82 : List (ℕ × ℕ) := [(83, 5), (86, 5), (90, 5), (114, 5), (210, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_74 : HasGrade 1 (74,8) := mkG p_74 G4ok (by decide +kernel)
+lemma qPG_82ok : ∀ e ∈ qPG_82, HasGrade 1 e := consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_114 (consGrade g_210 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_76 : HasGrade 1 (76,8) := mkG p_76 G4ok (by decide +kernel)
+lemma p_82 : Imp 82 7 := mkPA qP_82ok qPG_82ok (by decide +kernel)
+def qP_84 : List (ℕ × ℕ) := [(85, 3), (86, 5), (92, 5), (116, 5), (212, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_81 : HasGrade 1 (81,6) := mkG p_81 G4ok (by decide +kernel)
+lemma qP_84ok : ∀ e ∈ qP_84, Imp e.1 e.2 := consFloor p_85 (consFloor p_86 (consFloor p_92 (consFloor p_116 (consFloor p_212 (fun e he => by simp at he)))))
+def qPG_84 : List (ℕ × ℕ) := [(85, 3), (86, 5), (92, 5), (116, 5), (212, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_82 : HasGrade 1 (82,7) := mkG p_82 G4ok (by decide +kernel)
+lemma qPG_84ok : ∀ e ∈ qPG_84, HasGrade 1 e := consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_116 (consGrade g_212 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_84 : HasGrade 1 (84,6) := mkG p_84 G4ok (by decide +kernel)
+lemma p_84 : Imp 84 6 := mkPA qP_84ok qPG_84ok (by decide +kernel)
+def qP_88 : List (ℕ × ℕ) := [(89, 5), (90, 5), (92, 5), (120, 3), (216, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_88 : HasGrade 1 (88,6) := mkG p_88 G4ok (by decide +kernel)
+lemma qP_88ok : ∀ e ∈ qP_88, Imp e.1 e.2 := consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_120 (consFloor p_216 (fun e he => by simp at he)))))
+def qPG_88 : List (ℕ × ℕ) := [(89, 5), (90, 5), (92, 5), (120, 3), (216, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_97 : HasGrade 1 (97,6) := mkG p_97 G4ok (by decide +kernel)
+lemma qPG_88ok : ∀ e ∈ qPG_88, HasGrade 1 e := consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_120 (consGrade g_216 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_98 : HasGrade 1 (98,6) := mkG p_98 G4ok (by decide +kernel)
+lemma p_88 : Imp 88 6 := mkPA qP_88ok qPG_88ok (by decide +kernel)
+def qP_97 : List (ℕ × ℕ) := [(99, 3), (101, 5), (105, 5), (113, 3), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_100 : HasGrade 1 (100,7) := mkG p_100 G4ok (by decide +kernel)
+lemma qP_97ok : ∀ e ∈ qP_97, Imp e.1 e.2 := consFloor p_99 (consFloor p_101 (consFloor p_105 (consFloor p_113 (consFloor p_225 (fun e he => by simp at he)))))
+def qPG_97 : List (ℕ × ℕ) := [(99, 3), (101, 5), (105, 5), (113, 3), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_104 : HasGrade 1 (104,6) := mkG p_104 G4ok (by decide +kernel)
+lemma qPG_97ok : ∀ e ∈ qPG_97, HasGrade 1 e := consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_225 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_112 : HasGrade 1 (112,6) := mkG p_112 G4ok (by decide +kernel)
+lemma p_97 : Imp 97 6 := mkPA qP_97ok qPG_97ok (by decide +kernel)
+def qP_98 : List (ℕ × ℕ) := [(99, 3), (102, 5), (106, 5), (114, 5), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_131 : HasGrade 1 (131,5) := mkG p_131 G4ok (by decide +kernel)
+lemma qP_98ok : ∀ e ∈ qP_98, Imp e.1 e.2 := consFloor p_99 (consFloor p_102 (consFloor p_106 (consFloor p_114 (consFloor p_226 (fun e he => by simp at he)))))
+def qPG_98 : List (ℕ × ℕ) := [(99, 3), (102, 5), (106, 5), (114, 5), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_133 : HasGrade 1 (133,5) := mkG p_133 G4ok (by decide +kernel)
+lemma qPG_98ok : ∀ e ∈ qPG_98, HasGrade 1 e := consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_226 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_134 : HasGrade 1 (134,8) := mkG p_134 G4ok (by decide +kernel)
+lemma p_98 : Imp 98 6 := mkPA qP_98ok qPG_98ok (by decide +kernel)
+def qP_100 : List (ℕ × ℕ) := [(101, 5), (102, 5), (108, 5), (116, 5), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_137 : HasGrade 1 (137,7) := mkG p_137 G4ok (by decide +kernel)
+lemma qP_100ok : ∀ e ∈ qP_100, Imp e.1 e.2 := consFloor p_101 (consFloor p_102 (consFloor p_108 (consFloor p_116 (consFloor p_228 (fun e he => by simp at he)))))
+def qPG_100 : List (ℕ × ℕ) := [(101, 5), (102, 5), (108, 5), (116, 5), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_138 : HasGrade 1 (138,6) := mkG p_138 G4ok (by decide +kernel)
+lemma qPG_100ok : ∀ e ∈ qPG_100, HasGrade 1 e := consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_228 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_140 : HasGrade 1 (140,6) := mkG p_140 G4ok (by decide +kernel)
+lemma p_100 : Imp 100 7 := mkPA qP_100ok qPG_100ok (by decide +kernel)
+def qP_104 : List (ℕ × ℕ) := [(105, 5), (106, 5), (108, 5), (120, 3), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_145 : HasGrade 1 (145,5) := mkG p_145 G4ok (by decide +kernel)
+lemma qP_104ok : ∀ e ∈ qP_104, Imp e.1 e.2 := consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_120 (consFloor p_232 (fun e he => by simp at he)))))
+def qPG_104 : List (ℕ × ℕ) := [(105, 5), (106, 5), (108, 5), (120, 3), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_146 : HasGrade 1 (146,6) := mkG p_146 G4ok (by decide +kernel)
+lemma qPG_104ok : ∀ e ∈ qPG_104, HasGrade 1 e := consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_232 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_148 : HasGrade 1 (148,6) := mkG p_148 G4ok (by decide +kernel)
+lemma p_104 : Imp 104 6 := mkPA qP_104ok qPG_104ok (by decide +kernel)
+def qP_112 : List (ℕ × ℕ) := [(113, 3), (114, 5), (116, 5), (120, 3), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_152 : HasGrade 1 (152,5) := mkG p_152 G4ok (by decide +kernel)
+lemma qP_112ok : ∀ e ∈ qP_112, Imp e.1 e.2 := consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_240 (fun e he => by simp at he)))))
+def qPG_112 : List (ℕ × ℕ) := [(113, 3), (114, 5), (116, 5), (120, 3), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_161 : HasGrade 1 (161,5) := mkG p_161 G4ok (by decide +kernel)
+lemma qPG_112ok : ∀ e ∈ qPG_112, HasGrade 1 e := consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_240 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_162 : HasGrade 1 (162,6) := mkG p_162 G4ok (by decide +kernel)
+lemma p_112 : Imp 112 6 := mkPA qP_112ok qPG_112ok (by decide +kernel)
+def qP_131 : List (ℕ × ℕ) := [(135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_164 : HasGrade 1 (164,6) := mkG p_164 G4ok (by decide +kernel)
+lemma qP_131ok : ∀ e ∈ qP_131, Imp e.1 e.2 := consFloor p_135 (consFloor p_139 (consFloor p_147 (consFloor p_163 (consFloor p_195 (fun e he => by simp at he)))))
+def qPG_131 : List (ℕ × ℕ) := [(135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_168 : HasGrade 1 (168,5) := mkG p_168 G4ok (by decide +kernel)
+lemma qPG_131ok : ∀ e ∈ qPG_131, HasGrade 1 e := consGrade g_135 (consGrade g_139 (consGrade g_147 (consGrade g_163 (consGrade g_195 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_176 : HasGrade 1 (176,6) := mkG p_176 G4ok (by decide +kernel)
+lemma p_131 : Imp 131 5 := mkPA qP_131ok qPG_131ok (by decide +kernel)
+def qP_133 : List (ℕ × ℕ) := [(135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_193 : HasGrade 1 (193,4) := mkG p_193 G4ok (by decide +kernel)
+lemma qP_133ok : ∀ e ∈ qP_133, Imp e.1 e.2 := consFloor p_135 (consFloor p_141 (consFloor p_149 (consFloor p_165 (consFloor p_197 (fun e he => by simp at he)))))
+def qPG_133 : List (ℕ × ℕ) := [(135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_194 : HasGrade 1 (194,6) := mkG p_194 G4ok (by decide +kernel)
+lemma qPG_133ok : ∀ e ∈ qPG_133, HasGrade 1 e := consGrade g_135 (consGrade g_141 (consGrade g_149 (consGrade g_165 (consGrade g_197 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_196 : HasGrade 1 (196,6) := mkG p_196 G4ok (by decide +kernel)
+lemma p_133 : Imp 133 5 := mkPA qP_133ok qPG_133ok (by decide +kernel)
+def qP_134 : List (ℕ × ℕ) := [(135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_200 : HasGrade 1 (200,6) := mkG p_200 G4ok (by decide +kernel)
+lemma qP_134ok : ∀ e ∈ qP_134, Imp e.1 e.2 := consFloor p_135 (consFloor p_142 (consFloor p_150 (consFloor p_166 (consFloor p_198 (fun e he => by simp at he)))))
+def qPG_134 : List (ℕ × ℕ) := [(135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_208 : HasGrade 1 (208,4) := mkG p_208 G4ok (by decide +kernel)
+lemma qPG_134ok : ∀ e ∈ qPG_134, HasGrade 1 e := consGrade g_135 (consGrade g_142 (consGrade g_150 (consGrade g_166 (consGrade g_198 (fun e he => by simp at he)))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_224 : HasGrade 1 (224,4) := mkG p_224 G4ok (by decide +kernel)
+lemma p_134 : Imp 134 8 := mkPA qP_134ok qPG_134ok (by decide +kernel)
+def qP_137 : List (ℕ × ℕ) := [(139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_137ok : ∀ e ∈ qP_137, Imp e.1 e.2 := consFloor p_139 (consFloor p_141 (consFloor p_153 (consFloor p_169 (consFloor p_201 (fun e he => by simp at he)))))
+def qPG_137 : List (ℕ × ℕ) := [(139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_137ok : ∀ e ∈ qPG_137, HasGrade 1 e := consGrade g_139 (consGrade g_141 (consGrade g_153 (consGrade g_169 (consGrade g_201 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_137 : Imp 137 7 := mkPA qP_137ok qPG_137ok (by decide +kernel)
+def qP_138 : List (ℕ × ℕ) := [(139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_138ok : ∀ e ∈ qP_138, Imp e.1 e.2 := consFloor p_139 (consFloor p_142 (consFloor p_154 (consFloor p_170 (consFloor p_202 (fun e he => by simp at he)))))
+def qPG_138 : List (ℕ × ℕ) := [(139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_138ok : ∀ e ∈ qPG_138, HasGrade 1 e := consGrade g_139 (consGrade g_142 (consGrade g_154 (consGrade g_170 (consGrade g_202 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_138 : Imp 138 6 := mkPA qP_138ok qPG_138ok (by decide +kernel)
+def qP_140 : List (ℕ × ℕ) := [(141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_140ok : ∀ e ∈ qP_140, Imp e.1 e.2 := consFloor p_141 (consFloor p_142 (consFloor p_156 (consFloor p_172 (consFloor p_204 (fun e he => by simp at he)))))
+def qPG_140 : List (ℕ × ℕ) := [(141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_140ok : ∀ e ∈ qPG_140, HasGrade 1 e := consGrade g_141 (consGrade g_142 (consGrade g_156 (consGrade g_172 (consGrade g_204 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_140 : Imp 140 6 := mkPA qP_140ok qPG_140ok (by decide +kernel)
+def qP_145 : List (ℕ × ℕ) := [(147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_145ok : ∀ e ∈ qP_145, Imp e.1 e.2 := consFloor p_147 (consFloor p_149 (consFloor p_153 (consFloor p_177 (consFloor p_209 (fun e he => by simp at he)))))
+def qPG_145 : List (ℕ × ℕ) := [(147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_145ok : ∀ e ∈ qPG_145, HasGrade 1 e := consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_177 (consGrade g_209 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_145 : Imp 145 5 := mkPA qP_145ok qPG_145ok (by decide +kernel)
+def qP_146 : List (ℕ × ℕ) := [(147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_146ok : ∀ e ∈ qP_146, Imp e.1 e.2 := consFloor p_147 (consFloor p_150 (consFloor p_154 (consFloor p_178 (consFloor p_210 (fun e he => by simp at he)))))
+def qPG_146 : List (ℕ × ℕ) := [(147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_146ok : ∀ e ∈ qPG_146, HasGrade 1 e := consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_178 (consGrade g_210 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_146 : Imp 146 6 := mkPA qP_146ok qPG_146ok (by decide +kernel)
+def qP_148 : List (ℕ × ℕ) := [(149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_148ok : ∀ e ∈ qP_148, Imp e.1 e.2 := consFloor p_149 (consFloor p_150 (consFloor p_156 (consFloor p_180 (consFloor p_212 (fun e he => by simp at he)))))
+def qPG_148 : List (ℕ × ℕ) := [(149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_148ok : ∀ e ∈ qPG_148, HasGrade 1 e := consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_180 (consGrade g_212 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_148 : Imp 148 6 := mkPA qP_148ok qPG_148ok (by decide +kernel)
+def qP_152 : List (ℕ × ℕ) := [(153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_152ok : ∀ e ∈ qP_152, Imp e.1 e.2 := consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_184 (consFloor p_216 (fun e he => by simp at he)))))
+def qPG_152 : List (ℕ × ℕ) := [(153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_152ok : ∀ e ∈ qPG_152, HasGrade 1 e := consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_184 (consGrade g_216 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_152 : Imp 152 5 := mkPA qP_152ok qPG_152ok (by decide +kernel)
+def qP_161 : List (ℕ × ℕ) := [(163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_161ok : ∀ e ∈ qP_161, Imp e.1 e.2 := consFloor p_163 (consFloor p_165 (consFloor p_169 (consFloor p_177 (consFloor p_225 (fun e he => by simp at he)))))
+def qPG_161 : List (ℕ × ℕ) := [(163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_161ok : ∀ e ∈ qPG_161, HasGrade 1 e := consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_225 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_161 : Imp 161 5 := mkPA qP_161ok qPG_161ok (by decide +kernel)
+def qP_162 : List (ℕ × ℕ) := [(163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_162ok : ∀ e ∈ qP_162, Imp e.1 e.2 := consFloor p_163 (consFloor p_166 (consFloor p_170 (consFloor p_178 (consFloor p_226 (fun e he => by simp at he)))))
+def qPG_162 : List (ℕ × ℕ) := [(163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_162ok : ∀ e ∈ qPG_162, HasGrade 1 e := consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_226 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_162 : Imp 162 6 := mkPA qP_162ok qPG_162ok (by decide +kernel)
+def qP_164 : List (ℕ × ℕ) := [(165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_164ok : ∀ e ∈ qP_164, Imp e.1 e.2 := consFloor p_165 (consFloor p_166 (consFloor p_172 (consFloor p_180 (consFloor p_228 (fun e he => by simp at he)))))
+def qPG_164 : List (ℕ × ℕ) := [(165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_164ok : ∀ e ∈ qPG_164, HasGrade 1 e := consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_228 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_164 : Imp 164 6 := mkPA qP_164ok qPG_164ok (by decide +kernel)
+def qP_168 : List (ℕ × ℕ) := [(169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_168ok : ∀ e ∈ qP_168, Imp e.1 e.2 := consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_184 (consFloor p_232 (fun e he => by simp at he)))))
+def qPG_168 : List (ℕ × ℕ) := [(169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_168ok : ∀ e ∈ qPG_168, HasGrade 1 e := consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_232 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_168 : Imp 168 5 := mkPA qP_168ok qPG_168ok (by decide +kernel)
+def qP_176 : List (ℕ × ℕ) := [(177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_176ok : ∀ e ∈ qP_176, Imp e.1 e.2 := consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_240 (fun e he => by simp at he)))))
+def qPG_176 : List (ℕ × ℕ) := [(177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_176ok : ∀ e ∈ qPG_176, HasGrade 1 e := consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_176 : Imp 176 6 := mkPA qP_176ok qPG_176ok (by decide +kernel)
+def qP_193 : List (ℕ × ℕ) := [(195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_193ok : ∀ e ∈ qP_193, Imp e.1 e.2 := consFloor p_195 (consFloor p_197 (consFloor p_201 (consFloor p_209 (consFloor p_225 (fun e he => by simp at he)))))
+def qPG_193 : List (ℕ × ℕ) := [(195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_193ok : ∀ e ∈ qPG_193, HasGrade 1 e := consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_193 : Imp 193 4 := mkPA qP_193ok qPG_193ok (by decide +kernel)
+def qP_194 : List (ℕ × ℕ) := [(195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_194ok : ∀ e ∈ qP_194, Imp e.1 e.2 := consFloor p_195 (consFloor p_198 (consFloor p_202 (consFloor p_210 (consFloor p_226 (fun e he => by simp at he)))))
+def qPG_194 : List (ℕ × ℕ) := [(195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_194ok : ∀ e ∈ qPG_194, HasGrade 1 e := consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_194 : Imp 194 6 := mkPA qP_194ok qPG_194ok (by decide +kernel)
+def qP_196 : List (ℕ × ℕ) := [(197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_196ok : ∀ e ∈ qP_196, Imp e.1 e.2 := consFloor p_197 (consFloor p_198 (consFloor p_204 (consFloor p_212 (consFloor p_228 (fun e he => by simp at he)))))
+def qPG_196 : List (ℕ × ℕ) := [(197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_196ok : ∀ e ∈ qPG_196, HasGrade 1 e := consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_196 : Imp 196 6 := mkPA qP_196ok qPG_196ok (by decide +kernel)
+def qP_200 : List (ℕ × ℕ) := [(201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_200ok : ∀ e ∈ qP_200, Imp e.1 e.2 := consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_216 (consFloor p_232 (fun e he => by simp at he)))))
+def qPG_200 : List (ℕ × ℕ) := [(201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_200ok : ∀ e ∈ qPG_200, HasGrade 1 e := consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_200 : Imp 200 6 := mkPA qP_200ok qPG_200ok (by decide +kernel)
+def qP_208 : List (ℕ × ℕ) := [(209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_208ok : ∀ e ∈ qP_208, Imp e.1 e.2 := consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_240 (fun e he => by simp at he)))))
+def qPG_208 : List (ℕ × ℕ) := [(209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_208ok : ∀ e ∈ qPG_208, HasGrade 1 e := consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_208 : Imp 208 4 := mkPA qP_208ok qPG_208ok (by decide +kernel)
+def qP_224 : List (ℕ × ℕ) := [(225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_224ok : ∀ e ∈ qP_224, Imp e.1 e.2 := consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))
+def qPG_224 : List (ℕ × ℕ) := [(225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_224ok : ∀ e ∈ qPG_224, HasGrade 1 e := consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_224 : Imp 224 4 := mkPA qP_224ok qPG_224ok (by decide +kernel)
+def qG_7 : List (ℕ × ℕ) := [(15, 5), (23, 5), (39, 5), (71, 5), (135, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_7ok : ∀ e ∈ qG_7, HasGrade 1 e := consGrade g_15 (consGrade g_23 (consGrade g_39 (consGrade g_71 (consGrade g_135 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_7 : HasGrade 1 (7,8) := mkGA p_7 qG_7ok (by decide +kernel)
+def qG_11 : List (ℕ × ℕ) := [(15, 5), (27, 5), (43, 5), (75, 5), (139, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_11ok : ∀ e ∈ qG_11, HasGrade 1 e := consGrade g_15 (consGrade g_27 (consGrade g_43 (consGrade g_75 (consGrade g_139 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_11 : HasGrade 1 (11,7) := mkGA p_11 qG_11ok (by decide +kernel)
+def qG_13 : List (ℕ × ℕ) := [(15, 5), (29, 5), (45, 5), (77, 5), (141, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_13ok : ∀ e ∈ qG_13, HasGrade 1 e := consGrade g_15 (consGrade g_29 (consGrade g_45 (consGrade g_77 (consGrade g_141 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_13 : HasGrade 1 (13,7) := mkGA p_13 qG_13ok (by decide +kernel)
+def qG_14 : List (ℕ × ℕ) := [(15, 5), (30, 5), (46, 5), (78, 7), (142, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_14ok : ∀ e ∈ qG_14, HasGrade 1 e := consGrade g_15 (consGrade g_30 (consGrade g_46 (consGrade g_78 (consGrade g_142 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_14 : HasGrade 1 (14,8) := mkGA p_14 qG_14ok (by decide +kernel)
+def qG_19 : List (ℕ × ℕ) := [(23, 5), (27, 5), (51, 5), (83, 5), (147, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_19ok : ∀ e ∈ qG_19, HasGrade 1 e := consGrade g_23 (consGrade g_27 (consGrade g_51 (consGrade g_83 (consGrade g_147 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_19 : HasGrade 1 (19,7) := mkGA p_19 qG_19ok (by decide +kernel)
+def qG_21 : List (ℕ × ℕ) := [(23, 5), (29, 5), (53, 5), (85, 3), (149, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_21ok : ∀ e ∈ qG_21, HasGrade 1 e := consGrade g_23 (consGrade g_29 (consGrade g_53 (consGrade g_85 (consGrade g_149 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_21 : HasGrade 1 (21,6) := mkGA p_21 qG_21ok (by decide +kernel)
+def qG_22 : List (ℕ × ℕ) := [(23, 5), (30, 5), (54, 7), (86, 5), (150, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_22ok : ∀ e ∈ qG_22, HasGrade 1 e := consGrade g_23 (consGrade g_30 (consGrade g_54 (consGrade g_86 (consGrade g_150 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_22 : HasGrade 1 (22,8) := mkGA p_22 qG_22ok (by decide +kernel)
+def qG_25 : List (ℕ × ℕ) := [(27, 5), (29, 5), (57, 5), (89, 5), (153, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_25ok : ∀ e ∈ qG_25, HasGrade 1 e := consGrade g_27 (consGrade g_29 (consGrade g_57 (consGrade g_89 (consGrade g_153 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_25 : HasGrade 1 (25,7) := mkGA p_25 qG_25ok (by decide +kernel)
+def qG_26 : List (ℕ × ℕ) := [(27, 5), (30, 5), (58, 5), (90, 5), (154, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_26ok : ∀ e ∈ qG_26, HasGrade 1 e := consGrade g_27 (consGrade g_30 (consGrade g_58 (consGrade g_90 (consGrade g_154 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_26 : HasGrade 1 (26,6) := mkGA p_26 qG_26ok (by decide +kernel)
+def qG_28 : List (ℕ × ℕ) := [(29, 5), (30, 5), (60, 5), (92, 5), (156, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_28ok : ∀ e ∈ qG_28, HasGrade 1 e := consGrade g_29 (consGrade g_30 (consGrade g_60 (consGrade g_92 (consGrade g_156 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_28 : HasGrade 1 (28,7) := mkGA p_28 qG_28ok (by decide +kernel)
+def qG_35 : List (ℕ × ℕ) := [(39, 5), (43, 5), (51, 5), (99, 3), (163, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_35ok : ∀ e ∈ qG_35, HasGrade 1 e := consGrade g_39 (consGrade g_43 (consGrade g_51 (consGrade g_99 (consGrade g_163 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_35 : HasGrade 1 (35,6) := mkGA p_35 qG_35ok (by decide +kernel)
+def qG_37 : List (ℕ × ℕ) := [(39, 5), (45, 5), (53, 5), (101, 5), (165, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_37ok : ∀ e ∈ qG_37, HasGrade 1 e := consGrade g_39 (consGrade g_45 (consGrade g_53 (consGrade g_101 (consGrade g_165 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_37 : HasGrade 1 (37,7) := mkGA p_37 qG_37ok (by decide +kernel)
+def qG_38 : List (ℕ × ℕ) := [(39, 5), (46, 5), (54, 7), (102, 5), (166, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_38ok : ∀ e ∈ qG_38, HasGrade 1 e := consGrade g_39 (consGrade g_46 (consGrade g_54 (consGrade g_102 (consGrade g_166 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_38 : HasGrade 1 (38,8) := mkGA p_38 qG_38ok (by decide +kernel)
+def qG_41 : List (ℕ × ℕ) := [(43, 5), (45, 5), (57, 5), (105, 5), (169, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_41ok : ∀ e ∈ qG_41, HasGrade 1 e := consGrade g_43 (consGrade g_45 (consGrade g_57 (consGrade g_105 (consGrade g_169 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_41 : HasGrade 1 (41,7) := mkGA p_41 qG_41ok (by decide +kernel)
+def qG_42 : List (ℕ × ℕ) := [(43, 5), (46, 5), (58, 5), (106, 5), (170, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_42ok : ∀ e ∈ qG_42, HasGrade 1 e := consGrade g_43 (consGrade g_46 (consGrade g_58 (consGrade g_106 (consGrade g_170 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_42 : HasGrade 1 (42,7) := mkGA p_42 qG_42ok (by decide +kernel)
+def qG_44 : List (ℕ × ℕ) := [(45, 5), (46, 5), (60, 5), (108, 5), (172, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_44ok : ∀ e ∈ qG_44, HasGrade 1 e := consGrade g_45 (consGrade g_46 (consGrade g_60 (consGrade g_108 (consGrade g_172 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_44 : HasGrade 1 (44,6) := mkGA p_44 qG_44ok (by decide +kernel)
+def qG_49 : List (ℕ × ℕ) := [(51, 5), (53, 5), (57, 5), (113, 3), (177, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_49ok : ∀ e ∈ qG_49, HasGrade 1 e := consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_113 (consGrade g_177 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_49 : HasGrade 1 (49,6) := mkGA p_49 qG_49ok (by decide +kernel)
+def qG_50 : List (ℕ × ℕ) := [(51, 5), (54, 7), (58, 5), (114, 5), (178, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_50ok : ∀ e ∈ qG_50, HasGrade 1 e := consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_114 (consGrade g_178 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_50 : HasGrade 1 (50,8) := mkGA p_50 qG_50ok (by decide +kernel)
+def qG_52 : List (ℕ × ℕ) := [(53, 5), (54, 7), (60, 5), (116, 5), (180, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_52ok : ∀ e ∈ qG_52, HasGrade 1 e := consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_116 (consGrade g_180 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_52 : HasGrade 1 (52,8) := mkGA p_52 qG_52ok (by decide +kernel)
+def qG_56 : List (ℕ × ℕ) := [(57, 5), (58, 5), (60, 5), (120, 3), (184, 3)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_56ok : ∀ e ∈ qG_56, HasGrade 1 e := consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_120 (consGrade g_184 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_56 : HasGrade 1 (56,6) := mkGA p_56 qG_56ok (by decide +kernel)
+def qG_67 : List (ℕ × ℕ) := [(71, 5), (75, 5), (83, 5), (99, 3), (195, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_67ok : ∀ e ∈ qG_67, HasGrade 1 e := consGrade g_71 (consGrade g_75 (consGrade g_83 (consGrade g_99 (consGrade g_195 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_67 : HasGrade 1 (67,6) := mkGA p_67 qG_67ok (by decide +kernel)
+def qG_69 : List (ℕ × ℕ) := [(71, 5), (77, 5), (85, 3), (101, 5), (197, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_69ok : ∀ e ∈ qG_69, HasGrade 1 e := consGrade g_71 (consGrade g_77 (consGrade g_85 (consGrade g_101 (consGrade g_197 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_69 : HasGrade 1 (69,6) := mkGA p_69 qG_69ok (by decide +kernel)
+def qG_70 : List (ℕ × ℕ) := [(71, 5), (78, 7), (86, 5), (102, 5), (198, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_70ok : ∀ e ∈ qG_70, HasGrade 1 e := consGrade g_71 (consGrade g_78 (consGrade g_86 (consGrade g_102 (consGrade g_198 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_70 : HasGrade 1 (70,8) := mkGA p_70 qG_70ok (by decide +kernel)
+def qG_73 : List (ℕ × ℕ) := [(75, 5), (77, 5), (89, 5), (105, 5), (201, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_73ok : ∀ e ∈ qG_73, HasGrade 1 e := consGrade g_75 (consGrade g_77 (consGrade g_89 (consGrade g_105 (consGrade g_201 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_73 : HasGrade 1 (73,7) := mkGA p_73 qG_73ok (by decide +kernel)
+def qG_74 : List (ℕ × ℕ) := [(75, 5), (78, 7), (90, 5), (106, 5), (202, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_74ok : ∀ e ∈ qG_74, HasGrade 1 e := consGrade g_75 (consGrade g_78 (consGrade g_90 (consGrade g_106 (consGrade g_202 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_74 : HasGrade 1 (74,8) := mkGA p_74 qG_74ok (by decide +kernel)
+def qG_76 : List (ℕ × ℕ) := [(77, 5), (78, 7), (92, 5), (108, 5), (204, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_76ok : ∀ e ∈ qG_76, HasGrade 1 e := consGrade g_77 (consGrade g_78 (consGrade g_92 (consGrade g_108 (consGrade g_204 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_76 : HasGrade 1 (76,8) := mkGA p_76 qG_76ok (by decide +kernel)
+def qG_81 : List (ℕ × ℕ) := [(83, 5), (85, 3), (89, 5), (113, 3), (209, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_81ok : ∀ e ∈ qG_81, HasGrade 1 e := consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_113 (consGrade g_209 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_81 : HasGrade 1 (81,6) := mkGA p_81 qG_81ok (by decide +kernel)
+def qG_82 : List (ℕ × ℕ) := [(83, 5), (86, 5), (90, 5), (114, 5), (210, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_82ok : ∀ e ∈ qG_82, HasGrade 1 e := consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_114 (consGrade g_210 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_82 : HasGrade 1 (82,7) := mkGA p_82 qG_82ok (by decide +kernel)
+def qG_84 : List (ℕ × ℕ) := [(85, 3), (86, 5), (92, 5), (116, 5), (212, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_84ok : ∀ e ∈ qG_84, HasGrade 1 e := consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_116 (consGrade g_212 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_84 : HasGrade 1 (84,6) := mkGA p_84 qG_84ok (by decide +kernel)
+def qG_88 : List (ℕ × ℕ) := [(89, 5), (90, 5), (92, 5), (120, 3), (216, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_88ok : ∀ e ∈ qG_88, HasGrade 1 e := consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_120 (consGrade g_216 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_88 : HasGrade 1 (88,6) := mkGA p_88 qG_88ok (by decide +kernel)
+def qG_97 : List (ℕ × ℕ) := [(99, 3), (101, 5), (105, 5), (113, 3), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_97ok : ∀ e ∈ qG_97, HasGrade 1 e := consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_225 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_97 : HasGrade 1 (97,6) := mkGA p_97 qG_97ok (by decide +kernel)
+def qG_98 : List (ℕ × ℕ) := [(99, 3), (102, 5), (106, 5), (114, 5), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_98ok : ∀ e ∈ qG_98, HasGrade 1 e := consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_226 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_98 : HasGrade 1 (98,6) := mkGA p_98 qG_98ok (by decide +kernel)
+def qG_100 : List (ℕ × ℕ) := [(101, 5), (102, 5), (108, 5), (116, 5), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_100ok : ∀ e ∈ qG_100, HasGrade 1 e := consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_228 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_100 : HasGrade 1 (100,7) := mkGA p_100 qG_100ok (by decide +kernel)
+def qG_104 : List (ℕ × ℕ) := [(105, 5), (106, 5), (108, 5), (120, 3), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_104ok : ∀ e ∈ qG_104, HasGrade 1 e := consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_232 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_104 : HasGrade 1 (104,6) := mkGA p_104 qG_104ok (by decide +kernel)
+def qG_112 : List (ℕ × ℕ) := [(113, 3), (114, 5), (116, 5), (120, 3), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_112ok : ∀ e ∈ qG_112, HasGrade 1 e := consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_112 : HasGrade 1 (112,6) := mkGA p_112 qG_112ok (by decide +kernel)
+def qG_131 : List (ℕ × ℕ) := [(135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_131ok : ∀ e ∈ qG_131, HasGrade 1 e := consGrade g_135 (consGrade g_139 (consGrade g_147 (consGrade g_163 (consGrade g_195 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_131 : HasGrade 1 (131,5) := mkGA p_131 qG_131ok (by decide +kernel)
+def qG_133 : List (ℕ × ℕ) := [(135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_133ok : ∀ e ∈ qG_133, HasGrade 1 e := consGrade g_135 (consGrade g_141 (consGrade g_149 (consGrade g_165 (consGrade g_197 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_133 : HasGrade 1 (133,5) := mkGA p_133 qG_133ok (by decide +kernel)
+def qG_134 : List (ℕ × ℕ) := [(135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_134ok : ∀ e ∈ qG_134, HasGrade 1 e := consGrade g_135 (consGrade g_142 (consGrade g_150 (consGrade g_166 (consGrade g_198 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_134 : HasGrade 1 (134,8) := mkGA p_134 qG_134ok (by decide +kernel)
+def qG_137 : List (ℕ × ℕ) := [(139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_137ok : ∀ e ∈ qG_137, HasGrade 1 e := consGrade g_139 (consGrade g_141 (consGrade g_153 (consGrade g_169 (consGrade g_201 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_137 : HasGrade 1 (137,7) := mkGA p_137 qG_137ok (by decide +kernel)
+def qG_138 : List (ℕ × ℕ) := [(139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_138ok : ∀ e ∈ qG_138, HasGrade 1 e := consGrade g_139 (consGrade g_142 (consGrade g_154 (consGrade g_170 (consGrade g_202 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_138 : HasGrade 1 (138,6) := mkGA p_138 qG_138ok (by decide +kernel)
+def qG_140 : List (ℕ × ℕ) := [(141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_140ok : ∀ e ∈ qG_140, HasGrade 1 e := consGrade g_141 (consGrade g_142 (consGrade g_156 (consGrade g_172 (consGrade g_204 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_140 : HasGrade 1 (140,6) := mkGA p_140 qG_140ok (by decide +kernel)
+def qG_145 : List (ℕ × ℕ) := [(147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_145ok : ∀ e ∈ qG_145, HasGrade 1 e := consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_177 (consGrade g_209 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_145 : HasGrade 1 (145,5) := mkGA p_145 qG_145ok (by decide +kernel)
+def qG_146 : List (ℕ × ℕ) := [(147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_146ok : ∀ e ∈ qG_146, HasGrade 1 e := consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_178 (consGrade g_210 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_146 : HasGrade 1 (146,6) := mkGA p_146 qG_146ok (by decide +kernel)
+def qG_148 : List (ℕ × ℕ) := [(149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_148ok : ∀ e ∈ qG_148, HasGrade 1 e := consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_180 (consGrade g_212 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_148 : HasGrade 1 (148,6) := mkGA p_148 qG_148ok (by decide +kernel)
+def qG_152 : List (ℕ × ℕ) := [(153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_152ok : ∀ e ∈ qG_152, HasGrade 1 e := consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_184 (consGrade g_216 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_152 : HasGrade 1 (152,5) := mkGA p_152 qG_152ok (by decide +kernel)
+def qG_161 : List (ℕ × ℕ) := [(163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_161ok : ∀ e ∈ qG_161, HasGrade 1 e := consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_225 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_161 : HasGrade 1 (161,5) := mkGA p_161 qG_161ok (by decide +kernel)
+def qG_162 : List (ℕ × ℕ) := [(163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_162ok : ∀ e ∈ qG_162, HasGrade 1 e := consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_226 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_162 : HasGrade 1 (162,6) := mkGA p_162 qG_162ok (by decide +kernel)
+def qG_164 : List (ℕ × ℕ) := [(165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_164ok : ∀ e ∈ qG_164, HasGrade 1 e := consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_228 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_164 : HasGrade 1 (164,6) := mkGA p_164 qG_164ok (by decide +kernel)
+def qG_168 : List (ℕ × ℕ) := [(169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_168ok : ∀ e ∈ qG_168, HasGrade 1 e := consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_232 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_168 : HasGrade 1 (168,5) := mkGA p_168 qG_168ok (by decide +kernel)
+def qG_176 : List (ℕ × ℕ) := [(177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_176ok : ∀ e ∈ qG_176, HasGrade 1 e := consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_176 : HasGrade 1 (176,6) := mkGA p_176 qG_176ok (by decide +kernel)
+def qG_193 : List (ℕ × ℕ) := [(195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_193ok : ∀ e ∈ qG_193, HasGrade 1 e := consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_193 : HasGrade 1 (193,4) := mkGA p_193 qG_193ok (by decide +kernel)
+def qG_194 : List (ℕ × ℕ) := [(195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_194ok : ∀ e ∈ qG_194, HasGrade 1 e := consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_194 : HasGrade 1 (194,6) := mkGA p_194 qG_194ok (by decide +kernel)
+def qG_196 : List (ℕ × ℕ) := [(197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_196ok : ∀ e ∈ qG_196, HasGrade 1 e := consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_196 : HasGrade 1 (196,6) := mkGA p_196 qG_196ok (by decide +kernel)
+def qG_200 : List (ℕ × ℕ) := [(201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_200ok : ∀ e ∈ qG_200, HasGrade 1 e := consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_200 : HasGrade 1 (200,6) := mkGA p_200 qG_200ok (by decide +kernel)
+def qG_208 : List (ℕ × ℕ) := [(209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_208ok : ∀ e ∈ qG_208, HasGrade 1 e := consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_208 : HasGrade 1 (208,4) := mkGA p_208 qG_208ok (by decide +kernel)
+def qG_224 : List (ℕ × ℕ) := [(225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_224ok : ∀ e ∈ qG_224, HasGrade 1 e := consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_224 : HasGrade 1 (224,4) := mkGA p_224 qG_224ok (by decide +kernel)
 
 def P3 : List (ℕ × ℕ) := [(7, 8), (11, 7), (13, 7), (14, 8), (19, 7), (21, 6), (22, 8), (25, 7), (26, 6), (28, 7), (35, 6), (37, 7), (38, 8), (41, 7), (42, 7), (44, 6), (49, 6), (50, 8), (52, 8), (56, 6), (67, 6), (69, 6), (70, 8), (73, 7), (74, 8), (76, 8), (81, 6), (82, 7), (84, 6), (88, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (131, 5), (133, 5), (134, 8), (137, 7), (138, 6), (140, 6), (145, 5), (146, 6), (148, 6), (152, 5), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4)] ++ P4
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
@@ -6679,119 +7813,371 @@ lemma P3ok : ∀ e ∈ P3, Imp e.1 e.2 := consFloor p_7 (consFloor p_11 (consFlo
 def G3 : List (ℕ × ℕ) := [(7, 8), (11, 7), (13, 7), (14, 8), (19, 7), (21, 6), (22, 8), (25, 7), (26, 6), (28, 7), (35, 6), (37, 7), (38, 8), (41, 7), (42, 7), (44, 6), (49, 6), (50, 8), (52, 8), (56, 6), (67, 6), (69, 6), (70, 8), (73, 7), (74, 8), (76, 8), (81, 6), (82, 7), (84, 6), (88, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (131, 5), (133, 5), (134, 8), (137, 7), (138, 6), (140, 6), (145, 5), (146, 6), (148, 6), (152, 5), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4)] ++ G4
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
 lemma G3ok : ∀ e ∈ G3, HasGrade 1 e := consGrade g_7 (consGrade g_11 (consGrade g_13 (consGrade g_14 (consGrade g_19 (consGrade g_21 (consGrade g_22 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_35 (consGrade g_37 (consGrade g_38 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_67 (consGrade g_69 (consGrade g_70 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_131 (consGrade g_133 (consGrade g_134 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (G4ok))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qP_3 : List (ℕ × ℕ) := [(7, 8), (11, 7), (19, 7), (35, 6), (67, 6), (131, 5), (15, 5), (23, 5), (27, 5), (39, 5), (43, 5), (51, 5), (71, 5), (75, 5), (83, 5), (99, 3), (135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_3ok : ∀ e ∈ qP_3, Imp e.1 e.2 := consFloor p_7 (consFloor p_11 (consFloor p_19 (consFloor p_35 (consFloor p_67 (consFloor p_131 (consFloor p_15 (consFloor p_23 (consFloor p_27 (consFloor p_39 (consFloor p_43 (consFloor p_51 (consFloor p_71 (consFloor p_75 (consFloor p_83 (consFloor p_99 (consFloor p_135 (consFloor p_139 (consFloor p_147 (consFloor p_163 (consFloor p_195 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_3 : List (ℕ × ℕ) := [(7, 8), (11, 7), (19, 7), (35, 6), (67, 6), (131, 5), (15, 5), (23, 5), (27, 5), (39, 5), (43, 5), (51, 5), (71, 5), (75, 5), (83, 5), (99, 3), (135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_3ok : ∀ e ∈ qPG_3, HasGrade 1 e := consGrade g_7 (consGrade g_11 (consGrade g_19 (consGrade g_35 (consGrade g_67 (consGrade g_131 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_39 (consGrade g_43 (consGrade g_51 (consGrade g_71 (consGrade g_75 (consGrade g_83 (consGrade g_99 (consGrade g_135 (consGrade g_139 (consGrade g_147 (consGrade g_163 (consGrade g_195 (fun e he => by simp at he)))))))))))))))))))))
 
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_3 : Imp 3 10 := mkP P3ok G3ok (by decide +kernel)
+lemma p_3 : Imp 3 10 := mkPA qP_3ok qPG_3ok (by decide +kernel)
+def qP_5 : List (ℕ × ℕ) := [(7, 8), (13, 7), (21, 6), (37, 7), (69, 6), (133, 5), (15, 5), (23, 5), (29, 5), (39, 5), (45, 5), (53, 5), (71, 5), (77, 5), (85, 3), (101, 5), (135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_5 : Imp 5 10 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_5ok : ∀ e ∈ qP_5, Imp e.1 e.2 := consFloor p_7 (consFloor p_13 (consFloor p_21 (consFloor p_37 (consFloor p_69 (consFloor p_133 (consFloor p_15 (consFloor p_23 (consFloor p_29 (consFloor p_39 (consFloor p_45 (consFloor p_53 (consFloor p_71 (consFloor p_77 (consFloor p_85 (consFloor p_101 (consFloor p_135 (consFloor p_141 (consFloor p_149 (consFloor p_165 (consFloor p_197 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_5 : List (ℕ × ℕ) := [(7, 8), (13, 7), (21, 6), (37, 7), (69, 6), (133, 5), (15, 5), (23, 5), (29, 5), (39, 5), (45, 5), (53, 5), (71, 5), (77, 5), (85, 3), (101, 5), (135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_6 : Imp 6 11 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_5ok : ∀ e ∈ qPG_5, HasGrade 1 e := consGrade g_7 (consGrade g_13 (consGrade g_21 (consGrade g_37 (consGrade g_69 (consGrade g_133 (consGrade g_15 (consGrade g_23 (consGrade g_29 (consGrade g_39 (consGrade g_45 (consGrade g_53 (consGrade g_71 (consGrade g_77 (consGrade g_85 (consGrade g_101 (consGrade g_135 (consGrade g_141 (consGrade g_149 (consGrade g_165 (consGrade g_197 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_9 : Imp 9 11 := mkP P3ok G3ok (by decide +kernel)
+lemma p_5 : Imp 5 10 := mkPA qP_5ok qPG_5ok (by decide +kernel)
+def qP_6 : List (ℕ × ℕ) := [(7, 8), (14, 8), (22, 8), (38, 8), (70, 8), (134, 8), (15, 5), (23, 5), (30, 5), (39, 5), (46, 5), (54, 7), (71, 5), (78, 7), (86, 5), (102, 5), (135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_10 : Imp 10 10 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_6ok : ∀ e ∈ qP_6, Imp e.1 e.2 := consFloor p_7 (consFloor p_14 (consFloor p_22 (consFloor p_38 (consFloor p_70 (consFloor p_134 (consFloor p_15 (consFloor p_23 (consFloor p_30 (consFloor p_39 (consFloor p_46 (consFloor p_54 (consFloor p_71 (consFloor p_78 (consFloor p_86 (consFloor p_102 (consFloor p_135 (consFloor p_142 (consFloor p_150 (consFloor p_166 (consFloor p_198 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_6 : List (ℕ × ℕ) := [(7, 8), (14, 8), (22, 8), (38, 8), (70, 8), (134, 8), (15, 5), (23, 5), (30, 5), (39, 5), (46, 5), (54, 7), (71, 5), (78, 7), (86, 5), (102, 5), (135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_12 : Imp 12 10 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_6ok : ∀ e ∈ qPG_6, HasGrade 1 e := consGrade g_7 (consGrade g_14 (consGrade g_22 (consGrade g_38 (consGrade g_70 (consGrade g_134 (consGrade g_15 (consGrade g_23 (consGrade g_30 (consGrade g_39 (consGrade g_46 (consGrade g_54 (consGrade g_71 (consGrade g_78 (consGrade g_86 (consGrade g_102 (consGrade g_135 (consGrade g_142 (consGrade g_150 (consGrade g_166 (consGrade g_198 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_17 : Imp 17 8 := mkP P3ok G3ok (by decide +kernel)
+lemma p_6 : Imp 6 11 := mkPA qP_6ok qPG_6ok (by decide +kernel)
+def qP_9 : List (ℕ × ℕ) := [(11, 7), (13, 7), (25, 7), (41, 7), (73, 7), (137, 7), (15, 5), (27, 5), (29, 5), (43, 5), (45, 5), (57, 5), (75, 5), (77, 5), (89, 5), (105, 5), (139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_18 : Imp 18 10 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_9ok : ∀ e ∈ qP_9, Imp e.1 e.2 := consFloor p_11 (consFloor p_13 (consFloor p_25 (consFloor p_41 (consFloor p_73 (consFloor p_137 (consFloor p_15 (consFloor p_27 (consFloor p_29 (consFloor p_43 (consFloor p_45 (consFloor p_57 (consFloor p_75 (consFloor p_77 (consFloor p_89 (consFloor p_105 (consFloor p_139 (consFloor p_141 (consFloor p_153 (consFloor p_169 (consFloor p_201 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_9 : List (ℕ × ℕ) := [(11, 7), (13, 7), (25, 7), (41, 7), (73, 7), (137, 7), (15, 5), (27, 5), (29, 5), (43, 5), (45, 5), (57, 5), (75, 5), (77, 5), (89, 5), (105, 5), (139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_20 : Imp 20 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_9ok : ∀ e ∈ qPG_9, HasGrade 1 e := consGrade g_11 (consGrade g_13 (consGrade g_25 (consGrade g_41 (consGrade g_73 (consGrade g_137 (consGrade g_15 (consGrade g_27 (consGrade g_29 (consGrade g_43 (consGrade g_45 (consGrade g_57 (consGrade g_75 (consGrade g_77 (consGrade g_89 (consGrade g_105 (consGrade g_139 (consGrade g_141 (consGrade g_153 (consGrade g_169 (consGrade g_201 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_24 : Imp 24 8 := mkP P3ok G3ok (by decide +kernel)
+lemma p_9 : Imp 9 11 := mkPA qP_9ok qPG_9ok (by decide +kernel)
+def qP_10 : List (ℕ × ℕ) := [(11, 7), (14, 8), (26, 6), (42, 7), (74, 8), (138, 6), (15, 5), (27, 5), (30, 5), (43, 5), (46, 5), (58, 5), (75, 5), (78, 7), (90, 5), (106, 5), (139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_33 : Imp 33 8 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_10ok : ∀ e ∈ qP_10, Imp e.1 e.2 := consFloor p_11 (consFloor p_14 (consFloor p_26 (consFloor p_42 (consFloor p_74 (consFloor p_138 (consFloor p_15 (consFloor p_27 (consFloor p_30 (consFloor p_43 (consFloor p_46 (consFloor p_58 (consFloor p_75 (consFloor p_78 (consFloor p_90 (consFloor p_106 (consFloor p_139 (consFloor p_142 (consFloor p_154 (consFloor p_170 (consFloor p_202 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_10 : List (ℕ × ℕ) := [(11, 7), (14, 8), (26, 6), (42, 7), (74, 8), (138, 6), (15, 5), (27, 5), (30, 5), (43, 5), (46, 5), (58, 5), (75, 5), (78, 7), (90, 5), (106, 5), (139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_34 : Imp 34 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_10ok : ∀ e ∈ qPG_10, HasGrade 1 e := consGrade g_11 (consGrade g_14 (consGrade g_26 (consGrade g_42 (consGrade g_74 (consGrade g_138 (consGrade g_15 (consGrade g_27 (consGrade g_30 (consGrade g_43 (consGrade g_46 (consGrade g_58 (consGrade g_75 (consGrade g_78 (consGrade g_90 (consGrade g_106 (consGrade g_139 (consGrade g_142 (consGrade g_154 (consGrade g_170 (consGrade g_202 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_36 : Imp 36 10 := mkP P3ok G3ok (by decide +kernel)
+lemma p_10 : Imp 10 10 := mkPA qP_10ok qPG_10ok (by decide +kernel)
+def qP_12 : List (ℕ × ℕ) := [(13, 7), (14, 8), (28, 7), (44, 6), (76, 8), (140, 6), (15, 5), (29, 5), (30, 5), (45, 5), (46, 5), (60, 5), (77, 5), (78, 7), (92, 5), (108, 5), (141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_40 : Imp 40 8 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_12ok : ∀ e ∈ qP_12, Imp e.1 e.2 := consFloor p_13 (consFloor p_14 (consFloor p_28 (consFloor p_44 (consFloor p_76 (consFloor p_140 (consFloor p_15 (consFloor p_29 (consFloor p_30 (consFloor p_45 (consFloor p_46 (consFloor p_60 (consFloor p_77 (consFloor p_78 (consFloor p_92 (consFloor p_108 (consFloor p_141 (consFloor p_142 (consFloor p_156 (consFloor p_172 (consFloor p_204 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_12 : List (ℕ × ℕ) := [(13, 7), (14, 8), (28, 7), (44, 6), (76, 8), (140, 6), (15, 5), (29, 5), (30, 5), (45, 5), (46, 5), (60, 5), (77, 5), (78, 7), (92, 5), (108, 5), (141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_48 : Imp 48 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_12ok : ∀ e ∈ qPG_12, HasGrade 1 e := consGrade g_13 (consGrade g_14 (consGrade g_28 (consGrade g_44 (consGrade g_76 (consGrade g_140 (consGrade g_15 (consGrade g_29 (consGrade g_30 (consGrade g_45 (consGrade g_46 (consGrade g_60 (consGrade g_77 (consGrade g_78 (consGrade g_92 (consGrade g_108 (consGrade g_141 (consGrade g_142 (consGrade g_156 (consGrade g_172 (consGrade g_204 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_65 : Imp 65 9 := mkP P3ok G3ok (by decide +kernel)
+lemma p_12 : Imp 12 10 := mkPA qP_12ok qPG_12ok (by decide +kernel)
+def qP_17 : List (ℕ × ℕ) := [(19, 7), (21, 6), (25, 7), (49, 6), (81, 6), (145, 5), (23, 5), (27, 5), (29, 5), (51, 5), (53, 5), (57, 5), (83, 5), (85, 3), (89, 5), (113, 3), (147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_66 : Imp 66 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_17ok : ∀ e ∈ qP_17, Imp e.1 e.2 := consFloor p_19 (consFloor p_21 (consFloor p_25 (consFloor p_49 (consFloor p_81 (consFloor p_145 (consFloor p_23 (consFloor p_27 (consFloor p_29 (consFloor p_51 (consFloor p_53 (consFloor p_57 (consFloor p_83 (consFloor p_85 (consFloor p_89 (consFloor p_113 (consFloor p_147 (consFloor p_149 (consFloor p_153 (consFloor p_177 (consFloor p_209 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_17 : List (ℕ × ℕ) := [(19, 7), (21, 6), (25, 7), (49, 6), (81, 6), (145, 5), (23, 5), (27, 5), (29, 5), (51, 5), (53, 5), (57, 5), (83, 5), (85, 3), (89, 5), (113, 3), (147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_68 : Imp 68 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_17ok : ∀ e ∈ qPG_17, HasGrade 1 e := consGrade g_19 (consGrade g_21 (consGrade g_25 (consGrade g_49 (consGrade g_81 (consGrade g_145 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_113 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_177 (consGrade g_209 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_72 : Imp 72 9 := mkP P3ok G3ok (by decide +kernel)
+lemma p_17 : Imp 17 8 := mkPA qP_17ok qPG_17ok (by decide +kernel)
+def qP_18 : List (ℕ × ℕ) := [(19, 7), (22, 8), (26, 6), (50, 8), (82, 7), (146, 6), (23, 5), (27, 5), (30, 5), (51, 5), (54, 7), (58, 5), (83, 5), (86, 5), (90, 5), (114, 5), (147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_80 : Imp 80 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_18ok : ∀ e ∈ qP_18, Imp e.1 e.2 := consFloor p_19 (consFloor p_22 (consFloor p_26 (consFloor p_50 (consFloor p_82 (consFloor p_146 (consFloor p_23 (consFloor p_27 (consFloor p_30 (consFloor p_51 (consFloor p_54 (consFloor p_58 (consFloor p_83 (consFloor p_86 (consFloor p_90 (consFloor p_114 (consFloor p_147 (consFloor p_150 (consFloor p_154 (consFloor p_178 (consFloor p_210 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_18 : List (ℕ × ℕ) := [(19, 7), (22, 8), (26, 6), (50, 8), (82, 7), (146, 6), (23, 5), (27, 5), (30, 5), (51, 5), (54, 7), (58, 5), (83, 5), (86, 5), (90, 5), (114, 5), (147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_96 : Imp 96 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_18ok : ∀ e ∈ qPG_18, HasGrade 1 e := consGrade g_19 (consGrade g_22 (consGrade g_26 (consGrade g_50 (consGrade g_82 (consGrade g_146 (consGrade g_23 (consGrade g_27 (consGrade g_30 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_114 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_178 (consGrade g_210 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_129 : Imp 129 8 := mkP P3ok G3ok (by decide +kernel)
+lemma p_18 : Imp 18 10 := mkPA qP_18ok qPG_18ok (by decide +kernel)
+def qP_20 : List (ℕ × ℕ) := [(21, 6), (22, 8), (28, 7), (52, 8), (84, 6), (148, 6), (23, 5), (29, 5), (30, 5), (53, 5), (54, 7), (60, 5), (85, 3), (86, 5), (92, 5), (116, 5), (149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_130 : Imp 130 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_20ok : ∀ e ∈ qP_20, Imp e.1 e.2 := consFloor p_21 (consFloor p_22 (consFloor p_28 (consFloor p_52 (consFloor p_84 (consFloor p_148 (consFloor p_23 (consFloor p_29 (consFloor p_30 (consFloor p_53 (consFloor p_54 (consFloor p_60 (consFloor p_85 (consFloor p_86 (consFloor p_92 (consFloor p_116 (consFloor p_149 (consFloor p_150 (consFloor p_156 (consFloor p_180 (consFloor p_212 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_20 : List (ℕ × ℕ) := [(21, 6), (22, 8), (28, 7), (52, 8), (84, 6), (148, 6), (23, 5), (29, 5), (30, 5), (53, 5), (54, 7), (60, 5), (85, 3), (86, 5), (92, 5), (116, 5), (149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_132 : Imp 132 9 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_20ok : ∀ e ∈ qPG_20, HasGrade 1 e := consGrade g_21 (consGrade g_22 (consGrade g_28 (consGrade g_52 (consGrade g_84 (consGrade g_148 (consGrade g_23 (consGrade g_29 (consGrade g_30 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_116 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_180 (consGrade g_212 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_136 : Imp 136 9 := mkP P3ok G3ok (by decide +kernel)
+lemma p_20 : Imp 20 9 := mkPA qP_20ok qPG_20ok (by decide +kernel)
+def qP_24 : List (ℕ × ℕ) := [(25, 7), (26, 6), (28, 7), (56, 6), (88, 6), (152, 5), (27, 5), (29, 5), (30, 5), (57, 5), (58, 5), (60, 5), (89, 5), (90, 5), (92, 5), (120, 3), (153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_144 : Imp 144 8 := mkP P3ok G3ok (by decide +kernel)
+lemma qP_24ok : ∀ e ∈ qP_24, Imp e.1 e.2 := consFloor p_25 (consFloor p_26 (consFloor p_28 (consFloor p_56 (consFloor p_88 (consFloor p_152 (consFloor p_27 (consFloor p_29 (consFloor p_30 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_120 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_184 (consFloor p_216 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_24 : List (ℕ × ℕ) := [(25, 7), (26, 6), (28, 7), (56, 6), (88, 6), (152, 5), (27, 5), (29, 5), (30, 5), (57, 5), (58, 5), (60, 5), (89, 5), (90, 5), (92, 5), (120, 3), (153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_160 : Imp 160 8 := mkP P3ok G3ok (by decide +kernel)
+lemma qPG_24ok : ∀ e ∈ qPG_24, HasGrade 1 e := consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_56 (consGrade g_88 (consGrade g_152 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_120 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_184 (consGrade g_216 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_192 : Imp 192 8 := mkP P3ok G3ok (by decide +kernel)
+lemma p_24 : Imp 24 8 := mkPA qP_24ok qPG_24ok (by decide +kernel)
+def qP_33 : List (ℕ × ℕ) := [(35, 6), (37, 7), (41, 7), (49, 6), (97, 6), (161, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (99, 3), (101, 5), (105, 5), (113, 3), (163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_3 : HasGrade 1 (3,10) := mkG p_3 G3ok (by decide +kernel)
+lemma qP_33ok : ∀ e ∈ qP_33, Imp e.1 e.2 := consFloor p_35 (consFloor p_37 (consFloor p_41 (consFloor p_49 (consFloor p_97 (consFloor p_161 (consFloor p_39 (consFloor p_43 (consFloor p_45 (consFloor p_51 (consFloor p_53 (consFloor p_57 (consFloor p_99 (consFloor p_101 (consFloor p_105 (consFloor p_113 (consFloor p_163 (consFloor p_165 (consFloor p_169 (consFloor p_177 (consFloor p_225 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_33 : List (ℕ × ℕ) := [(35, 6), (37, 7), (41, 7), (49, 6), (97, 6), (161, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (99, 3), (101, 5), (105, 5), (113, 3), (163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_5 : HasGrade 1 (5,10) := mkG p_5 G3ok (by decide +kernel)
+lemma qPG_33ok : ∀ e ∈ qPG_33, HasGrade 1 e := consGrade g_35 (consGrade g_37 (consGrade g_41 (consGrade g_49 (consGrade g_97 (consGrade g_161 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_6 : HasGrade 1 (6,11) := mkG p_6 G3ok (by decide +kernel)
+lemma p_33 : Imp 33 8 := mkPA qP_33ok qPG_33ok (by decide +kernel)
+def qP_34 : List (ℕ × ℕ) := [(35, 6), (38, 8), (42, 7), (50, 8), (98, 6), (162, 6), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (99, 3), (102, 5), (106, 5), (114, 5), (163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_9 : HasGrade 1 (9,11) := mkG p_9 G3ok (by decide +kernel)
+lemma qP_34ok : ∀ e ∈ qP_34, Imp e.1 e.2 := consFloor p_35 (consFloor p_38 (consFloor p_42 (consFloor p_50 (consFloor p_98 (consFloor p_162 (consFloor p_39 (consFloor p_43 (consFloor p_46 (consFloor p_51 (consFloor p_54 (consFloor p_58 (consFloor p_99 (consFloor p_102 (consFloor p_106 (consFloor p_114 (consFloor p_163 (consFloor p_166 (consFloor p_170 (consFloor p_178 (consFloor p_226 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_34 : List (ℕ × ℕ) := [(35, 6), (38, 8), (42, 7), (50, 8), (98, 6), (162, 6), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (99, 3), (102, 5), (106, 5), (114, 5), (163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_10 : HasGrade 1 (10,10) := mkG p_10 G3ok (by decide +kernel)
+lemma qPG_34ok : ∀ e ∈ qPG_34, HasGrade 1 e := consGrade g_35 (consGrade g_38 (consGrade g_42 (consGrade g_50 (consGrade g_98 (consGrade g_162 (consGrade g_39 (consGrade g_43 (consGrade g_46 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_12 : HasGrade 1 (12,10) := mkG p_12 G3ok (by decide +kernel)
+lemma p_34 : Imp 34 9 := mkPA qP_34ok qPG_34ok (by decide +kernel)
+def qP_36 : List (ℕ × ℕ) := [(37, 7), (38, 8), (44, 6), (52, 8), (100, 7), (164, 6), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (101, 5), (102, 5), (108, 5), (116, 5), (165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_17 : HasGrade 1 (17,8) := mkG p_17 G3ok (by decide +kernel)
+lemma qP_36ok : ∀ e ∈ qP_36, Imp e.1 e.2 := consFloor p_37 (consFloor p_38 (consFloor p_44 (consFloor p_52 (consFloor p_100 (consFloor p_164 (consFloor p_39 (consFloor p_45 (consFloor p_46 (consFloor p_53 (consFloor p_54 (consFloor p_60 (consFloor p_101 (consFloor p_102 (consFloor p_108 (consFloor p_116 (consFloor p_165 (consFloor p_166 (consFloor p_172 (consFloor p_180 (consFloor p_228 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_36 : List (ℕ × ℕ) := [(37, 7), (38, 8), (44, 6), (52, 8), (100, 7), (164, 6), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (101, 5), (102, 5), (108, 5), (116, 5), (165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_18 : HasGrade 1 (18,10) := mkG p_18 G3ok (by decide +kernel)
+lemma qPG_36ok : ∀ e ∈ qPG_36, HasGrade 1 e := consGrade g_37 (consGrade g_38 (consGrade g_44 (consGrade g_52 (consGrade g_100 (consGrade g_164 (consGrade g_39 (consGrade g_45 (consGrade g_46 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_20 : HasGrade 1 (20,9) := mkG p_20 G3ok (by decide +kernel)
+lemma p_36 : Imp 36 10 := mkPA qP_36ok qPG_36ok (by decide +kernel)
+def qP_40 : List (ℕ × ℕ) := [(41, 7), (42, 7), (44, 6), (56, 6), (104, 6), (168, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (105, 5), (106, 5), (108, 5), (120, 3), (169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_24 : HasGrade 1 (24,8) := mkG p_24 G3ok (by decide +kernel)
+lemma qP_40ok : ∀ e ∈ qP_40, Imp e.1 e.2 := consFloor p_41 (consFloor p_42 (consFloor p_44 (consFloor p_56 (consFloor p_104 (consFloor p_168 (consFloor p_43 (consFloor p_45 (consFloor p_46 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_120 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_184 (consFloor p_232 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_40 : List (ℕ × ℕ) := [(41, 7), (42, 7), (44, 6), (56, 6), (104, 6), (168, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (105, 5), (106, 5), (108, 5), (120, 3), (169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_33 : HasGrade 1 (33,8) := mkG p_33 G3ok (by decide +kernel)
+lemma qPG_40ok : ∀ e ∈ qPG_40, HasGrade 1 e := consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_56 (consGrade g_104 (consGrade g_168 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_34 : HasGrade 1 (34,9) := mkG p_34 G3ok (by decide +kernel)
+lemma p_40 : Imp 40 8 := mkPA qP_40ok qPG_40ok (by decide +kernel)
+def qP_48 : List (ℕ × ℕ) := [(49, 6), (50, 8), (52, 8), (56, 6), (112, 6), (176, 6), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (113, 3), (114, 5), (116, 5), (120, 3), (177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_36 : HasGrade 1 (36,10) := mkG p_36 G3ok (by decide +kernel)
+lemma qP_48ok : ∀ e ∈ qP_48, Imp e.1 e.2 := consFloor p_49 (consFloor p_50 (consFloor p_52 (consFloor p_56 (consFloor p_112 (consFloor p_176 (consFloor p_51 (consFloor p_53 (consFloor p_54 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_48 : List (ℕ × ℕ) := [(49, 6), (50, 8), (52, 8), (56, 6), (112, 6), (176, 6), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (113, 3), (114, 5), (116, 5), (120, 3), (177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_40 : HasGrade 1 (40,8) := mkG p_40 G3ok (by decide +kernel)
+lemma qPG_48ok : ∀ e ∈ qPG_48, HasGrade 1 e := consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_112 (consGrade g_176 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_48 : HasGrade 1 (48,9) := mkG p_48 G3ok (by decide +kernel)
+lemma p_48 : Imp 48 9 := mkPA qP_48ok qPG_48ok (by decide +kernel)
+def qP_65 : List (ℕ × ℕ) := [(67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (193, 4), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_65 : HasGrade 1 (65,9) := mkG p_65 G3ok (by decide +kernel)
+lemma qP_65ok : ∀ e ∈ qP_65, Imp e.1 e.2 := consFloor p_67 (consFloor p_69 (consFloor p_73 (consFloor p_81 (consFloor p_97 (consFloor p_193 (consFloor p_71 (consFloor p_75 (consFloor p_77 (consFloor p_83 (consFloor p_85 (consFloor p_89 (consFloor p_99 (consFloor p_101 (consFloor p_105 (consFloor p_113 (consFloor p_195 (consFloor p_197 (consFloor p_201 (consFloor p_209 (consFloor p_225 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_65 : List (ℕ × ℕ) := [(67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (193, 4), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_66 : HasGrade 1 (66,9) := mkG p_66 G3ok (by decide +kernel)
+lemma qPG_65ok : ∀ e ∈ qPG_65, HasGrade 1 e := consGrade g_67 (consGrade g_69 (consGrade g_73 (consGrade g_81 (consGrade g_97 (consGrade g_193 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_68 : HasGrade 1 (68,9) := mkG p_68 G3ok (by decide +kernel)
+lemma p_65 : Imp 65 9 := mkPA qP_65ok qPG_65ok (by decide +kernel)
+def qP_66 : List (ℕ × ℕ) := [(67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (194, 6), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_72 : HasGrade 1 (72,9) := mkG p_72 G3ok (by decide +kernel)
+lemma qP_66ok : ∀ e ∈ qP_66, Imp e.1 e.2 := consFloor p_67 (consFloor p_70 (consFloor p_74 (consFloor p_82 (consFloor p_98 (consFloor p_194 (consFloor p_71 (consFloor p_75 (consFloor p_78 (consFloor p_83 (consFloor p_86 (consFloor p_90 (consFloor p_99 (consFloor p_102 (consFloor p_106 (consFloor p_114 (consFloor p_195 (consFloor p_198 (consFloor p_202 (consFloor p_210 (consFloor p_226 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_66 : List (ℕ × ℕ) := [(67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (194, 6), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_80 : HasGrade 1 (80,9) := mkG p_80 G3ok (by decide +kernel)
+lemma qPG_66ok : ∀ e ∈ qPG_66, HasGrade 1 e := consGrade g_67 (consGrade g_70 (consGrade g_74 (consGrade g_82 (consGrade g_98 (consGrade g_194 (consGrade g_71 (consGrade g_75 (consGrade g_78 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_96 : HasGrade 1 (96,9) := mkG p_96 G3ok (by decide +kernel)
+lemma p_66 : Imp 66 9 := mkPA qP_66ok qPG_66ok (by decide +kernel)
+def qP_68 : List (ℕ × ℕ) := [(69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (196, 6), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_129 : HasGrade 1 (129,8) := mkG p_129 G3ok (by decide +kernel)
+lemma qP_68ok : ∀ e ∈ qP_68, Imp e.1 e.2 := consFloor p_69 (consFloor p_70 (consFloor p_76 (consFloor p_84 (consFloor p_100 (consFloor p_196 (consFloor p_71 (consFloor p_77 (consFloor p_78 (consFloor p_85 (consFloor p_86 (consFloor p_92 (consFloor p_101 (consFloor p_102 (consFloor p_108 (consFloor p_116 (consFloor p_197 (consFloor p_198 (consFloor p_204 (consFloor p_212 (consFloor p_228 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_68 : List (ℕ × ℕ) := [(69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (196, 6), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_130 : HasGrade 1 (130,9) := mkG p_130 G3ok (by decide +kernel)
+lemma qPG_68ok : ∀ e ∈ qPG_68, HasGrade 1 e := consGrade g_69 (consGrade g_70 (consGrade g_76 (consGrade g_84 (consGrade g_100 (consGrade g_196 (consGrade g_71 (consGrade g_77 (consGrade g_78 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_132 : HasGrade 1 (132,9) := mkG p_132 G3ok (by decide +kernel)
+lemma p_68 : Imp 68 9 := mkPA qP_68ok qPG_68ok (by decide +kernel)
+def qP_72 : List (ℕ × ℕ) := [(73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (200, 6), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_136 : HasGrade 1 (136,9) := mkG p_136 G3ok (by decide +kernel)
+lemma qP_72ok : ∀ e ∈ qP_72, Imp e.1 e.2 := consFloor p_73 (consFloor p_74 (consFloor p_76 (consFloor p_88 (consFloor p_104 (consFloor p_200 (consFloor p_75 (consFloor p_77 (consFloor p_78 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_120 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_216 (consFloor p_232 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_72 : List (ℕ × ℕ) := [(73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (200, 6), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_144 : HasGrade 1 (144,8) := mkG p_144 G3ok (by decide +kernel)
+lemma qPG_72ok : ∀ e ∈ qPG_72, HasGrade 1 e := consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_88 (consGrade g_104 (consGrade g_200 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_160 : HasGrade 1 (160,8) := mkG p_160 G3ok (by decide +kernel)
+lemma p_72 : Imp 72 9 := mkPA qP_72ok qPG_72ok (by decide +kernel)
+def qP_80 : List (ℕ × ℕ) := [(81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (208, 4), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_192 : HasGrade 1 (192,8) := mkG p_192 G3ok (by decide +kernel)
+lemma qP_80ok : ∀ e ∈ qP_80, Imp e.1 e.2 := consFloor p_81 (consFloor p_82 (consFloor p_84 (consFloor p_88 (consFloor p_112 (consFloor p_208 (consFloor p_83 (consFloor p_85 (consFloor p_86 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_80 : List (ℕ × ℕ) := [(81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (208, 4), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_80ok : ∀ e ∈ qPG_80, HasGrade 1 e := consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_112 (consGrade g_208 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_80 : Imp 80 9 := mkPA qP_80ok qPG_80ok (by decide +kernel)
+def qP_96 : List (ℕ × ℕ) := [(97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (224, 4), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_96ok : ∀ e ∈ qP_96, Imp e.1 e.2 := consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_224 (consFloor p_99 (consFloor p_101 (consFloor p_102 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_96 : List (ℕ × ℕ) := [(97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (224, 4), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_96ok : ∀ e ∈ qPG_96, HasGrade 1 e := consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_224 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_96 : Imp 96 9 := mkPA qP_96ok qPG_96ok (by decide +kernel)
+def qP_129 : List (ℕ × ℕ) := [(131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_129ok : ∀ e ∈ qP_129, Imp e.1 e.2 := consFloor p_131 (consFloor p_133 (consFloor p_137 (consFloor p_145 (consFloor p_161 (consFloor p_193 (consFloor p_135 (consFloor p_139 (consFloor p_141 (consFloor p_147 (consFloor p_149 (consFloor p_153 (consFloor p_163 (consFloor p_165 (consFloor p_169 (consFloor p_177 (consFloor p_195 (consFloor p_197 (consFloor p_201 (consFloor p_209 (consFloor p_225 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_129 : List (ℕ × ℕ) := [(131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_129ok : ∀ e ∈ qPG_129, HasGrade 1 e := consGrade g_131 (consGrade g_133 (consGrade g_137 (consGrade g_145 (consGrade g_161 (consGrade g_193 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_129 : Imp 129 8 := mkPA qP_129ok qPG_129ok (by decide +kernel)
+def qP_130 : List (ℕ × ℕ) := [(131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_130ok : ∀ e ∈ qP_130, Imp e.1 e.2 := consFloor p_131 (consFloor p_134 (consFloor p_138 (consFloor p_146 (consFloor p_162 (consFloor p_194 (consFloor p_135 (consFloor p_139 (consFloor p_142 (consFloor p_147 (consFloor p_150 (consFloor p_154 (consFloor p_163 (consFloor p_166 (consFloor p_170 (consFloor p_178 (consFloor p_195 (consFloor p_198 (consFloor p_202 (consFloor p_210 (consFloor p_226 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_130 : List (ℕ × ℕ) := [(131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_130ok : ∀ e ∈ qPG_130, HasGrade 1 e := consGrade g_131 (consGrade g_134 (consGrade g_138 (consGrade g_146 (consGrade g_162 (consGrade g_194 (consGrade g_135 (consGrade g_139 (consGrade g_142 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_130 : Imp 130 9 := mkPA qP_130ok qPG_130ok (by decide +kernel)
+def qP_132 : List (ℕ × ℕ) := [(133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_132ok : ∀ e ∈ qP_132, Imp e.1 e.2 := consFloor p_133 (consFloor p_134 (consFloor p_140 (consFloor p_148 (consFloor p_164 (consFloor p_196 (consFloor p_135 (consFloor p_141 (consFloor p_142 (consFloor p_149 (consFloor p_150 (consFloor p_156 (consFloor p_165 (consFloor p_166 (consFloor p_172 (consFloor p_180 (consFloor p_197 (consFloor p_198 (consFloor p_204 (consFloor p_212 (consFloor p_228 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_132 : List (ℕ × ℕ) := [(133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_132ok : ∀ e ∈ qPG_132, HasGrade 1 e := consGrade g_133 (consGrade g_134 (consGrade g_140 (consGrade g_148 (consGrade g_164 (consGrade g_196 (consGrade g_135 (consGrade g_141 (consGrade g_142 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_132 : Imp 132 9 := mkPA qP_132ok qPG_132ok (by decide +kernel)
+def qP_136 : List (ℕ × ℕ) := [(137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_136ok : ∀ e ∈ qP_136, Imp e.1 e.2 := consFloor p_137 (consFloor p_138 (consFloor p_140 (consFloor p_152 (consFloor p_168 (consFloor p_200 (consFloor p_139 (consFloor p_141 (consFloor p_142 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_184 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_216 (consFloor p_232 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_136 : List (ℕ × ℕ) := [(137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_136ok : ∀ e ∈ qPG_136, HasGrade 1 e := consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_152 (consGrade g_168 (consGrade g_200 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_136 : Imp 136 9 := mkPA qP_136ok qPG_136ok (by decide +kernel)
+def qP_144 : List (ℕ × ℕ) := [(145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_144ok : ∀ e ∈ qP_144, Imp e.1 e.2 := consFloor p_145 (consFloor p_146 (consFloor p_148 (consFloor p_152 (consFloor p_176 (consFloor p_208 (consFloor p_147 (consFloor p_149 (consFloor p_150 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_144 : List (ℕ × ℕ) := [(145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_144ok : ∀ e ∈ qPG_144, HasGrade 1 e := consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_176 (consGrade g_208 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_144 : Imp 144 8 := mkPA qP_144ok qPG_144ok (by decide +kernel)
+def qP_160 : List (ℕ × ℕ) := [(161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_160ok : ∀ e ∈ qP_160, Imp e.1 e.2 := consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_224 (consFloor p_163 (consFloor p_165 (consFloor p_166 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_160 : List (ℕ × ℕ) := [(161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_160ok : ∀ e ∈ qPG_160, HasGrade 1 e := consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_224 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_160 : Imp 160 8 := mkPA qP_160ok qPG_160ok (by decide +kernel)
+def qP_192 : List (ℕ × ℕ) := [(193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_192ok : ∀ e ∈ qP_192, Imp e.1 e.2 := consFloor p_193 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (consFloor p_224 (consFloor p_195 (consFloor p_197 (consFloor p_198 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))
+def qPG_192 : List (ℕ × ℕ) := [(193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_192ok : ∀ e ∈ qPG_192, HasGrade 1 e := consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_192 : Imp 192 8 := mkPA qP_192ok qPG_192ok (by decide +kernel)
+def qG_3 : List (ℕ × ℕ) := [(7, 8), (11, 7), (19, 7), (35, 6), (67, 6), (131, 5), (15, 5), (23, 5), (27, 5), (39, 5), (43, 5), (51, 5), (71, 5), (75, 5), (83, 5), (99, 3), (135, 3), (139, 4), (147, 4), (163, 2), (195, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_3ok : ∀ e ∈ qG_3, HasGrade 1 e := consGrade g_7 (consGrade g_11 (consGrade g_19 (consGrade g_35 (consGrade g_67 (consGrade g_131 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_39 (consGrade g_43 (consGrade g_51 (consGrade g_71 (consGrade g_75 (consGrade g_83 (consGrade g_99 (consGrade g_135 (consGrade g_139 (consGrade g_147 (consGrade g_163 (consGrade g_195 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_3 : HasGrade 1 (3,10) := mkGA p_3 qG_3ok (by decide +kernel)
+def qG_5 : List (ℕ × ℕ) := [(7, 8), (13, 7), (21, 6), (37, 7), (69, 6), (133, 5), (15, 5), (23, 5), (29, 5), (39, 5), (45, 5), (53, 5), (71, 5), (77, 5), (85, 3), (101, 5), (135, 3), (141, 4), (149, 2), (165, 4), (197, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_5ok : ∀ e ∈ qG_5, HasGrade 1 e := consGrade g_7 (consGrade g_13 (consGrade g_21 (consGrade g_37 (consGrade g_69 (consGrade g_133 (consGrade g_15 (consGrade g_23 (consGrade g_29 (consGrade g_39 (consGrade g_45 (consGrade g_53 (consGrade g_71 (consGrade g_77 (consGrade g_85 (consGrade g_101 (consGrade g_135 (consGrade g_141 (consGrade g_149 (consGrade g_165 (consGrade g_197 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_5 : HasGrade 1 (5,10) := mkGA p_5 qG_5ok (by decide +kernel)
+def qG_6 : List (ℕ × ℕ) := [(7, 8), (14, 8), (22, 8), (38, 8), (70, 8), (134, 8), (15, 5), (23, 5), (30, 5), (39, 5), (46, 5), (54, 7), (71, 5), (78, 7), (86, 5), (102, 5), (135, 3), (142, 5), (150, 5), (166, 5), (198, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_6ok : ∀ e ∈ qG_6, HasGrade 1 e := consGrade g_7 (consGrade g_14 (consGrade g_22 (consGrade g_38 (consGrade g_70 (consGrade g_134 (consGrade g_15 (consGrade g_23 (consGrade g_30 (consGrade g_39 (consGrade g_46 (consGrade g_54 (consGrade g_71 (consGrade g_78 (consGrade g_86 (consGrade g_102 (consGrade g_135 (consGrade g_142 (consGrade g_150 (consGrade g_166 (consGrade g_198 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_6 : HasGrade 1 (6,11) := mkGA p_6 qG_6ok (by decide +kernel)
+def qG_9 : List (ℕ × ℕ) := [(11, 7), (13, 7), (25, 7), (41, 7), (73, 7), (137, 7), (15, 5), (27, 5), (29, 5), (43, 5), (45, 5), (57, 5), (75, 5), (77, 5), (89, 5), (105, 5), (139, 4), (141, 4), (153, 4), (169, 4), (201, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_9ok : ∀ e ∈ qG_9, HasGrade 1 e := consGrade g_11 (consGrade g_13 (consGrade g_25 (consGrade g_41 (consGrade g_73 (consGrade g_137 (consGrade g_15 (consGrade g_27 (consGrade g_29 (consGrade g_43 (consGrade g_45 (consGrade g_57 (consGrade g_75 (consGrade g_77 (consGrade g_89 (consGrade g_105 (consGrade g_139 (consGrade g_141 (consGrade g_153 (consGrade g_169 (consGrade g_201 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_9 : HasGrade 1 (9,11) := mkGA p_9 qG_9ok (by decide +kernel)
+def qG_10 : List (ℕ × ℕ) := [(11, 7), (14, 8), (26, 6), (42, 7), (74, 8), (138, 6), (15, 5), (27, 5), (30, 5), (43, 5), (46, 5), (58, 5), (75, 5), (78, 7), (90, 5), (106, 5), (139, 4), (142, 5), (154, 3), (170, 4), (202, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_10ok : ∀ e ∈ qG_10, HasGrade 1 e := consGrade g_11 (consGrade g_14 (consGrade g_26 (consGrade g_42 (consGrade g_74 (consGrade g_138 (consGrade g_15 (consGrade g_27 (consGrade g_30 (consGrade g_43 (consGrade g_46 (consGrade g_58 (consGrade g_75 (consGrade g_78 (consGrade g_90 (consGrade g_106 (consGrade g_139 (consGrade g_142 (consGrade g_154 (consGrade g_170 (consGrade g_202 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_10 : HasGrade 1 (10,10) := mkGA p_10 qG_10ok (by decide +kernel)
+def qG_12 : List (ℕ × ℕ) := [(13, 7), (14, 8), (28, 7), (44, 6), (76, 8), (140, 6), (15, 5), (29, 5), (30, 5), (45, 5), (46, 5), (60, 5), (77, 5), (78, 7), (92, 5), (108, 5), (141, 4), (142, 5), (156, 4), (172, 3), (204, 5)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_12ok : ∀ e ∈ qG_12, HasGrade 1 e := consGrade g_13 (consGrade g_14 (consGrade g_28 (consGrade g_44 (consGrade g_76 (consGrade g_140 (consGrade g_15 (consGrade g_29 (consGrade g_30 (consGrade g_45 (consGrade g_46 (consGrade g_60 (consGrade g_77 (consGrade g_78 (consGrade g_92 (consGrade g_108 (consGrade g_141 (consGrade g_142 (consGrade g_156 (consGrade g_172 (consGrade g_204 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_12 : HasGrade 1 (12,10) := mkGA p_12 qG_12ok (by decide +kernel)
+def qG_17 : List (ℕ × ℕ) := [(19, 7), (21, 6), (25, 7), (49, 6), (81, 6), (145, 5), (23, 5), (27, 5), (29, 5), (51, 5), (53, 5), (57, 5), (83, 5), (85, 3), (89, 5), (113, 3), (147, 4), (149, 2), (153, 4), (177, 3), (209, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_17ok : ∀ e ∈ qG_17, HasGrade 1 e := consGrade g_19 (consGrade g_21 (consGrade g_25 (consGrade g_49 (consGrade g_81 (consGrade g_145 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_113 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_177 (consGrade g_209 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_17 : HasGrade 1 (17,8) := mkGA p_17 qG_17ok (by decide +kernel)
+def qG_18 : List (ℕ × ℕ) := [(19, 7), (22, 8), (26, 6), (50, 8), (82, 7), (146, 6), (23, 5), (27, 5), (30, 5), (51, 5), (54, 7), (58, 5), (83, 5), (86, 5), (90, 5), (114, 5), (147, 4), (150, 5), (154, 3), (178, 5), (210, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_18ok : ∀ e ∈ qG_18, HasGrade 1 e := consGrade g_19 (consGrade g_22 (consGrade g_26 (consGrade g_50 (consGrade g_82 (consGrade g_146 (consGrade g_23 (consGrade g_27 (consGrade g_30 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_114 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_178 (consGrade g_210 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_18 : HasGrade 1 (18,10) := mkGA p_18 qG_18ok (by decide +kernel)
+def qG_20 : List (ℕ × ℕ) := [(21, 6), (22, 8), (28, 7), (52, 8), (84, 6), (148, 6), (23, 5), (29, 5), (30, 5), (53, 5), (54, 7), (60, 5), (85, 3), (86, 5), (92, 5), (116, 5), (149, 2), (150, 5), (156, 4), (180, 5), (212, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_20ok : ∀ e ∈ qG_20, HasGrade 1 e := consGrade g_21 (consGrade g_22 (consGrade g_28 (consGrade g_52 (consGrade g_84 (consGrade g_148 (consGrade g_23 (consGrade g_29 (consGrade g_30 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_116 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_180 (consGrade g_212 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_20 : HasGrade 1 (20,9) := mkGA p_20 qG_20ok (by decide +kernel)
+def qG_24 : List (ℕ × ℕ) := [(25, 7), (26, 6), (28, 7), (56, 6), (88, 6), (152, 5), (27, 5), (29, 5), (30, 5), (57, 5), (58, 5), (60, 5), (89, 5), (90, 5), (92, 5), (120, 3), (153, 4), (154, 3), (156, 4), (184, 3), (216, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_24ok : ∀ e ∈ qG_24, HasGrade 1 e := consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_56 (consGrade g_88 (consGrade g_152 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_120 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_184 (consGrade g_216 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_24 : HasGrade 1 (24,8) := mkGA p_24 qG_24ok (by decide +kernel)
+def qG_33 : List (ℕ × ℕ) := [(35, 6), (37, 7), (41, 7), (49, 6), (97, 6), (161, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (99, 3), (101, 5), (105, 5), (113, 3), (163, 2), (165, 4), (169, 4), (177, 3), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_33ok : ∀ e ∈ qG_33, HasGrade 1 e := consGrade g_35 (consGrade g_37 (consGrade g_41 (consGrade g_49 (consGrade g_97 (consGrade g_161 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_33 : HasGrade 1 (33,8) := mkGA p_33 qG_33ok (by decide +kernel)
+def qG_34 : List (ℕ × ℕ) := [(35, 6), (38, 8), (42, 7), (50, 8), (98, 6), (162, 6), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (99, 3), (102, 5), (106, 5), (114, 5), (163, 2), (166, 5), (170, 4), (178, 5), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_34ok : ∀ e ∈ qG_34, HasGrade 1 e := consGrade g_35 (consGrade g_38 (consGrade g_42 (consGrade g_50 (consGrade g_98 (consGrade g_162 (consGrade g_39 (consGrade g_43 (consGrade g_46 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_34 : HasGrade 1 (34,9) := mkGA p_34 qG_34ok (by decide +kernel)
+def qG_36 : List (ℕ × ℕ) := [(37, 7), (38, 8), (44, 6), (52, 8), (100, 7), (164, 6), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (101, 5), (102, 5), (108, 5), (116, 5), (165, 4), (166, 5), (172, 3), (180, 5), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_36ok : ∀ e ∈ qG_36, HasGrade 1 e := consGrade g_37 (consGrade g_38 (consGrade g_44 (consGrade g_52 (consGrade g_100 (consGrade g_164 (consGrade g_39 (consGrade g_45 (consGrade g_46 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_36 : HasGrade 1 (36,10) := mkGA p_36 qG_36ok (by decide +kernel)
+def qG_40 : List (ℕ × ℕ) := [(41, 7), (42, 7), (44, 6), (56, 6), (104, 6), (168, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (105, 5), (106, 5), (108, 5), (120, 3), (169, 4), (170, 4), (172, 3), (184, 3), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_40ok : ∀ e ∈ qG_40, HasGrade 1 e := consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_56 (consGrade g_104 (consGrade g_168 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_40 : HasGrade 1 (40,8) := mkGA p_40 qG_40ok (by decide +kernel)
+def qG_48 : List (ℕ × ℕ) := [(49, 6), (50, 8), (52, 8), (56, 6), (112, 6), (176, 6), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (113, 3), (114, 5), (116, 5), (120, 3), (177, 3), (178, 5), (180, 5), (184, 3), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_48ok : ∀ e ∈ qG_48, HasGrade 1 e := consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_112 (consGrade g_176 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_48 : HasGrade 1 (48,9) := mkGA p_48 qG_48ok (by decide +kernel)
+def qG_65 : List (ℕ × ℕ) := [(67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (193, 4), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_65ok : ∀ e ∈ qG_65, HasGrade 1 e := consGrade g_67 (consGrade g_69 (consGrade g_73 (consGrade g_81 (consGrade g_97 (consGrade g_193 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_65 : HasGrade 1 (65,9) := mkGA p_65 qG_65ok (by decide +kernel)
+def qG_66 : List (ℕ × ℕ) := [(67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (194, 6), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_66ok : ∀ e ∈ qG_66, HasGrade 1 e := consGrade g_67 (consGrade g_70 (consGrade g_74 (consGrade g_82 (consGrade g_98 (consGrade g_194 (consGrade g_71 (consGrade g_75 (consGrade g_78 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_66 : HasGrade 1 (66,9) := mkGA p_66 qG_66ok (by decide +kernel)
+def qG_68 : List (ℕ × ℕ) := [(69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (196, 6), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_68ok : ∀ e ∈ qG_68, HasGrade 1 e := consGrade g_69 (consGrade g_70 (consGrade g_76 (consGrade g_84 (consGrade g_100 (consGrade g_196 (consGrade g_71 (consGrade g_77 (consGrade g_78 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_68 : HasGrade 1 (68,9) := mkGA p_68 qG_68ok (by decide +kernel)
+def qG_72 : List (ℕ × ℕ) := [(73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (200, 6), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_72ok : ∀ e ∈ qG_72, HasGrade 1 e := consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_88 (consGrade g_104 (consGrade g_200 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_72 : HasGrade 1 (72,9) := mkGA p_72 qG_72ok (by decide +kernel)
+def qG_80 : List (ℕ × ℕ) := [(81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (208, 4), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_80ok : ∀ e ∈ qG_80, HasGrade 1 e := consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_112 (consGrade g_208 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_80 : HasGrade 1 (80,9) := mkGA p_80 qG_80ok (by decide +kernel)
+def qG_96 : List (ℕ × ℕ) := [(97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (224, 4), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_96ok : ∀ e ∈ qG_96, HasGrade 1 e := consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_224 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_96 : HasGrade 1 (96,9) := mkGA p_96 qG_96ok (by decide +kernel)
+def qG_129 : List (ℕ × ℕ) := [(131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_129ok : ∀ e ∈ qG_129, HasGrade 1 e := consGrade g_131 (consGrade g_133 (consGrade g_137 (consGrade g_145 (consGrade g_161 (consGrade g_193 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_129 : HasGrade 1 (129,8) := mkGA p_129 qG_129ok (by decide +kernel)
+def qG_130 : List (ℕ × ℕ) := [(131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_130ok : ∀ e ∈ qG_130, HasGrade 1 e := consGrade g_131 (consGrade g_134 (consGrade g_138 (consGrade g_146 (consGrade g_162 (consGrade g_194 (consGrade g_135 (consGrade g_139 (consGrade g_142 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_130 : HasGrade 1 (130,9) := mkGA p_130 qG_130ok (by decide +kernel)
+def qG_132 : List (ℕ × ℕ) := [(133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_132ok : ∀ e ∈ qG_132, HasGrade 1 e := consGrade g_133 (consGrade g_134 (consGrade g_140 (consGrade g_148 (consGrade g_164 (consGrade g_196 (consGrade g_135 (consGrade g_141 (consGrade g_142 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_132 : HasGrade 1 (132,9) := mkGA p_132 qG_132ok (by decide +kernel)
+def qG_136 : List (ℕ × ℕ) := [(137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_136ok : ∀ e ∈ qG_136, HasGrade 1 e := consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_152 (consGrade g_168 (consGrade g_200 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_136 : HasGrade 1 (136,9) := mkGA p_136 qG_136ok (by decide +kernel)
+def qG_144 : List (ℕ × ℕ) := [(145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_144ok : ∀ e ∈ qG_144, HasGrade 1 e := consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_176 (consGrade g_208 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_144 : HasGrade 1 (144,8) := mkGA p_144 qG_144ok (by decide +kernel)
+def qG_160 : List (ℕ × ℕ) := [(161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_160ok : ∀ e ∈ qG_160, HasGrade 1 e := consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_224 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_160 : HasGrade 1 (160,8) := mkGA p_160 qG_160ok (by decide +kernel)
+def qG_192 : List (ℕ × ℕ) := [(193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_192ok : ∀ e ∈ qG_192, HasGrade 1 e := consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_192 : HasGrade 1 (192,8) := mkGA p_192 qG_192ok (by decide +kernel)
 
 def P2 : List (ℕ × ℕ) := [(3, 10), (5, 10), (6, 11), (9, 11), (10, 10), (12, 10), (17, 8), (18, 10), (20, 9), (24, 8), (33, 8), (34, 9), (36, 10), (40, 8), (48, 9), (65, 9), (66, 9), (68, 9), (72, 9), (80, 9), (96, 9), (129, 8), (130, 9), (132, 9), (136, 9), (144, 8), (160, 8), (192, 8)] ++ P3
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
@@ -6799,39 +8185,111 @@ lemma P2ok : ∀ e ∈ P2, Imp e.1 e.2 := consFloor p_3 (consFloor p_5 (consFloo
 def G2 : List (ℕ × ℕ) := [(3, 10), (5, 10), (6, 11), (9, 11), (10, 10), (12, 10), (17, 8), (18, 10), (20, 9), (24, 8), (33, 8), (34, 9), (36, 10), (40, 8), (48, 9), (65, 9), (66, 9), (68, 9), (72, 9), (80, 9), (96, 9), (129, 8), (130, 9), (132, 9), (136, 9), (144, 8), (160, 8), (192, 8)] ++ G3
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
 lemma G2ok : ∀ e ∈ G2, HasGrade 1 e := consGrade g_3 (consGrade g_5 (consGrade g_6 (consGrade g_9 (consGrade g_10 (consGrade g_12 (consGrade g_17 (consGrade g_18 (consGrade g_20 (consGrade g_24 (consGrade g_33 (consGrade g_34 (consGrade g_36 (consGrade g_40 (consGrade g_48 (consGrade g_65 (consGrade g_66 (consGrade g_68 (consGrade g_72 (consGrade g_80 (consGrade g_96 (consGrade g_129 (consGrade g_130 (consGrade g_132 (consGrade g_136 (consGrade g_144 (consGrade g_160 (consGrade g_192 (G3ok))))))))))))))))))))))))))))
+def qP_1 : List (ℕ × ℕ) := [(3, 10), (5, 10), (9, 11), (17, 8), (33, 8), (65, 9), (129, 8), (7, 8), (11, 7), (13, 7), (19, 7), (21, 6), (25, 7), (35, 6), (37, 7), (41, 7), (49, 6), (67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (15, 5), (23, 5), (27, 5), (29, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_1ok : ∀ e ∈ qP_1, Imp e.1 e.2 := consFloor p_3 (consFloor p_5 (consFloor p_9 (consFloor p_17 (consFloor p_33 (consFloor p_65 (consFloor p_129 (consFloor p_7 (consFloor p_11 (consFloor p_13 (consFloor p_19 (consFloor p_21 (consFloor p_25 (consFloor p_35 (consFloor p_37 (consFloor p_41 (consFloor p_49 (consFloor p_67 (consFloor p_69 (consFloor p_73 (consFloor p_81 (consFloor p_97 (consFloor p_131 (consFloor p_133 (consFloor p_137 (consFloor p_145 (consFloor p_161 (consFloor p_193 (consFloor p_15 (consFloor p_23 (consFloor p_27 (consFloor p_29 (consFloor p_39 (consFloor p_43 (consFloor p_45 (consFloor p_51 (consFloor p_53 (consFloor p_57 (consFloor p_71 (consFloor p_75 (consFloor p_77 (consFloor p_83 (consFloor p_85 (consFloor p_89 (consFloor p_99 (consFloor p_101 (consFloor p_105 (consFloor p_113 (consFloor p_135 (consFloor p_139 (consFloor p_141 (consFloor p_147 (consFloor p_149 (consFloor p_153 (consFloor p_163 (consFloor p_165 (consFloor p_169 (consFloor p_177 (consFloor p_195 (consFloor p_197 (consFloor p_201 (consFloor p_209 (consFloor p_225 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_1 : List (ℕ × ℕ) := [(3, 10), (5, 10), (9, 11), (17, 8), (33, 8), (65, 9), (129, 8), (7, 8), (11, 7), (13, 7), (19, 7), (21, 6), (25, 7), (35, 6), (37, 7), (41, 7), (49, 6), (67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (15, 5), (23, 5), (27, 5), (29, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_1ok : ∀ e ∈ qPG_1, HasGrade 1 e := consGrade g_3 (consGrade g_5 (consGrade g_9 (consGrade g_17 (consGrade g_33 (consGrade g_65 (consGrade g_129 (consGrade g_7 (consGrade g_11 (consGrade g_13 (consGrade g_19 (consGrade g_21 (consGrade g_25 (consGrade g_35 (consGrade g_37 (consGrade g_41 (consGrade g_49 (consGrade g_67 (consGrade g_69 (consGrade g_73 (consGrade g_81 (consGrade g_97 (consGrade g_131 (consGrade g_133 (consGrade g_137 (consGrade g_145 (consGrade g_161 (consGrade g_193 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_1 : Imp 1 12 := mkP P2ok G2ok (by decide +kernel)
+lemma p_1 : Imp 1 12 := mkPA qP_1ok qPG_1ok (by decide +kernel)
+def qP_2 : List (ℕ × ℕ) := [(3, 10), (6, 11), (10, 10), (18, 10), (34, 9), (66, 9), (130, 9), (7, 8), (11, 7), (14, 8), (19, 7), (22, 8), (26, 6), (35, 6), (38, 8), (42, 7), (50, 8), (67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (15, 5), (23, 5), (27, 5), (30, 5), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_2 : Imp 2 13 := mkP P2ok G2ok (by decide +kernel)
+lemma qP_2ok : ∀ e ∈ qP_2, Imp e.1 e.2 := consFloor p_3 (consFloor p_6 (consFloor p_10 (consFloor p_18 (consFloor p_34 (consFloor p_66 (consFloor p_130 (consFloor p_7 (consFloor p_11 (consFloor p_14 (consFloor p_19 (consFloor p_22 (consFloor p_26 (consFloor p_35 (consFloor p_38 (consFloor p_42 (consFloor p_50 (consFloor p_67 (consFloor p_70 (consFloor p_74 (consFloor p_82 (consFloor p_98 (consFloor p_131 (consFloor p_134 (consFloor p_138 (consFloor p_146 (consFloor p_162 (consFloor p_194 (consFloor p_15 (consFloor p_23 (consFloor p_27 (consFloor p_30 (consFloor p_39 (consFloor p_43 (consFloor p_46 (consFloor p_51 (consFloor p_54 (consFloor p_58 (consFloor p_71 (consFloor p_75 (consFloor p_78 (consFloor p_83 (consFloor p_86 (consFloor p_90 (consFloor p_99 (consFloor p_102 (consFloor p_106 (consFloor p_114 (consFloor p_135 (consFloor p_139 (consFloor p_142 (consFloor p_147 (consFloor p_150 (consFloor p_154 (consFloor p_163 (consFloor p_166 (consFloor p_170 (consFloor p_178 (consFloor p_195 (consFloor p_198 (consFloor p_202 (consFloor p_210 (consFloor p_226 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_2 : List (ℕ × ℕ) := [(3, 10), (6, 11), (10, 10), (18, 10), (34, 9), (66, 9), (130, 9), (7, 8), (11, 7), (14, 8), (19, 7), (22, 8), (26, 6), (35, 6), (38, 8), (42, 7), (50, 8), (67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (15, 5), (23, 5), (27, 5), (30, 5), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_4 : Imp 4 13 := mkP P2ok G2ok (by decide +kernel)
+lemma qPG_2ok : ∀ e ∈ qPG_2, HasGrade 1 e := consGrade g_3 (consGrade g_6 (consGrade g_10 (consGrade g_18 (consGrade g_34 (consGrade g_66 (consGrade g_130 (consGrade g_7 (consGrade g_11 (consGrade g_14 (consGrade g_19 (consGrade g_22 (consGrade g_26 (consGrade g_35 (consGrade g_38 (consGrade g_42 (consGrade g_50 (consGrade g_67 (consGrade g_70 (consGrade g_74 (consGrade g_82 (consGrade g_98 (consGrade g_131 (consGrade g_134 (consGrade g_138 (consGrade g_146 (consGrade g_162 (consGrade g_194 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_30 (consGrade g_39 (consGrade g_43 (consGrade g_46 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_71 (consGrade g_75 (consGrade g_78 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_135 (consGrade g_139 (consGrade g_142 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_8 : Imp 8 13 := mkP P2ok G2ok (by decide +kernel)
+lemma p_2 : Imp 2 13 := mkPA qP_2ok qPG_2ok (by decide +kernel)
+def qP_4 : List (ℕ × ℕ) := [(5, 10), (6, 11), (12, 10), (20, 9), (36, 10), (68, 9), (132, 9), (7, 8), (13, 7), (14, 8), (21, 6), (22, 8), (28, 7), (37, 7), (38, 8), (44, 6), (52, 8), (69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (15, 5), (23, 5), (29, 5), (30, 5), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_16 : Imp 16 11 := mkP P2ok G2ok (by decide +kernel)
+lemma qP_4ok : ∀ e ∈ qP_4, Imp e.1 e.2 := consFloor p_5 (consFloor p_6 (consFloor p_12 (consFloor p_20 (consFloor p_36 (consFloor p_68 (consFloor p_132 (consFloor p_7 (consFloor p_13 (consFloor p_14 (consFloor p_21 (consFloor p_22 (consFloor p_28 (consFloor p_37 (consFloor p_38 (consFloor p_44 (consFloor p_52 (consFloor p_69 (consFloor p_70 (consFloor p_76 (consFloor p_84 (consFloor p_100 (consFloor p_133 (consFloor p_134 (consFloor p_140 (consFloor p_148 (consFloor p_164 (consFloor p_196 (consFloor p_15 (consFloor p_23 (consFloor p_29 (consFloor p_30 (consFloor p_39 (consFloor p_45 (consFloor p_46 (consFloor p_53 (consFloor p_54 (consFloor p_60 (consFloor p_71 (consFloor p_77 (consFloor p_78 (consFloor p_85 (consFloor p_86 (consFloor p_92 (consFloor p_101 (consFloor p_102 (consFloor p_108 (consFloor p_116 (consFloor p_135 (consFloor p_141 (consFloor p_142 (consFloor p_149 (consFloor p_150 (consFloor p_156 (consFloor p_165 (consFloor p_166 (consFloor p_172 (consFloor p_180 (consFloor p_197 (consFloor p_198 (consFloor p_204 (consFloor p_212 (consFloor p_228 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_4 : List (ℕ × ℕ) := [(5, 10), (6, 11), (12, 10), (20, 9), (36, 10), (68, 9), (132, 9), (7, 8), (13, 7), (14, 8), (21, 6), (22, 8), (28, 7), (37, 7), (38, 8), (44, 6), (52, 8), (69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (15, 5), (23, 5), (29, 5), (30, 5), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_32 : Imp 32 11 := mkP P2ok G2ok (by decide +kernel)
+lemma qPG_4ok : ∀ e ∈ qPG_4, HasGrade 1 e := consGrade g_5 (consGrade g_6 (consGrade g_12 (consGrade g_20 (consGrade g_36 (consGrade g_68 (consGrade g_132 (consGrade g_7 (consGrade g_13 (consGrade g_14 (consGrade g_21 (consGrade g_22 (consGrade g_28 (consGrade g_37 (consGrade g_38 (consGrade g_44 (consGrade g_52 (consGrade g_69 (consGrade g_70 (consGrade g_76 (consGrade g_84 (consGrade g_100 (consGrade g_133 (consGrade g_134 (consGrade g_140 (consGrade g_148 (consGrade g_164 (consGrade g_196 (consGrade g_15 (consGrade g_23 (consGrade g_29 (consGrade g_30 (consGrade g_39 (consGrade g_45 (consGrade g_46 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_71 (consGrade g_77 (consGrade g_78 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_135 (consGrade g_141 (consGrade g_142 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_64 : Imp 64 11 := mkP P2ok G2ok (by decide +kernel)
+lemma p_4 : Imp 4 13 := mkPA qP_4ok qPG_4ok (by decide +kernel)
+def qP_8 : List (ℕ × ℕ) := [(9, 11), (10, 10), (12, 10), (24, 8), (40, 8), (72, 9), (136, 9), (11, 7), (13, 7), (14, 8), (25, 7), (26, 6), (28, 7), (41, 7), (42, 7), (44, 6), (56, 6), (73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (15, 5), (27, 5), (29, 5), (30, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma p_128 : Imp 128 11 := mkP P2ok G2ok (by decide +kernel)
+lemma qP_8ok : ∀ e ∈ qP_8, Imp e.1 e.2 := consFloor p_9 (consFloor p_10 (consFloor p_12 (consFloor p_24 (consFloor p_40 (consFloor p_72 (consFloor p_136 (consFloor p_11 (consFloor p_13 (consFloor p_14 (consFloor p_25 (consFloor p_26 (consFloor p_28 (consFloor p_41 (consFloor p_42 (consFloor p_44 (consFloor p_56 (consFloor p_73 (consFloor p_74 (consFloor p_76 (consFloor p_88 (consFloor p_104 (consFloor p_137 (consFloor p_138 (consFloor p_140 (consFloor p_152 (consFloor p_168 (consFloor p_200 (consFloor p_15 (consFloor p_27 (consFloor p_29 (consFloor p_30 (consFloor p_43 (consFloor p_45 (consFloor p_46 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_75 (consFloor p_77 (consFloor p_78 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_120 (consFloor p_139 (consFloor p_141 (consFloor p_142 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_184 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_216 (consFloor p_232 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_8 : List (ℕ × ℕ) := [(9, 11), (10, 10), (12, 10), (24, 8), (40, 8), (72, 9), (136, 9), (11, 7), (13, 7), (14, 8), (25, 7), (26, 6), (28, 7), (41, 7), (42, 7), (44, 6), (56, 6), (73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (15, 5), (27, 5), (29, 5), (30, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_1 : HasGrade 1 (1,12) := mkG p_1 G2ok (by decide +kernel)
+lemma qPG_8ok : ∀ e ∈ qPG_8, HasGrade 1 e := consGrade g_9 (consGrade g_10 (consGrade g_12 (consGrade g_24 (consGrade g_40 (consGrade g_72 (consGrade g_136 (consGrade g_11 (consGrade g_13 (consGrade g_14 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_56 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_88 (consGrade g_104 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_152 (consGrade g_168 (consGrade g_200 (consGrade g_15 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_2 : HasGrade 1 (2,13) := mkG p_2 G2ok (by decide +kernel)
+lemma p_8 : Imp 8 13 := mkPA qP_8ok qPG_8ok (by decide +kernel)
+def qP_16 : List (ℕ × ℕ) := [(17, 8), (18, 10), (20, 9), (24, 8), (48, 9), (80, 9), (144, 8), (19, 7), (21, 6), (22, 8), (25, 7), (26, 6), (28, 7), (49, 6), (50, 8), (52, 8), (56, 6), (81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (23, 5), (27, 5), (29, 5), (30, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_4 : HasGrade 1 (4,13) := mkG p_4 G2ok (by decide +kernel)
+lemma qP_16ok : ∀ e ∈ qP_16, Imp e.1 e.2 := consFloor p_17 (consFloor p_18 (consFloor p_20 (consFloor p_24 (consFloor p_48 (consFloor p_80 (consFloor p_144 (consFloor p_19 (consFloor p_21 (consFloor p_22 (consFloor p_25 (consFloor p_26 (consFloor p_28 (consFloor p_49 (consFloor p_50 (consFloor p_52 (consFloor p_56 (consFloor p_81 (consFloor p_82 (consFloor p_84 (consFloor p_88 (consFloor p_112 (consFloor p_145 (consFloor p_146 (consFloor p_148 (consFloor p_152 (consFloor p_176 (consFloor p_208 (consFloor p_23 (consFloor p_27 (consFloor p_29 (consFloor p_30 (consFloor p_51 (consFloor p_53 (consFloor p_54 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_83 (consFloor p_85 (consFloor p_86 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_147 (consFloor p_149 (consFloor p_150 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_16 : List (ℕ × ℕ) := [(17, 8), (18, 10), (20, 9), (24, 8), (48, 9), (80, 9), (144, 8), (19, 7), (21, 6), (22, 8), (25, 7), (26, 6), (28, 7), (49, 6), (50, 8), (52, 8), (56, 6), (81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (23, 5), (27, 5), (29, 5), (30, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_8 : HasGrade 1 (8,13) := mkG p_8 G2ok (by decide +kernel)
+lemma qPG_16ok : ∀ e ∈ qPG_16, HasGrade 1 e := consGrade g_17 (consGrade g_18 (consGrade g_20 (consGrade g_24 (consGrade g_48 (consGrade g_80 (consGrade g_144 (consGrade g_19 (consGrade g_21 (consGrade g_22 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_112 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_176 (consGrade g_208 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_16 : HasGrade 1 (16,11) := mkG p_16 G2ok (by decide +kernel)
+lemma p_16 : Imp 16 11 := mkPA qP_16ok qPG_16ok (by decide +kernel)
+def qP_32 : List (ℕ × ℕ) := [(33, 8), (34, 9), (36, 10), (40, 8), (48, 9), (96, 9), (160, 8), (35, 6), (37, 7), (38, 8), (41, 7), (42, 7), (44, 6), (49, 6), (50, 8), (52, 8), (56, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (39, 5), (43, 5), (45, 5), (46, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_32 : HasGrade 1 (32,11) := mkG p_32 G2ok (by decide +kernel)
+lemma qP_32ok : ∀ e ∈ qP_32, Imp e.1 e.2 := consFloor p_33 (consFloor p_34 (consFloor p_36 (consFloor p_40 (consFloor p_48 (consFloor p_96 (consFloor p_160 (consFloor p_35 (consFloor p_37 (consFloor p_38 (consFloor p_41 (consFloor p_42 (consFloor p_44 (consFloor p_49 (consFloor p_50 (consFloor p_52 (consFloor p_56 (consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_224 (consFloor p_39 (consFloor p_43 (consFloor p_45 (consFloor p_46 (consFloor p_51 (consFloor p_53 (consFloor p_54 (consFloor p_57 (consFloor p_58 (consFloor p_60 (consFloor p_99 (consFloor p_101 (consFloor p_102 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_163 (consFloor p_165 (consFloor p_166 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_32 : List (ℕ × ℕ) := [(33, 8), (34, 9), (36, 10), (40, 8), (48, 9), (96, 9), (160, 8), (35, 6), (37, 7), (38, 8), (41, 7), (42, 7), (44, 6), (49, 6), (50, 8), (52, 8), (56, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (39, 5), (43, 5), (45, 5), (46, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_64 : HasGrade 1 (64,11) := mkG p_64 G2ok (by decide +kernel)
+lemma qPG_32ok : ∀ e ∈ qPG_32, HasGrade 1 e := consGrade g_33 (consGrade g_34 (consGrade g_36 (consGrade g_40 (consGrade g_48 (consGrade g_96 (consGrade g_160 (consGrade g_35 (consGrade g_37 (consGrade g_38 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_224 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
-lemma g_128 : HasGrade 1 (128,11) := mkG p_128 G2ok (by decide +kernel)
+lemma p_32 : Imp 32 11 := mkPA qP_32ok qPG_32ok (by decide +kernel)
+def qP_64 : List (ℕ × ℕ) := [(65, 9), (66, 9), (68, 9), (72, 9), (80, 9), (96, 9), (192, 8), (67, 6), (69, 6), (70, 8), (73, 7), (74, 8), (76, 8), (81, 6), (82, 7), (84, 6), (88, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (71, 5), (75, 5), (77, 5), (78, 7), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_64ok : ∀ e ∈ qP_64, Imp e.1 e.2 := consFloor p_65 (consFloor p_66 (consFloor p_68 (consFloor p_72 (consFloor p_80 (consFloor p_96 (consFloor p_192 (consFloor p_67 (consFloor p_69 (consFloor p_70 (consFloor p_73 (consFloor p_74 (consFloor p_76 (consFloor p_81 (consFloor p_82 (consFloor p_84 (consFloor p_88 (consFloor p_97 (consFloor p_98 (consFloor p_100 (consFloor p_104 (consFloor p_112 (consFloor p_193 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (consFloor p_224 (consFloor p_71 (consFloor p_75 (consFloor p_77 (consFloor p_78 (consFloor p_83 (consFloor p_85 (consFloor p_86 (consFloor p_89 (consFloor p_90 (consFloor p_92 (consFloor p_99 (consFloor p_101 (consFloor p_102 (consFloor p_105 (consFloor p_106 (consFloor p_108 (consFloor p_113 (consFloor p_114 (consFloor p_116 (consFloor p_120 (consFloor p_195 (consFloor p_197 (consFloor p_198 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_64 : List (ℕ × ℕ) := [(65, 9), (66, 9), (68, 9), (72, 9), (80, 9), (96, 9), (192, 8), (67, 6), (69, 6), (70, 8), (73, 7), (74, 8), (76, 8), (81, 6), (82, 7), (84, 6), (88, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (71, 5), (75, 5), (77, 5), (78, 7), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_64ok : ∀ e ∈ qPG_64, HasGrade 1 e := consGrade g_65 (consGrade g_66 (consGrade g_68 (consGrade g_72 (consGrade g_80 (consGrade g_96 (consGrade g_192 (consGrade g_67 (consGrade g_69 (consGrade g_70 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_64 : Imp 64 11 := mkPA qP_64ok qPG_64ok (by decide +kernel)
+def qP_128 : List (ℕ × ℕ) := [(129, 8), (130, 9), (132, 9), (136, 9), (144, 8), (160, 8), (192, 8), (131, 5), (133, 5), (134, 8), (137, 7), (138, 6), (140, 6), (145, 5), (146, 6), (148, 6), (152, 5), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (135, 3), (139, 4), (141, 4), (142, 5), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qP_128ok : ∀ e ∈ qP_128, Imp e.1 e.2 := consFloor p_129 (consFloor p_130 (consFloor p_132 (consFloor p_136 (consFloor p_144 (consFloor p_160 (consFloor p_192 (consFloor p_131 (consFloor p_133 (consFloor p_134 (consFloor p_137 (consFloor p_138 (consFloor p_140 (consFloor p_145 (consFloor p_146 (consFloor p_148 (consFloor p_152 (consFloor p_161 (consFloor p_162 (consFloor p_164 (consFloor p_168 (consFloor p_176 (consFloor p_193 (consFloor p_194 (consFloor p_196 (consFloor p_200 (consFloor p_208 (consFloor p_224 (consFloor p_135 (consFloor p_139 (consFloor p_141 (consFloor p_142 (consFloor p_147 (consFloor p_149 (consFloor p_150 (consFloor p_153 (consFloor p_154 (consFloor p_156 (consFloor p_163 (consFloor p_165 (consFloor p_166 (consFloor p_169 (consFloor p_170 (consFloor p_172 (consFloor p_177 (consFloor p_178 (consFloor p_180 (consFloor p_184 (consFloor p_195 (consFloor p_197 (consFloor p_198 (consFloor p_201 (consFloor p_202 (consFloor p_204 (consFloor p_209 (consFloor p_210 (consFloor p_212 (consFloor p_216 (consFloor p_225 (consFloor p_226 (consFloor p_228 (consFloor p_232 (consFloor p_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+def qPG_128 : List (ℕ × ℕ) := [(129, 8), (130, 9), (132, 9), (136, 9), (144, 8), (160, 8), (192, 8), (131, 5), (133, 5), (134, 8), (137, 7), (138, 6), (140, 6), (145, 5), (146, 6), (148, 6), (152, 5), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (135, 3), (139, 4), (141, 4), (142, 5), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qPG_128ok : ∀ e ∈ qPG_128, HasGrade 1 e := consGrade g_129 (consGrade g_130 (consGrade g_132 (consGrade g_136 (consGrade g_144 (consGrade g_160 (consGrade g_192 (consGrade g_131 (consGrade g_133 (consGrade g_134 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma p_128 : Imp 128 11 := mkPA qP_128ok qPG_128ok (by decide +kernel)
+def qG_1 : List (ℕ × ℕ) := [(3, 10), (5, 10), (9, 11), (17, 8), (33, 8), (65, 9), (129, 8), (7, 8), (11, 7), (13, 7), (19, 7), (21, 6), (25, 7), (35, 6), (37, 7), (41, 7), (49, 6), (67, 6), (69, 6), (73, 7), (81, 6), (97, 6), (131, 5), (133, 5), (137, 7), (145, 5), (161, 5), (193, 4), (15, 5), (23, 5), (27, 5), (29, 5), (39, 5), (43, 5), (45, 5), (51, 5), (53, 5), (57, 5), (71, 5), (75, 5), (77, 5), (83, 5), (85, 3), (89, 5), (99, 3), (101, 5), (105, 5), (113, 3), (135, 3), (139, 4), (141, 4), (147, 4), (149, 2), (153, 4), (163, 2), (165, 4), (169, 4), (177, 3), (195, 2), (197, 2), (201, 4), (209, 1), (225, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_1ok : ∀ e ∈ qG_1, HasGrade 1 e := consGrade g_3 (consGrade g_5 (consGrade g_9 (consGrade g_17 (consGrade g_33 (consGrade g_65 (consGrade g_129 (consGrade g_7 (consGrade g_11 (consGrade g_13 (consGrade g_19 (consGrade g_21 (consGrade g_25 (consGrade g_35 (consGrade g_37 (consGrade g_41 (consGrade g_49 (consGrade g_67 (consGrade g_69 (consGrade g_73 (consGrade g_81 (consGrade g_97 (consGrade g_131 (consGrade g_133 (consGrade g_137 (consGrade g_145 (consGrade g_161 (consGrade g_193 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_51 (consGrade g_53 (consGrade g_57 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_83 (consGrade g_85 (consGrade g_89 (consGrade g_99 (consGrade g_101 (consGrade g_105 (consGrade g_113 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_147 (consGrade g_149 (consGrade g_153 (consGrade g_163 (consGrade g_165 (consGrade g_169 (consGrade g_177 (consGrade g_195 (consGrade g_197 (consGrade g_201 (consGrade g_209 (consGrade g_225 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_1 : HasGrade 1 (1,12) := mkGA p_1 qG_1ok (by decide +kernel)
+def qG_2 : List (ℕ × ℕ) := [(3, 10), (6, 11), (10, 10), (18, 10), (34, 9), (66, 9), (130, 9), (7, 8), (11, 7), (14, 8), (19, 7), (22, 8), (26, 6), (35, 6), (38, 8), (42, 7), (50, 8), (67, 6), (70, 8), (74, 8), (82, 7), (98, 6), (131, 5), (134, 8), (138, 6), (146, 6), (162, 6), (194, 6), (15, 5), (23, 5), (27, 5), (30, 5), (39, 5), (43, 5), (46, 5), (51, 5), (54, 7), (58, 5), (71, 5), (75, 5), (78, 7), (83, 5), (86, 5), (90, 5), (99, 3), (102, 5), (106, 5), (114, 5), (135, 3), (139, 4), (142, 5), (147, 4), (150, 5), (154, 3), (163, 2), (166, 5), (170, 4), (178, 5), (195, 2), (198, 5), (202, 5), (210, 4), (226, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_2ok : ∀ e ∈ qG_2, HasGrade 1 e := consGrade g_3 (consGrade g_6 (consGrade g_10 (consGrade g_18 (consGrade g_34 (consGrade g_66 (consGrade g_130 (consGrade g_7 (consGrade g_11 (consGrade g_14 (consGrade g_19 (consGrade g_22 (consGrade g_26 (consGrade g_35 (consGrade g_38 (consGrade g_42 (consGrade g_50 (consGrade g_67 (consGrade g_70 (consGrade g_74 (consGrade g_82 (consGrade g_98 (consGrade g_131 (consGrade g_134 (consGrade g_138 (consGrade g_146 (consGrade g_162 (consGrade g_194 (consGrade g_15 (consGrade g_23 (consGrade g_27 (consGrade g_30 (consGrade g_39 (consGrade g_43 (consGrade g_46 (consGrade g_51 (consGrade g_54 (consGrade g_58 (consGrade g_71 (consGrade g_75 (consGrade g_78 (consGrade g_83 (consGrade g_86 (consGrade g_90 (consGrade g_99 (consGrade g_102 (consGrade g_106 (consGrade g_114 (consGrade g_135 (consGrade g_139 (consGrade g_142 (consGrade g_147 (consGrade g_150 (consGrade g_154 (consGrade g_163 (consGrade g_166 (consGrade g_170 (consGrade g_178 (consGrade g_195 (consGrade g_198 (consGrade g_202 (consGrade g_210 (consGrade g_226 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_2 : HasGrade 1 (2,13) := mkGA p_2 qG_2ok (by decide +kernel)
+def qG_4 : List (ℕ × ℕ) := [(5, 10), (6, 11), (12, 10), (20, 9), (36, 10), (68, 9), (132, 9), (7, 8), (13, 7), (14, 8), (21, 6), (22, 8), (28, 7), (37, 7), (38, 8), (44, 6), (52, 8), (69, 6), (70, 8), (76, 8), (84, 6), (100, 7), (133, 5), (134, 8), (140, 6), (148, 6), (164, 6), (196, 6), (15, 5), (23, 5), (29, 5), (30, 5), (39, 5), (45, 5), (46, 5), (53, 5), (54, 7), (60, 5), (71, 5), (77, 5), (78, 7), (85, 3), (86, 5), (92, 5), (101, 5), (102, 5), (108, 5), (116, 5), (135, 3), (141, 4), (142, 5), (149, 2), (150, 5), (156, 4), (165, 4), (166, 5), (172, 3), (180, 5), (197, 2), (198, 5), (204, 5), (212, 2), (228, 4)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_4ok : ∀ e ∈ qG_4, HasGrade 1 e := consGrade g_5 (consGrade g_6 (consGrade g_12 (consGrade g_20 (consGrade g_36 (consGrade g_68 (consGrade g_132 (consGrade g_7 (consGrade g_13 (consGrade g_14 (consGrade g_21 (consGrade g_22 (consGrade g_28 (consGrade g_37 (consGrade g_38 (consGrade g_44 (consGrade g_52 (consGrade g_69 (consGrade g_70 (consGrade g_76 (consGrade g_84 (consGrade g_100 (consGrade g_133 (consGrade g_134 (consGrade g_140 (consGrade g_148 (consGrade g_164 (consGrade g_196 (consGrade g_15 (consGrade g_23 (consGrade g_29 (consGrade g_30 (consGrade g_39 (consGrade g_45 (consGrade g_46 (consGrade g_53 (consGrade g_54 (consGrade g_60 (consGrade g_71 (consGrade g_77 (consGrade g_78 (consGrade g_85 (consGrade g_86 (consGrade g_92 (consGrade g_101 (consGrade g_102 (consGrade g_108 (consGrade g_116 (consGrade g_135 (consGrade g_141 (consGrade g_142 (consGrade g_149 (consGrade g_150 (consGrade g_156 (consGrade g_165 (consGrade g_166 (consGrade g_172 (consGrade g_180 (consGrade g_197 (consGrade g_198 (consGrade g_204 (consGrade g_212 (consGrade g_228 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_4 : HasGrade 1 (4,13) := mkGA p_4 qG_4ok (by decide +kernel)
+def qG_8 : List (ℕ × ℕ) := [(9, 11), (10, 10), (12, 10), (24, 8), (40, 8), (72, 9), (136, 9), (11, 7), (13, 7), (14, 8), (25, 7), (26, 6), (28, 7), (41, 7), (42, 7), (44, 6), (56, 6), (73, 7), (74, 8), (76, 8), (88, 6), (104, 6), (137, 7), (138, 6), (140, 6), (152, 5), (168, 5), (200, 6), (15, 5), (27, 5), (29, 5), (30, 5), (43, 5), (45, 5), (46, 5), (57, 5), (58, 5), (60, 5), (75, 5), (77, 5), (78, 7), (89, 5), (90, 5), (92, 5), (105, 5), (106, 5), (108, 5), (120, 3), (139, 4), (141, 4), (142, 5), (153, 4), (154, 3), (156, 4), (169, 4), (170, 4), (172, 3), (184, 3), (201, 4), (202, 5), (204, 5), (216, 2), (232, 2)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_8ok : ∀ e ∈ qG_8, HasGrade 1 e := consGrade g_9 (consGrade g_10 (consGrade g_12 (consGrade g_24 (consGrade g_40 (consGrade g_72 (consGrade g_136 (consGrade g_11 (consGrade g_13 (consGrade g_14 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_56 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_88 (consGrade g_104 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_152 (consGrade g_168 (consGrade g_200 (consGrade g_15 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_120 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_184 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_216 (consGrade g_232 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_8 : HasGrade 1 (8,13) := mkGA p_8 qG_8ok (by decide +kernel)
+def qG_16 : List (ℕ × ℕ) := [(17, 8), (18, 10), (20, 9), (24, 8), (48, 9), (80, 9), (144, 8), (19, 7), (21, 6), (22, 8), (25, 7), (26, 6), (28, 7), (49, 6), (50, 8), (52, 8), (56, 6), (81, 6), (82, 7), (84, 6), (88, 6), (112, 6), (145, 5), (146, 6), (148, 6), (152, 5), (176, 6), (208, 4), (23, 5), (27, 5), (29, 5), (30, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (113, 3), (114, 5), (116, 5), (120, 3), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (177, 3), (178, 5), (180, 5), (184, 3), (209, 1), (210, 4), (212, 2), (216, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_16ok : ∀ e ∈ qG_16, HasGrade 1 e := consGrade g_17 (consGrade g_18 (consGrade g_20 (consGrade g_24 (consGrade g_48 (consGrade g_80 (consGrade g_144 (consGrade g_19 (consGrade g_21 (consGrade g_22 (consGrade g_25 (consGrade g_26 (consGrade g_28 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_112 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_176 (consGrade g_208 (consGrade g_23 (consGrade g_27 (consGrade g_29 (consGrade g_30 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_16 : HasGrade 1 (16,11) := mkGA p_16 qG_16ok (by decide +kernel)
+def qG_32 : List (ℕ × ℕ) := [(33, 8), (34, 9), (36, 10), (40, 8), (48, 9), (96, 9), (160, 8), (35, 6), (37, 7), (38, 8), (41, 7), (42, 7), (44, 6), (49, 6), (50, 8), (52, 8), (56, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (224, 4), (39, 5), (43, 5), (45, 5), (46, 5), (51, 5), (53, 5), (54, 7), (57, 5), (58, 5), (60, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_32ok : ∀ e ∈ qG_32, HasGrade 1 e := consGrade g_33 (consGrade g_34 (consGrade g_36 (consGrade g_40 (consGrade g_48 (consGrade g_96 (consGrade g_160 (consGrade g_35 (consGrade g_37 (consGrade g_38 (consGrade g_41 (consGrade g_42 (consGrade g_44 (consGrade g_49 (consGrade g_50 (consGrade g_52 (consGrade g_56 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_224 (consGrade g_39 (consGrade g_43 (consGrade g_45 (consGrade g_46 (consGrade g_51 (consGrade g_53 (consGrade g_54 (consGrade g_57 (consGrade g_58 (consGrade g_60 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_32 : HasGrade 1 (32,11) := mkGA p_32 qG_32ok (by decide +kernel)
+def qG_64 : List (ℕ × ℕ) := [(65, 9), (66, 9), (68, 9), (72, 9), (80, 9), (96, 9), (192, 8), (67, 6), (69, 6), (70, 8), (73, 7), (74, 8), (76, 8), (81, 6), (82, 7), (84, 6), (88, 6), (97, 6), (98, 6), (100, 7), (104, 6), (112, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (71, 5), (75, 5), (77, 5), (78, 7), (83, 5), (85, 3), (86, 5), (89, 5), (90, 5), (92, 5), (99, 3), (101, 5), (102, 5), (105, 5), (106, 5), (108, 5), (113, 3), (114, 5), (116, 5), (120, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_64ok : ∀ e ∈ qG_64, HasGrade 1 e := consGrade g_65 (consGrade g_66 (consGrade g_68 (consGrade g_72 (consGrade g_80 (consGrade g_96 (consGrade g_192 (consGrade g_67 (consGrade g_69 (consGrade g_70 (consGrade g_73 (consGrade g_74 (consGrade g_76 (consGrade g_81 (consGrade g_82 (consGrade g_84 (consGrade g_88 (consGrade g_97 (consGrade g_98 (consGrade g_100 (consGrade g_104 (consGrade g_112 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_71 (consGrade g_75 (consGrade g_77 (consGrade g_78 (consGrade g_83 (consGrade g_85 (consGrade g_86 (consGrade g_89 (consGrade g_90 (consGrade g_92 (consGrade g_99 (consGrade g_101 (consGrade g_102 (consGrade g_105 (consGrade g_106 (consGrade g_108 (consGrade g_113 (consGrade g_114 (consGrade g_116 (consGrade g_120 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_64 : HasGrade 1 (64,11) := mkGA p_64 qG_64ok (by decide +kernel)
+def qG_128 : List (ℕ × ℕ) := [(129, 8), (130, 9), (132, 9), (136, 9), (144, 8), (160, 8), (192, 8), (131, 5), (133, 5), (134, 8), (137, 7), (138, 6), (140, 6), (145, 5), (146, 6), (148, 6), (152, 5), (161, 5), (162, 6), (164, 6), (168, 5), (176, 6), (193, 4), (194, 6), (196, 6), (200, 6), (208, 4), (224, 4), (135, 3), (139, 4), (141, 4), (142, 5), (147, 4), (149, 2), (150, 5), (153, 4), (154, 3), (156, 4), (163, 2), (165, 4), (166, 5), (169, 4), (170, 4), (172, 3), (177, 3), (178, 5), (180, 5), (184, 3), (195, 2), (197, 2), (198, 5), (201, 4), (202, 5), (204, 5), (209, 1), (210, 4), (212, 2), (216, 2), (225, 1), (226, 2), (228, 4), (232, 2), (240, 1)]
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma qG_128ok : ∀ e ∈ qG_128, HasGrade 1 e := consGrade g_129 (consGrade g_130 (consGrade g_132 (consGrade g_136 (consGrade g_144 (consGrade g_160 (consGrade g_192 (consGrade g_131 (consGrade g_133 (consGrade g_134 (consGrade g_137 (consGrade g_138 (consGrade g_140 (consGrade g_145 (consGrade g_146 (consGrade g_148 (consGrade g_152 (consGrade g_161 (consGrade g_162 (consGrade g_164 (consGrade g_168 (consGrade g_176 (consGrade g_193 (consGrade g_194 (consGrade g_196 (consGrade g_200 (consGrade g_208 (consGrade g_224 (consGrade g_135 (consGrade g_139 (consGrade g_141 (consGrade g_142 (consGrade g_147 (consGrade g_149 (consGrade g_150 (consGrade g_153 (consGrade g_154 (consGrade g_156 (consGrade g_163 (consGrade g_165 (consGrade g_166 (consGrade g_169 (consGrade g_170 (consGrade g_172 (consGrade g_177 (consGrade g_178 (consGrade g_180 (consGrade g_184 (consGrade g_195 (consGrade g_197 (consGrade g_198 (consGrade g_201 (consGrade g_202 (consGrade g_204 (consGrade g_209 (consGrade g_210 (consGrade g_212 (consGrade g_216 (consGrade g_225 (consGrade g_226 (consGrade g_228 (consGrade g_232 (consGrade g_240 (fun e he => by simp at he)))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))
+set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
+lemma g_128 : HasGrade 1 (128,11) := mkGA p_128 qG_128ok (by decide +kernel)
 
 def P1 : List (ℕ × ℕ) := [(1, 12), (2, 13), (4, 13), (8, 13), (16, 11), (32, 11), (64, 11), (128, 11)] ++ P2
 set_option maxRecDepth 100000 in set_option maxHeartbeats 0 in
